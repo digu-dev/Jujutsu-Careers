@@ -29,6 +29,14 @@ describe('first event catalog', () => {
     expect(remainingEvents).toHaveLength(40)
     expect(allEvents).toHaveLength(50)
     expect(remainingEvents.every((event) => (event.variants?.length ?? 0) >= 2)).toBe(true)
+    expect(remainingEvents.every((event) => event.choices.length === 3)).toBe(true)
+    expect(
+      remainingEvents.every(
+        (event) =>
+          new Set(event.choices.map((choice) => JSON.stringify(choice.outcome.effects))).size ===
+          event.choices.length,
+      ),
+    ).toBe(true)
     expect(
       remainingEvents.filter((event) =>
         event.choices.some((choice) =>

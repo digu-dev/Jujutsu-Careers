@@ -2,921 +2,1081 @@
   "C03": {
     "variant1": {
       "title": "Perimeter crisis C03",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C03\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C03",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C03\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C03",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C03\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C03 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C03 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C03"
+    "enemy": "Curse C03",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C03 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T06": {
     "variant1": {
       "title": "Training in ruins T06",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T06\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T06",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T06\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T06",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T06\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T06 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T06 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T06"
+    "enemy": "Curse T06",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T06 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H05": {
     "variant1": {
       "title": "Forbidden record H05",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H05\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H05",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H05\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H05",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H05\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H05 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H05 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H05"
+    "enemy": "Curse H05",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H05 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M07": {
     "variant1": {
       "title": "Mission without witnesses M07",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M07\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M07",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M07\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M07",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M07\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M07 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M07 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M07"
+    "enemy": "Curse M07",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M07 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S05": {
     "variant1": {
       "title": "Talk in the hall S05",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S05\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S05",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S05\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S05",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S05\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S05 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S05 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S05"
+    "enemy": "Curse S05",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S05 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M06": {
     "variant1": {
       "title": "Mission without witnesses M06",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M06\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M06",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M06\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M06",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M06\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M06 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M06 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M06"
+    "enemy": "Curse M06",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M06 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C07": {
     "variant1": {
       "title": "Perimeter crisis C07",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C07\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C07",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C07\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C07",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C07\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C07 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C07 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C07"
+    "enemy": "Curse C07",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C07 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C02": {
     "variant1": {
       "title": "Perimeter crisis C02",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C02\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C02",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C02\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C02",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C02\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C02 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C02 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C02"
+    "enemy": "Curse C02",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C02 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H09": {
     "variant1": {
       "title": "Forbidden record H09",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H09\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H09",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H09\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H09",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H09\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H09 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H09 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H09"
+    "enemy": "Curse H09",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H09 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M10": {
     "variant1": {
       "title": "Mission without witnesses M10",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M10\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M10",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M10\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M10",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M10\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M10 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M10 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M10"
+    "enemy": "Curse M10",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M10 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M04": {
     "variant1": {
       "title": "Mission without witnesses M04",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M04\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M04",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M04\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M04",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M04\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M04 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M04 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M04"
+    "enemy": "Curse M04",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M04 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S03": {
     "variant1": {
       "title": "Talk in the hall S03",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S03\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S03",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S03\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S03",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S03\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S03 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S03 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S03"
+    "enemy": "Curse S03",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S03 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H04": {
     "variant1": {
       "title": "Forbidden record H04",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H04\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H04",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H04\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H04",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H04\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H04 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H04 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H04"
+    "enemy": "Curse H04",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H04 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H10": {
     "variant1": {
       "title": "Forbidden record H10",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H10\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H10",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H10\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H10",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H10\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H10 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H10 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H10"
+    "enemy": "Curse H10",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H10 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M03": {
     "variant1": {
       "title": "Mission without witnesses M03",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M03\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M03",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M03\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M03",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M03\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M03 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M03 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M03"
+    "enemy": "Curse M03",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M03 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T07": {
     "variant1": {
       "title": "Training in ruins T07",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T07\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T07",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T07\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T07",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T07\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T07 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T07 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T07"
+    "enemy": "Curse T07",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T07 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C10": {
     "variant1": {
       "title": "Perimeter crisis C10",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C10\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C10",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C10\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C10",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C10\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C10 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C10 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C10"
+    "enemy": "Curse C10",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C10 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C09": {
     "variant1": {
       "title": "Perimeter crisis C09",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C09\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C09",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C09\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C09",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C09\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C09 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C09 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C09"
+    "enemy": "Curse C09",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C09 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C06": {
     "variant1": {
       "title": "Perimeter crisis C06",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C06\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C06",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C06\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C06",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C06\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C06 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C06 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C06"
+    "enemy": "Curse C06",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C06 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C08": {
     "variant1": {
       "title": "Perimeter crisis C08",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C08\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C08",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C08\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C08",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C08\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C08 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C08 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C08"
+    "enemy": "Curse C08",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C08 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T10": {
     "variant1": {
       "title": "Training in ruins T10",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T10\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T10",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T10\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T10",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T10\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T10 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T10 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T10"
+    "enemy": "Curse T10",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T10 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T04": {
     "variant1": {
       "title": "Training in ruins T04",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T04\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T04",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T04\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T04",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T04\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T04 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T04 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T04"
+    "enemy": "Curse T04",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T04 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H06": {
     "variant1": {
       "title": "Forbidden record H06",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H06\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H06",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H06\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H06",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H06\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H06 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H06 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H06"
+    "enemy": "Curse H06",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H06 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C05": {
     "variant1": {
       "title": "Perimeter crisis C05",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C05\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C05",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C05\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C05",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C05\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C05 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C05 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C05"
+    "enemy": "Curse C05",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C05 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M05": {
     "variant1": {
       "title": "Mission without witnesses M05",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M05\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M05",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M05\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M05",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M05\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M05 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M05 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M05"
+    "enemy": "Curse M05",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M05 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T03": {
     "variant1": {
       "title": "Training in ruins T03",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T03\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T03",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T03\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T03",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T03\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T03 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T03 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T03"
+    "enemy": "Curse T03",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T03 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S09": {
     "variant1": {
       "title": "Talk in the hall S09",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S09\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S09",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S09\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S09",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S09\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S09 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S09 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S09"
+    "enemy": "Curse S09",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S09 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H08": {
     "variant1": {
       "title": "Forbidden record H08",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H08\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H08",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H08\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H08",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H08\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H08 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H08 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H08"
+    "enemy": "Curse H08",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H08 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S08": {
     "variant1": {
       "title": "Talk in the hall S08",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S08\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S08",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S08\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S08",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S08\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S08 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S08 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S08"
+    "enemy": "Curse S08",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S08 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "C04": {
     "variant1": {
       "title": "Perimeter crisis C04",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The crisis of \"Perimeter crisis C04\" breaks routine in seconds. The weakest barrier is inside you."
     },
     "variant2": {
       "title": "The barrier fails C04",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The barrier fails C04\", the threat changes direction without warning. There is no time for a perfect choice."
     },
     "variant3": {
       "title": "Alarm in the dark C04",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Alarm in the dark C04\" reaches its limit, fear stops being a warning. It becomes part of the scene."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Contain the threat",
+      "outcome": "You face Perimeter crisis C04 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Find the source",
+      "outcome": "You read the signs in Perimeter crisis C04 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse C04"
+    "enemy": "Curse C04",
+    "choiceC": {
+      "label": "Save whoever still breathes",
+      "outcome": "You retreat from Perimeter crisis C04 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S07": {
     "variant1": {
       "title": "Talk in the hall S07",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S07\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S07",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S07\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S07",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S07\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S07 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S07 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S07"
+    "enemy": "Curse S07",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S07 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T09": {
     "variant1": {
       "title": "Training in ruins T09",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T09\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T09",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T09\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T09",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T09\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T09 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T09 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T09"
+    "enemy": "Curse T09",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T09 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M09": {
     "variant1": {
       "title": "Mission without witnesses M09",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M09\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M09",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M09\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M09",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M09\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M09 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M09 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M09"
+    "enemy": "Curse M09",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M09 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H07": {
     "variant1": {
       "title": "Forbidden record H07",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H07\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H07",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H07\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H07",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H07\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H07 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H07 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H07"
+    "enemy": "Curse H07",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H07 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "M08": {
     "variant1": {
       "title": "Mission without witnesses M08",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The mission \"Mission without witnesses M08\" begins without witnesses. The safest trail also looks the most dangerous."
     },
     "variant2": {
       "title": "The interrupted call M08",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The interrupted call M08\", the signs do not match. Someone arranged the scene to be found."
     },
     "variant3": {
       "title": "Erased trail M08",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "The end of \"Erased trail M08\" arrives sooner than expected. Retreat may cost more than moving forward."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Enter through the main route",
+      "outcome": "You face Mission without witnesses M08 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Follow the secondary signal",
+      "outcome": "You read the signs in Mission without witnesses M08 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse M08"
+    "enemy": "Curse M08",
+    "choiceC": {
+      "label": "Retreat and set a trap",
+      "outcome": "You retreat from Mission without witnesses M08 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "H03": {
     "variant1": {
       "title": "Forbidden record H03",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The record of \"Forbidden record H03\" contains an absence impossible to ignore. The past is still waiting."
     },
     "variant2": {
       "title": "Memory returns H03",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"Memory returns H03\", a memory returns with details no one should know."
     },
     "variant3": {
       "title": "Ashes in the file H03",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Ashes in the file H03\", the archive looks different. Someone erased the part that mattered most."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Open the record",
+      "outcome": "You face Forbidden record H03 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Burn the evidence",
+      "outcome": "You read the signs in Forbidden record H03 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse H03"
+    "enemy": "Curse H03",
+    "choiceC": {
+      "label": "Take the secret to the council",
+      "outcome": "You retreat from Forbidden record H03 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S10": {
     "variant1": {
       "title": "Talk in the hall S10",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S10\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S10",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S10\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S10",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S10\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S10 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S10 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S10"
+    "enemy": "Curse S10",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S10 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T08": {
     "variant1": {
       "title": "Training in ruins T08",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T08\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T08",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T08\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T08",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T08\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T08 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T08 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T08"
+    "enemy": "Curse T08",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T08 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "T05": {
     "variant1": {
       "title": "Training in ruins T05",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The training in \"Training in ruins T05\" forces a limit the body tries to hide. Every repetition demands precision."
     },
     "variant2": {
       "title": "The lesson that bleeds T05",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The lesson that bleeds T05\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
     },
     "variant3": {
       "title": "Last repetition T05",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "When \"Last repetition T05\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Push past the limit",
+      "outcome": "You face Training in ruins T05 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Break down the pattern",
+      "outcome": "You read the signs in Training in ruins T05 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse T05"
+    "enemy": "Curse T05",
+    "choiceC": {
+      "label": "Stop before the damage",
+      "outcome": "You retreat from Training in ruins T05 at the right moment. The career loses ground now, but avoids the full price."
+    }
   },
   "S06": {
     "variant1": {
       "title": "Talk in the hall S06",
-      "description": "The night leaves a short task. Whatever remains behind will have a price."
+      "description": "The conversation in \"Talk in the hall S06\" hides a question no one wants to ask. Silence answers too."
     },
     "variant2": {
       "title": "The delayed answer S06",
-      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+      "description": "In \"The delayed answer S06\", an old bond rises to the surface. Trust arrives with a debt attached."
     },
     "variant3": {
       "title": "Silence between two S06",
-      "description": "A simple choice closes one door and leaves another open for something worse."
+      "description": "After \"Silence between two S06\", every word carries weight. A careless promise can become a threat."
     },
     "choiceA": {
-      "label": "Accept the immediate cost",
-      "outcome": "You move forward, but the consequence is marked into your body."
+      "label": "Tell the truth",
+      "outcome": "You face Talk in the hall S06 head-on. Victory opens a door, but leaves its mark on the next conflict."
     },
     "choiceB": {
-      "label": "Preserve a way out",
-      "outcome": "You avoid the worst for now and leave the future a larger debt."
+      "label": "Test their loyalty",
+      "outcome": "You read the signs in Talk in the hall S06 before acting. The truth helps, though someone notices the scrutiny."
     },
-    "enemy": "Curse S06"
+    "enemy": "Curse S06",
+    "choiceC": {
+      "label": "Change the subject",
+      "outcome": "You retreat from Talk in the hall S06 at the right moment. The career loses ground now, but avoids the full price."
+    }
   }
 }

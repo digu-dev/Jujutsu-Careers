@@ -11,19 +11,28 @@ type EventSpec = {
   combat?: boolean
 }
 
-const effectsFor = (spec: EventSpec, branch: 'a' | 'b'): Effect[] => {
+const effectsFor = (spec: EventSpec, branch: 'a' | 'b' | 'c'): Effect[] => {
   const stat = spec.attribute
   if (branch === 'a') {
     return [
       { stat: { [stat]: 2 } } as Effect,
       { merit: spec.category === 'social' ? 1 : 5, stress: spec.combat ? 12 : 6 },
+      { flag: { key: `${spec.id}Confronted`, value: true } },
       ...(spec.futureId ? [{ schedule: { add: [spec.futureId] } }] : []),
     ]
   }
+  if (branch === 'b') {
+    return [
+      { reputation: spec.category === 'social' ? 5 : 2, stress: spec.combat ? 4 : -2 },
+      { stat: { intelligence: 1 } },
+      { flag: { key: `${spec.id}Investigated`, value: true } },
+    ]
+  }
   return [
-    { reputation: spec.category === 'social' ? 5 : 2, stress: spec.combat ? 4 : -2 },
-    { stat: { intelligence: 1 } },
-    ...(spec.futureId ? [{ schedule: { add: [spec.futureId] } }] : []),
+    { stat: { control: 1 } },
+    { reputation: -2, stress: spec.combat ? 8 : -4 },
+    { flag: { key: `${spec.id}Withdrew`, value: true } },
+    ...(spec.futureId ? [{ schedule: { remove: [spec.futureId] } }] : []),
   ]
 }
 
@@ -57,6 +66,20 @@ const createEvent = (spec: EventSpec): EventDefinition => {
         id: `${spec.id}.b-outcome`,
         textKey: `${key}.choiceB.outcome`,
         effects: effectsFor(spec, 'b'),
+      },
+    },
+    {
+      id: `${spec.id}.c`,
+      labelKey: `${key}.choiceC.label`,
+      test: {
+        attribute: spec.attribute === 'charisma' ? 'cursedEnergy' : 'charisma',
+        difficulty: Math.max(9, spec.difficulty - 5),
+        deathRisk: spec.combat ? 0.04 : 0,
+      },
+      outcome: {
+        id: `${spec.id}.c-outcome`,
+        textKey: `${key}.choiceC.outcome`,
+        effects: effectsFor(spec, 'c'),
       },
     },
   ]

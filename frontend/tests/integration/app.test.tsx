@@ -8,6 +8,7 @@ import { PRIVACY_NOTICE_STORAGE_KEY } from '../../src/ui/components/PrivacyNotic
 import { ConflictScreen } from '../../src/ui/screens/ConflictScreen'
 import { SettingsScreen } from '../../src/ui/screens/SettingsScreen'
 import { StartScreen } from '../../src/ui/screens/StartScreen'
+import { RevealText } from '../../src/ui/screens/GameScreen'
 import {
   recordAnonymousMetric,
   TELEMETRY_STORAGE_KEY,
@@ -56,6 +57,14 @@ describe('app integration', () => {
   it('renders the translated career title', () => {
     render(<App />)
     expect(screen.getByRole('heading', { name: 'Jujutsu Career' })).toBeInTheDocument()
+  })
+
+  it('preserves spaces between animated event words', () => {
+    const { container } = render(
+      <RevealText as="p" className="" text="Patrulha sob a chuva" />,
+    )
+
+    expect(container.querySelector('p')).toHaveTextContent('Patrulha sob a chuva')
   })
 
   it('changes and persists the selected language', async () => {

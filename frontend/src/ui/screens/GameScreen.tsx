@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import {
   CHOICE_DEATH_RISK_WARNING_THRESHOLD,
@@ -247,7 +247,7 @@ function ChoiceCard({
   )
 }
 
-function RevealText({
+export function RevealText({
   text,
   className,
   as,
@@ -257,6 +257,8 @@ function RevealText({
   as: 'h1' | 'p'
 }) {
   const Component = motion[as]
+  const words = text.split(' ')
+
   return (
     <Component
       className={className}
@@ -268,18 +270,20 @@ function RevealText({
       }}
       aria-label={text}
     >
-      {text.split(' ').map((word, index) => (
-        <motion.span
-          className="inline-block"
-          key={`${word}-${index}`}
-          variants={{
-            hidden: { opacity: 0, y: 4 },
-            visible: { opacity: 1, y: 0 },
-          }}
-          transition={{ duration: 0.12 }}
-        >
-          {word}{index < text.split(' ').length - 1 ? ' ' : ''}
-        </motion.span>
+      {words.map((word, index) => (
+        <Fragment key={`${word}-${index}`}>
+          <motion.span
+            className="inline-block"
+            variants={{
+              hidden: { opacity: 0, y: 4 },
+              visible: { opacity: 1, y: 0 },
+            }}
+            transition={{ duration: 0.12 }}
+          >
+            {word}
+          </motion.span>
+          {index < words.length - 1 ? ' ' : null}
+        </Fragment>
       ))}
     </Component>
   )

@@ -3,6 +3,7 @@ import { endings } from '../../src/content/endings'
 import { npcs } from '../../src/content/npcs'
 import { origins } from '../../src/content/origins'
 import { techniques } from '../../src/content/techniques'
+import ptEventsCatalog from '../../src/i18n/pt/eventsCatalog.json'
 
 describe('career content catalog', () => {
   it('defines the requested NPC roles and bond milestones', () => {
@@ -39,5 +40,15 @@ describe('career content catalog', () => {
     expect(origins.every((origin) => origin.bonusKey && origin.cost >= 0)).toBe(true)
     expect(endings).toHaveLength(5)
     expect(endings.every((ending) => ending.titleKey && ending.descriptionKey)).toBe(true)
+  })
+
+  it('keeps distinct descriptions for the remaining event variants', () => {
+    const descriptions = Object.values(ptEventsCatalog).flatMap((event) =>
+      [event.variant1, event.variant2, event.variant3].map(
+        (variant) => variant.description,
+      ),
+    )
+
+    expect(new Set(descriptions).size).toBe(descriptions.length)
   })
 })

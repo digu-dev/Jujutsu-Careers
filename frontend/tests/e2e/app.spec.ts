@@ -132,6 +132,35 @@ test('completes character creation on a mobile viewport', async ({ page }) => {
   await expect(page.getByText('Eventos')).toBeVisible()
 })
 
+test('allows editing attributes without crashing creation', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: /Novo jogo|New game/ }).click()
+  await page.getByRole('textbox', { name: /Nome|Name/ }).fill('Yuki')
+  await page.getByRole('button', { name: /Continuar|Continue/ }).click()
+  await page.getByRole('button', { name: /Sobrevivente do Véu|Veil Survivor/ }).click()
+  await page.getByRole('button', { name: /Continuar|Continue/ }).click()
+  await page.getByRole('button', { name: /Escrita de Sangue|Blood Script/ }).click()
+  await page.getByRole('button', { name: /Continuar|Continue/ }).click()
+
+  await page.getByRole('button', { name: /Diminuir Energia Amaldiçoada|Decrease Cursed Energy/ }).click()
+  await expect(page.getByRole('heading', { name: /Distribua 20 pontos|Distribute 20 points/ })).toBeVisible()
+  await page.getByRole('button', { name: /Aumentar Energia Amaldiçoada|Increase Cursed Energy/ }).click()
+  await page.getByRole('button', { name: /Continuar|Continue/ }).click()
+})
+
+test('random creation names change without repeating immediately', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: /Novo jogo|New game/ }).click()
+  const nameInput = page.getByRole('textbox', { name: /Nome|Name/ })
+  const randomNameButton = page.getByRole('button', { name: /Nome aleatório|Random name/ })
+
+  await randomNameButton.click()
+  const firstName = await nameInput.inputValue()
+  await randomNameButton.click()
+
+  await expect(nameInput).not.toHaveValue(firstName)
+})
+
 test('enters combat and resolves all posture rounds', async ({ page }) => {
   const events = Array.from({ length: 5 }, () => ({
     eventId: 'C01',

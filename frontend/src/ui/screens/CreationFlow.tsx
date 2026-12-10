@@ -9,6 +9,7 @@ import {
 import {
   allocationTotal,
   buildCharacter,
+  isValidAllocation,
   type AttributeAllocation,
 } from '../../engine/creation'
 import { creationNameKeys } from '../../content/creationNames'
@@ -60,15 +61,28 @@ const cardClass = (selected: boolean): string =>
     ? 'border-blood bg-blood/10'
     : 'border-zinc-800 bg-zinc-950 hover:border-zinc-600'
 
+const createCreationSeed = (): string => {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID()
+  }
+
+  const values = new Uint32Array(2)
+  crypto.getRandomValues(values)
+  return `${values[0]}-${values[1]}`
+}
+
 export function CreationFlow({ onCancel, onConfirm }: CreationFlowProps) {
   const { t } = useTranslation()
   const [step, setStep] = useState<CreationStep>(0)
+  const [creationSeed] = useState(() => createCreationSeed())
   const [name, setName] = useState('')
   const [nameAttempt, setNameAttempt] = useState(0)
+  const [usedNameKeys, setUsedNameKeys] = useState<string[]>([])
   const [originId, setOriginId] = useState<string | null>(null)
   const [techniqueId, setTechniqueId] = useState<string | null>(null)
   const [randomTechnique, setRandomTechnique] = useState(false)
   const [techniqueAttempt, setTechniqueAttempt] = useState(0)
+  const [usedTechniqueIds, setUsedTechniqueIds] = useState<string[]>([])
   const [allocation, setAllocation] = useState(initialAllocation)
 
   const origin = origins.find((candidate) => candidate.id === originId) ?? null
@@ -80,7 +94,7 @@ export function CreationFlow({ onCancel, onConfirm }: CreationFlowProps) {
   )
   const character = useMemo(
     () =>
-      origin && technique && name.trim()
+      origin && technique && name.trim() && isValidAllocation(allocation)
         ? buildCharacter({
             id: 'preview-character',
             name: name.trim(),
@@ -118,15 +132,29 @@ export function CreationFlow({ onCancel, onConfirm }: CreationFlowProps) {
   }
 
   const chooseRandomName = () => {
-    const key = createRng(`creation-name:${nameAttempt}`).pick(creationNameKeys)
+    const availableKeys = creationNameKeys.filter((key) => !usedNameKeys.includes(key))
+    const key = createRng(`${creationSeed}:name:${nameAttempt}`).pick(
+      availableKeys.length > 0 ? availableKeys : creationNameKeys,
+    )
     setName(t(key))
+    setUsedNameKeys((keys) =>
+      keys.length + 1 >= creationNameKeys.length ? [] : [...keys, key],
+    )
     setNameAttempt((attempt) => attempt + 1)
   }
 
   const chooseRandomTechnique = () => {
-    const selected = createRng(`creation-technique:${techniqueAttempt}`).pick(techniques)
+    const availableTechniques = techniques.filter(
+      (candidate) => !usedTechniqueIds.includes(candidate.id),
+    )
+    const selected = createRng(`${creationSeed}:technique:${techniqueAttempt}`).pick(
+      availableTechniques.length > 0 ? availableTechniques : techniques,
+    )
     setTechniqueId(selected.id)
     setRandomTechnique(true)
+    setUsedTechniqueIds((ids) =>
+      ids.length + 1 >= techniques.length ? [] : [...ids, selected.id],
+    )
     setTechniqueAttempt((attempt) => attempt + 1)
   }
 
@@ -136,6 +164,7 @@ export function CreationFlow({ onCancel, onConfirm }: CreationFlowProps) {
       if (nextValue < 0 || nextValue > ATTRIBUTE_MAX - ATTRIBUTE_MIN) {
         return current
       }
+
       if (amount > 0 && pointsRemaining <= 0) {
         return current
       }
