@@ -1,0 +1,5 @@
+{
+  "progress": "{{unlocked}} de {{total}} finais descobertos",
+  "lockedTitle": "Final bloqueado",
+  "lockedDescription": "Continue jogando para descobrir este desfecho."
+}

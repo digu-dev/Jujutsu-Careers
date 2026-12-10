@@ -1,0 +1,36 @@
+{
+  "screenTitle": "Técnicas",
+  "bloodScript": {
+    "name": "Escrita de Sangue",
+    "description": "Selos escritos na pele transformam dor em precisão."
+  },
+  "shadowStep": {
+    "name": "Passo das Sombras",
+    "description": "Você desaparece por um instante antes do golpe."
+  },
+  "echoSight": {
+    "name": "Visão de Eco",
+    "description": "Resíduos de energia revelam o que aconteceu aqui."
+  },
+  "ratioTechnique": {
+    "name": "Técnica da Proporção",
+    "description": "Um ponto fraco nasce quando a realidade é dividida com precisão.",
+    "strength": "Converte leitura tática em golpes concentrados.",
+    "limit": "Falha quando o alvo não oferece uma forma estável.",
+    "energyCost": "18 de energia por uso"
+  },
+  "boogieWoogie": {
+    "name": "Boogie Woogie",
+    "description": "Trocas instantâneas quebram a geometria de um confronto.",
+    "strength": "Reposiciona aliados e inimigos no pior momento.",
+    "limit": "Exige alvos perceptíveis e ritmo para funcionar.",
+    "energyCost": "24 de energia por uso"
+  },
+  "strawDoll": {
+    "name": "Boneca de Palha",
+    "description": "Um vínculo material permite ferir o que está distante.",
+    "strength": "Alcança alvos através de vestígios pessoais.",
+    "limit": "Sem um fragmento do alvo, o ritual perde precisão.",
+    "energyCost": "20 de energia por uso"
+  }
+}

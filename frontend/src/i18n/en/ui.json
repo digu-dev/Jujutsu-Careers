@@ -1,0 +1,58 @@
+{
+  "app": {
+    "title": "Jujutsu Career",
+    "subtitle": "Survive the next month."
+  },
+  "home": {
+    "illustration": "Moon over a silent city",
+    "newGame": "New game",
+    "continue": "Continue",
+    "continueWithSave": "Continue · month {{month}} · rank {{rank}}",
+    "noSave": "No saved career",
+    "endings": "Unlocked endings",
+    "settings": "Settings",
+    "back": "Back"
+  },
+  "language": {
+    "label": "Language",
+    "pt": "Portuguese",
+    "en": "English"
+  },
+  "sync": {
+    "synchronized": "Synchronized",
+    "pending": "Pending",
+    "sending": "Sending",
+    "offline": "Offline",
+    "conflict": "Conflict"
+  },
+  "conflict": {
+    "title": "Save conflict",
+    "description": "Two different versions of this career exist. Choose which one survives.",
+    "local": "This device",
+    "remote": "Cloud",
+    "month": "Month {{value}}",
+    "rank": "Rank {{value}}",
+    "revision": "Revision {{value}}",
+    "date": "Date {{value}}",
+    "closed": "Career closed",
+    "active": "Active career",
+    "useLocal": "Use this device",
+    "useRemote": "Use cloud"
+  },
+  "settings": {
+    "title": "Settings",
+    "open": "Settings",
+    "textSize": "Text size",
+    "textSmall": "Small",
+    "textMedium": "Medium",
+    "textLarge": "Large",
+    "sound": "Sound",
+    "soundOn": "On",
+    "soundOff": "Off",
+    "export": "Export save",
+    "exportSlot": "Export slot {{value}}",
+    "deleteAll": "Delete all my data",
+    "deleteConfirm": "Delete all local and remote saves?",
+    "deleteDone": "Data deleted"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "screenTitle": "Origens",
+  "survivor": {
+    "name": "Sobrevivente do Véu",
+    "description": "Você aprendeu a sobreviver onde os feiticeiros não olham.",
+    "bonus": "Força física e cautela; custo baixo."
+  },
+  "clanExile": {
+    "name": "Exilado de Clã",
+    "description": "Seu sangue abriu portas, e depois fechou todas elas.",
+    "bonus": "Inteligência e ambição; custo alto."
+  },
+  "vessel": {
+    "name": "Vaso Marcado",
+    "description": "Há algo dentro de você que nunca dorme completamente.",
+    "bonus": "Energia amaldiçoada e ética; custo alto."
+  },
+  "streetSorcerer": {
+    "name": "Feiticeiro das Ruas",
+    "description": "Sem mestre, sem proteção, apenas instinto e dívida.",
+    "bonus": "Carisma e sociabilidade; custo reduzido."
+  }
+}

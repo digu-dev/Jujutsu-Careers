@@ -1,0 +1,15 @@
+{
+  "open": "Abrir ficha do personagem",
+  "close": "Fechar ficha do personagem",
+  "title": "Ficha do personagem",
+  "rank": "Grau",
+  "attributes": "Atributos",
+  "technique": "Técnica",
+  "bonds": "Vínculos",
+  "history": "Histórico",
+  "flags": "Flags",
+  "empty": "Nada registrado.",
+  "unknown": "Desconhecida",
+  "active": "ativa",
+  "inactive": "inativa"
+}

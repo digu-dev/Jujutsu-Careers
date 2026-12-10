@@ -1,0 +1,23 @@
+{
+  "screenTitle": "Finais",
+  "legend": {
+    "title": "Lenda",
+    "description": "Seu nome atravessou o mundo jujutsu sem pedir licença. Outros agora sobrevivem porque você existiu."
+  },
+  "survivor": {
+    "title": "Sobrevivente",
+    "description": "Você chegou longe o bastante para entender que continuar vivo também é uma forma de condenação."
+  },
+  "cursed": {
+    "title": "Maldito",
+    "description": "A maldição não venceu de uma vez. Ela venceu em pequenas escolhas que pareciam necessárias."
+  },
+  "deathInService": {
+    "title": "Morte em serviço",
+    "description": "Seu último ato protegeu alguém. O mundo não parou para agradecer."
+  },
+  "deserter": {
+    "title": "Desertor",
+    "description": "Você deixou o sistema para trás. Ele ainda sabe onde encontrar você."
+  }
+}

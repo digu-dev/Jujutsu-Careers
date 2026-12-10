@@ -1,0 +1,36 @@
+{
+  "screenTitle": "Techniques",
+  "bloodScript": {
+    "name": "Blood Script",
+    "description": "Marks written on skin turn pain into precision."
+  },
+  "shadowStep": {
+    "name": "Shadow Step",
+    "description": "You vanish for a heartbeat before the strike."
+  },
+  "echoSight": {
+    "name": "Echo Sight",
+    "description": "Traces of cursed energy reveal what happened here."
+  },
+  "ratioTechnique": {
+    "name": "Ratio Technique",
+    "description": "A weak point appears when reality is divided with precision.",
+    "strength": "Turns tactical reading into concentrated strikes.",
+    "limit": "It fails when the target has no stable shape.",
+    "energyCost": "18 energy per use"
+  },
+  "boogieWoogie": {
+    "name": "Boogie Woogie",
+    "description": "Instant swaps break the geometry of a confrontation.",
+    "strength": "Repositions allies and enemies at the worst moment.",
+    "limit": "It requires visible targets and a working rhythm.",
+    "energyCost": "24 energy per use"
+  },
+  "strawDoll": {
+    "name": "Straw Doll",
+    "description": "A material link lets you hurt what is far away.",
+    "strength": "Reaches targets through personal remnants.",
+    "limit": "Without a piece of the target, the ritual loses precision.",
+    "energyCost": "20 energy per use"
+  }
+}

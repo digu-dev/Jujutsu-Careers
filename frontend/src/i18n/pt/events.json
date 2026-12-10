@@ -1,0 +1,301 @@
+{
+  "screenTitle": "Eventos",
+  "game": {
+    "status": "Status da carreira",
+    "noEvent": "Nenhum evento disponível.",
+    "month": "Mês",
+    "rank": "Grau",
+    "health": "Vida",
+    "energy": "Energia",
+    "stress": "Estresse",
+    "continue": "Continuar",
+    "difficulty": "Dificuldade: {{value}}",
+    "easy": "Fácil",
+    "risky": "Arriscado",
+    "dangerous": "Perigoso",
+    "deathWarning": "Risco elevado de morte",
+    "result": "Resultado"
+  },
+  "combat": {
+    "eyebrow": "Combate",
+    "enemyRank": "Grau {{rank}}",
+    "enemyHealth": "Vida da maldição",
+    "round": "Rodada {{current}} de {{total}}",
+    "choosePosture": "Escolha uma postura",
+    "log": {
+      "title": "Log",
+      "empty": "O silêncio termina quando você decide."
+    },
+    "result": "Você venceu {{playerWins}} rodadas; o inimigo venceu {{enemyWins}}.",
+    "continue": "Continuar",
+    "postures": {
+      "attack": "Atacar",
+      "defend": "Defender",
+      "technique": "Técnica",
+      "observe": "Observar",
+      "flee": "Fugir"
+    },
+    "outcomes": {
+      "victory": "Vitória",
+      "defeat": "Derrota",
+      "escape": "Fuga",
+      "narrow-survival": "Sobrevivência por um fio"
+    }
+  },
+  "quietPatrol": {
+    "title": "Patrulha sob a chuva",
+    "description": "As ruas parecem vazias, mas o silêncio acompanha seus passos.",
+    "choice": "Investigar o beco antes de seguir",
+    "outcome": "Você encontra marcas recentes e retorna antes que a noite feche a armadilha."
+  },
+  "cursedMarket": {
+    "title": "Mercado amaldiçoado",
+    "description": "Um mercado abandonado ainda troca promessas por memórias.",
+    "choice": "Ler os resíduos de energia",
+    "outcome": "A leitura revela uma rota segura entre as barracas apodrecidas."
+  },
+  "trainingYard": {
+    "title": "Pátio de treinamento",
+    "description": "O chão está marcado por golpes de quem não teve tempo de aprender.",
+    "choice": "Repetir o golpe até os músculos falharem",
+    "outcome": "A dor ensina uma precisão que nenhum instrutor poderia oferecer."
+  },
+  "oldWard": {
+    "title": "A ala antiga",
+    "description": "Uma porta selada pulsa como um coração enterrado.",
+    "choice": "Romper o selo",
+    "outcome": "O selo cede. Algo do outro lado agora sabe seu nome."
+  },
+  "sealedRoom": {
+    "title": "Sala selada",
+    "description": "O ar pesa. A maldição dentro da sala está acordada.",
+    "choice": "Entrar sem esperar reforços",
+    "outcome": "Você sobrevive à presença, mas deixa parte de si naquela escuridão."
+  },
+  "nightHunt": {
+    "title": "Caçada noturna",
+    "description": "A cidade dorme enquanto uma maldição caça entre os prédios.",
+    "choice": "Seguir o rastro até o fim",
+    "outcome": "O rastro termina em sangue. A criatura também pode estar seguindo você."
+  },
+  "mentorCall": {
+    "title": "Chamado do mentor",
+    "description": "Uma mensagem curta pede que você compareça sozinho.",
+    "choice": "Atender ao chamado",
+    "outcome": "O mentor entrega uma missão que não será registrada em lugar algum."
+  },
+  "bloodOath": {
+    "title": "Pacto de sangue",
+    "description": "A promessa oferece poder imediato e uma dívida sem prazo.",
+    "choice": "Aceitar o pacto",
+    "outcome": "O sangue sela o acordo. A próxima cobrança já começou."
+  },
+  "lostCharm": {
+    "title": "Amuleto perdido",
+    "description": "Alguém deixou para trás um objeto que ainda guarda calor.",
+    "choice": "Procurar quem o perdeu",
+    "outcome": "Você devolve o amuleto e recebe um olhar que pesa mais que gratidão."
+  },
+  "shadowDeal": {
+    "title": "Acordo nas sombras",
+    "description": "Uma voz oferece informação em troca de um favor futuro.",
+    "choice": "Ouvir a proposta",
+    "outcome": "A informação é verdadeira. O favor será cobrado quando doer mais."
+  },
+  "safeHouse": {
+    "title": "Casa segura",
+    "description": "Por uma noite, as paredes parecem capazes de manter o mundo do lado de fora.",
+    "choice": "Descansar até o amanhecer",
+    "outcome": "Você recupera o fôlego, mas a sensação de estar sendo observado permanece."
+  },
+  "finalExam": {
+    "title": "Exame final",
+    "description": "O exame não mede talento. Mede o que você aceita perder.",
+    "choice": "Encarar o teste",
+    "outcome": "A resposta fica registrada no seu corpo antes de chegar aos avaliadores."
+  },
+  "H01": {
+    "variant1": {
+      "title": "A convocação sem rosto",
+      "description": "Um envelope sem remetente espera no armário. O selo traz o símbolo de uma família apagada."
+    },
+    "variant2": {
+      "title": "O nome sob a tinta",
+      "description": "A ordem parece simples. Uma linha raspada revela que alguém já tentou escondê-la."
+    }
+  },
+  "H01_observe": {
+    "label": "Observar a mensagem antes de agir",
+    "outcome": "Você identifica uma armadilha administrativa e guarda a informação para depois."
+  },
+  "H01_intervene": {
+    "label": "Questionar quem enviou a ordem",
+    "outcome": "A resposta não vem. Uma porta se fecha, e seu nome entra numa lista silenciosa."
+  },
+  "H02": {
+    "variant1": {
+      "title": "O arquivo que respira",
+      "description": "No depósito, uma pasta pulsa dentro da gaveta. Cada batida acompanha uma memória que não é sua."
+    },
+    "variant2": {
+      "title": "Cinzas no registro",
+      "description": "As páginas queimaram por dentro. Ainda assim, uma voz continua lendo os nomes."
+    }
+  },
+  "H02_seal": {
+    "label": "Selar o arquivo à força",
+    "outcome": "O pulso para. O silêncio deixado no lugar exige algo em troca."
+  },
+  "H02_listen": {
+    "label": "Escutar o que há entre as páginas",
+    "outcome": "A voz revela uma verdade útil e leva um fragmento de sua calma."
+  },
+  "T01": {
+    "variant1": {
+      "title": "O pátio sem testemunhas",
+      "description": "O treino começa depois que todos vão embora. O alvo continua de pé, embora ninguém o tenha deixado ali."
+    },
+    "variant2": {
+      "title": "A marca no concreto",
+      "description": "Cada golpe abre a mesma rachadura. Do outro lado, alguma coisa aprende seu ritmo."
+    }
+  },
+  "T01_repeat": {
+    "label": "Repetir o golpe até quebrar o limite",
+    "outcome": "Seu corpo grava a violência. A técnica melhora, mas o descanso parece impossível."
+  },
+  "T01_refine": {
+    "label": "Parar e corrigir a forma",
+    "outcome": "Você perde força bruta e ganha controle sobre o erro que quase ninguém percebe."
+  },
+  "T02": {
+    "variant1": {
+      "title": "A sala de pressão",
+      "description": "As paredes se aproximam um pouco a cada minuto. O instrutor observa sem piscar."
+    },
+    "variant2": {
+      "title": "Respirar sob a barreira",
+      "description": "A barreira pesa sobre seus pulmões. O exercício termina quando alguém desistir."
+    }
+  },
+  "T02_endure": {
+    "label": "Continuar apesar da pressão",
+    "outcome": "Você atravessa a barreira no limite. A energia obedece, mas cobra do corpo."
+  },
+  "T02_retreat": {
+    "label": "Recuar e estudar o padrão",
+    "outcome": "Você abandona a marca perfeita e encontra uma falha que poderá explorar depois."
+  },
+  "M01": {
+    "variant1": {
+      "title": "A estação sem saída",
+      "description": "Os trens passam vazios. Algo usa os túneis para mover pessoas que ninguém procura."
+    },
+    "variant2": {
+      "title": "Chamado no subterrâneo",
+      "description": "Um pedido de socorro repete-se nos alto-falantes. O som vem de uma plataforma demolida."
+    }
+  },
+  "M01_bait": {
+    "label": "Usar um isca humana falsa",
+    "outcome": "A maldição segue o chamado. Você salva o alvo, mas aprende quanto uma voz pode parecer viva."
+  },
+  "M01_wait": {
+    "label": "Esperar a próxima aparição",
+    "outcome": "Você mapeia o padrão e deixa a presa escapar. A missão fica mais segura, não mais limpa."
+  },
+  "M02": {
+    "variant1": {
+      "title": "A barreira incompleta",
+      "description": "O perímetro foi montado às pressas. Dentro dele, a noite tem regras diferentes."
+    },
+    "variant2": {
+      "title": "O mapa que se move",
+      "description": "As ruas desenhadas mudam quando você desvia os olhos. A saída não está no mesmo lugar duas vezes."
+    }
+  },
+  "M02_break": {
+    "label": "Romper a barreira pelo centro",
+    "outcome": "A barreira cede com um grito. O caminho abre, e algo percebe quem o abriu."
+  },
+  "M02_map": {
+    "label": "Desenhar uma rota alternativa",
+    "outcome": "Você troca velocidade por contexto e encontra uma saída que ninguém havia registrado."
+  },
+  "S01": {
+    "variant1": {
+      "title": "O novato no corredor",
+      "description": "Um feiticeiro recém-chegado segura o uniforme como se fosse uma dívida. Ninguém para para explicar."
+    },
+    "variant2": {
+      "title": "A refeição intacta",
+      "description": "Há um prato frio na sala comum. A pessoa que o deixou ainda espera ser convidada."
+    }
+  },
+  "S01_share": {
+    "label": "Dividir o que você sabe",
+    "outcome": "O novato escuta. A confiança nasce pequena, mas pode crescer onde o medo não alcança."
+  },
+  "S01_dismiss": {
+    "label": "Mandá-lo aprender sozinho",
+    "outcome": "Você preserva seu tempo. O corredor fica mais silencioso e menos disposto a ajudá-lo."
+  },
+  "S02": {
+    "variant1": {
+      "title": "A pergunta do mentor",
+      "description": "Seu mentor pergunta sobre a última missão. Ele já sabe a resposta que você pretende esconder."
+    },
+    "variant2": {
+      "title": "O relatório incompleto",
+      "description": "Uma página desapareceu do relatório. O espaço vazio pesa mais que os fatos escritos."
+    }
+  },
+  "S02_confess": {
+    "label": "Contar o que realmente aconteceu",
+    "outcome": "A verdade dói menos que a espera. Por enquanto, o mentor permanece ao seu lado."
+  },
+  "S02_lie": {
+    "label": "Entregar uma versão aceitável",
+    "outcome": "A mentira passa pela sala. Ela continuará esperando no instante certo para cobrar."
+  },
+  "S04": {
+    "variant1": {
+      "title": "O desafio no telhado",
+      "description": "Um colega bloqueia a passagem. A cidade abaixo assiste sem saber que um duelo começou."
+    },
+    "variant2": {
+      "title": "A dívida de honra",
+      "description": "O convite vem com uma lâmina sobre a mesa. Recusar também será uma resposta."
+    }
+  },
+  "S04_accept": {
+    "label": "Aceitar o duelo",
+    "outcome": "Você aceita a violência como linguagem. A vitória poderá ser respeitada ou temida."
+  },
+  "S04_refuse": {
+    "label": "Recusar sem baixar os olhos",
+    "outcome": "Você mantém o controle da noite. O insulto permanece e encontrará outra ocasião."
+  },
+  "C01": {
+    "variant1": {
+      "title": "O corredor dos dentes",
+      "description": "A maldição fechou o corredor com ossos. Cada luz acesa revela uma boca diferente."
+    },
+    "variant2": {
+      "title": "O sino no prédio vazio",
+      "description": "Um sino toca dentro do prédio abandonado. A coisa que responde já sabe sua técnica."
+    }
+  },
+  "C01_advance": {
+    "label": "Avançar antes que ela se esconda",
+    "outcome": "Você força o confronto. O golpe é decisivo, mas o medo não sai junto com o sangue."
+  },
+  "C01_prepare": {
+    "label": "Ler o padrão da maldição",
+    "outcome": "Você cede alguns segundos e encontra uma abertura. A criatura também aprende com sua espera."
+  },
+  "combatTest": {
+    "title": "Confronto de teste",
+    "description": "Uma maldição bloqueia o caminho."
+  }
+}

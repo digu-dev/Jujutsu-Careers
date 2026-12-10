@@ -1,0 +1,42 @@
+{
+  "screenTitle": "Important people",
+  "nightCurse": {
+    "name": "Night curse"
+  },
+  "testCurse": {
+    "name": "Test curse"
+  },
+  "c01Curse": {
+    "name": "Curse of the empty bell"
+  },
+  "nanami": {
+    "name": "Kento Nanami",
+    "role": "Mentor",
+    "milestones": "30: trust; 60: shared discipline; 90: legacy"
+  },
+  "maki": {
+    "name": "Maki Zenin",
+    "role": "Colleague",
+    "milestones": "30: respect; 60: mutual cover; 90: brotherhood"
+  },
+  "panda": {
+    "name": "Panda",
+    "role": "Colleague",
+    "milestones": "30: companionship; 60: confession; 90: loyalty"
+  },
+  "noritoshi": {
+    "name": "Noritoshi Kamo",
+    "role": "Rival",
+    "milestones": "30: truce; 60: recognition; 90: honored rivalry"
+  },
+  "shoko": {
+    "name": "Shoko Ieiri",
+    "role": "Old ally",
+    "milestones": "30: treatment; 60: clinical trust; 90: last resort"
+  },
+  "meiMei": {
+    "name": "Mei Mei",
+    "role": "Informant",
+    "milestones": "30: fair price; 60: rare information; 90: privileged access"
+  }
+}

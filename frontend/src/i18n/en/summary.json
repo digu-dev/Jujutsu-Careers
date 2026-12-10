@@ -1,0 +1,10 @@
+{
+  "eyebrow": "Closing",
+  "title": "Monthly summary",
+  "month": "Month {{value}} completed",
+  "attributes": "Attribute changes",
+  "bonds": "Bond changes",
+  "rank": "Rank",
+  "empty": "No changes recorded.",
+  "continue": "Continue career"
+}

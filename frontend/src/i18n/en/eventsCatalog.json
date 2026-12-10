@@ -1,0 +1,922 @@
+{
+  "C03": {
+    "variant1": {
+      "title": "Perimeter crisis C03",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C03",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C03",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C03"
+  },
+  "T06": {
+    "variant1": {
+      "title": "Training in ruins T06",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T06",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T06",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T06"
+  },
+  "H05": {
+    "variant1": {
+      "title": "Forbidden record H05",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H05",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H05",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H05"
+  },
+  "M07": {
+    "variant1": {
+      "title": "Mission without witnesses M07",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M07",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M07",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M07"
+  },
+  "S05": {
+    "variant1": {
+      "title": "Talk in the hall S05",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S05",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S05",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S05"
+  },
+  "M06": {
+    "variant1": {
+      "title": "Mission without witnesses M06",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M06",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M06",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M06"
+  },
+  "C07": {
+    "variant1": {
+      "title": "Perimeter crisis C07",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C07",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C07",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C07"
+  },
+  "C02": {
+    "variant1": {
+      "title": "Perimeter crisis C02",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C02",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C02",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C02"
+  },
+  "H09": {
+    "variant1": {
+      "title": "Forbidden record H09",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H09",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H09",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H09"
+  },
+  "M10": {
+    "variant1": {
+      "title": "Mission without witnesses M10",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M10",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M10",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M10"
+  },
+  "M04": {
+    "variant1": {
+      "title": "Mission without witnesses M04",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M04",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M04",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M04"
+  },
+  "S03": {
+    "variant1": {
+      "title": "Talk in the hall S03",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S03",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S03",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S03"
+  },
+  "H04": {
+    "variant1": {
+      "title": "Forbidden record H04",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H04",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H04",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H04"
+  },
+  "H10": {
+    "variant1": {
+      "title": "Forbidden record H10",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H10",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H10",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H10"
+  },
+  "M03": {
+    "variant1": {
+      "title": "Mission without witnesses M03",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M03",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M03",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M03"
+  },
+  "T07": {
+    "variant1": {
+      "title": "Training in ruins T07",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T07",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T07",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T07"
+  },
+  "C10": {
+    "variant1": {
+      "title": "Perimeter crisis C10",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C10",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C10",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C10"
+  },
+  "C09": {
+    "variant1": {
+      "title": "Perimeter crisis C09",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C09",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C09",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C09"
+  },
+  "C06": {
+    "variant1": {
+      "title": "Perimeter crisis C06",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C06",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C06",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C06"
+  },
+  "C08": {
+    "variant1": {
+      "title": "Perimeter crisis C08",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C08",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C08",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C08"
+  },
+  "T10": {
+    "variant1": {
+      "title": "Training in ruins T10",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T10",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T10",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T10"
+  },
+  "T04": {
+    "variant1": {
+      "title": "Training in ruins T04",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T04",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T04",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T04"
+  },
+  "H06": {
+    "variant1": {
+      "title": "Forbidden record H06",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H06",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H06",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H06"
+  },
+  "C05": {
+    "variant1": {
+      "title": "Perimeter crisis C05",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C05",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C05",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C05"
+  },
+  "M05": {
+    "variant1": {
+      "title": "Mission without witnesses M05",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M05",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M05",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M05"
+  },
+  "T03": {
+    "variant1": {
+      "title": "Training in ruins T03",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T03",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T03",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T03"
+  },
+  "S09": {
+    "variant1": {
+      "title": "Talk in the hall S09",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S09",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S09",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S09"
+  },
+  "H08": {
+    "variant1": {
+      "title": "Forbidden record H08",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H08",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H08",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H08"
+  },
+  "S08": {
+    "variant1": {
+      "title": "Talk in the hall S08",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S08",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S08",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S08"
+  },
+  "C04": {
+    "variant1": {
+      "title": "Perimeter crisis C04",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The barrier fails C04",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Alarm in the dark C04",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse C04"
+  },
+  "S07": {
+    "variant1": {
+      "title": "Talk in the hall S07",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S07",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S07",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S07"
+  },
+  "T09": {
+    "variant1": {
+      "title": "Training in ruins T09",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T09",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T09",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T09"
+  },
+  "M09": {
+    "variant1": {
+      "title": "Mission without witnesses M09",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M09",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M09",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M09"
+  },
+  "H07": {
+    "variant1": {
+      "title": "Forbidden record H07",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H07",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H07",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H07"
+  },
+  "M08": {
+    "variant1": {
+      "title": "Mission without witnesses M08",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The interrupted call M08",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Erased trail M08",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse M08"
+  },
+  "H03": {
+    "variant1": {
+      "title": "Forbidden record H03",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "Memory returns H03",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Ashes in the file H03",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse H03"
+  },
+  "S10": {
+    "variant1": {
+      "title": "Talk in the hall S10",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S10",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S10",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S10"
+  },
+  "T08": {
+    "variant1": {
+      "title": "Training in ruins T08",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T08",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T08",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T08"
+  },
+  "T05": {
+    "variant1": {
+      "title": "Training in ruins T05",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The lesson that bleeds T05",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Last repetition T05",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse T05"
+  },
+  "S06": {
+    "variant1": {
+      "title": "Talk in the hall S06",
+      "description": "The night leaves a short task. Whatever remains behind will have a price."
+    },
+    "variant2": {
+      "title": "The delayed answer S06",
+      "description": "The same situation changes when you look again. Nothing about it feels accidental."
+    },
+    "variant3": {
+      "title": "Silence between two S06",
+      "description": "A simple choice closes one door and leaves another open for something worse."
+    },
+    "choiceA": {
+      "label": "Accept the immediate cost",
+      "outcome": "You move forward, but the consequence is marked into your body."
+    },
+    "choiceB": {
+      "label": "Preserve a way out",
+      "outcome": "You avoid the worst for now and leave the future a larger debt."
+    },
+    "enemy": "Curse S06"
+  }
+}

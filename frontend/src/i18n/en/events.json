@@ -1,0 +1,301 @@
+{
+  "screenTitle": "Events",
+  "game": {
+    "status": "Career status",
+    "noEvent": "No event available.",
+    "month": "Month",
+    "rank": "Rank",
+    "health": "Health",
+    "energy": "Energy",
+    "stress": "Stress",
+    "continue": "Continue",
+    "difficulty": "Difficulty: {{value}}",
+    "easy": "Easy",
+    "risky": "Risky",
+    "dangerous": "Dangerous",
+    "deathWarning": "High death risk",
+    "result": "Result"
+  },
+  "combat": {
+    "eyebrow": "Combat",
+    "enemyRank": "Rank {{rank}}",
+    "enemyHealth": "Curse health",
+    "round": "Round {{current}} of {{total}}",
+    "choosePosture": "Choose a posture",
+    "log": {
+      "title": "Log",
+      "empty": "Silence ends when you decide."
+    },
+    "result": "You won {{playerWins}} rounds; the enemy won {{enemyWins}}.",
+    "continue": "Continue",
+    "postures": {
+      "attack": "Attack",
+      "defend": "Defend",
+      "technique": "Technique",
+      "observe": "Observe",
+      "flee": "Flee"
+    },
+    "outcomes": {
+      "victory": "Victory",
+      "defeat": "Defeat",
+      "escape": "Escape",
+      "narrow-survival": "Narrow survival"
+    }
+  },
+  "quietPatrol": {
+    "title": "Patrol in the rain",
+    "description": "The streets look empty, but silence follows your steps.",
+    "choice": "Search the alley before moving on",
+    "outcome": "You find fresh marks and leave before the night closes its trap."
+  },
+  "cursedMarket": {
+    "title": "Cursed market",
+    "description": "An abandoned market still trades promises for memories.",
+    "choice": "Read the cursed residue",
+    "outcome": "The reading reveals a safe route between the rotting stalls."
+  },
+  "trainingYard": {
+    "title": "Training yard",
+    "description": "The ground is scarred by blows from people who had no time to learn.",
+    "choice": "Repeat the strike until your muscles fail",
+    "outcome": "Pain teaches a precision no instructor could offer."
+  },
+  "oldWard": {
+    "title": "The old ward",
+    "description": "A sealed door pulses like a buried heart.",
+    "choice": "Break the seal",
+    "outcome": "The seal gives way. Something on the other side knows your name."
+  },
+  "sealedRoom": {
+    "title": "Sealed room",
+    "description": "The air grows heavy. The curse inside is awake.",
+    "choice": "Enter without waiting for backup",
+    "outcome": "You survive the presence, but leave part of yourself in the dark."
+  },
+  "nightHunt": {
+    "title": "Night hunt",
+    "description": "The city sleeps while a curse hunts between its buildings.",
+    "choice": "Follow the trail to its end",
+    "outcome": "The trail ends in blood. The creature may be following you too."
+  },
+  "mentorCall": {
+    "title": "Mentor's call",
+    "description": "A short message asks you to come alone.",
+    "choice": "Answer the call",
+    "outcome": "Your mentor gives you a mission that will not be recorded anywhere."
+  },
+  "bloodOath": {
+    "title": "Blood oath",
+    "description": "The promise offers immediate power and a debt without a deadline.",
+    "choice": "Accept the oath",
+    "outcome": "Blood seals the agreement. The next payment has already begun."
+  },
+  "lostCharm": {
+    "title": "Lost charm",
+    "description": "Someone left behind an object that still holds warmth.",
+    "choice": "Find its owner",
+    "outcome": "You return the charm and receive a look heavier than gratitude."
+  },
+  "shadowDeal": {
+    "title": "Deal in the shadows",
+    "description": "A voice offers information in exchange for a future favor.",
+    "choice": "Hear the offer",
+    "outcome": "The information is true. The favor will be collected when it hurts most."
+  },
+  "safeHouse": {
+    "title": "Safe house",
+    "description": "For one night, the walls seem able to keep the world outside.",
+    "choice": "Rest until dawn",
+    "outcome": "You regain your breath, but the feeling of being watched remains."
+  },
+  "finalExam": {
+    "title": "Final exam",
+    "description": "The exam does not measure talent. It measures what you accept losing.",
+    "choice": "Face the test",
+    "outcome": "The answer is written into your body before it reaches the evaluators."
+  },
+  "H01": {
+    "variant1": {
+      "title": "The faceless summons",
+      "description": "An envelope with no sender waits in your locker. Its seal bears the mark of an erased family."
+    },
+    "variant2": {
+      "title": "The name beneath the ink",
+      "description": "The order seems simple. A scraped line reveals that someone tried to hide it."
+    }
+  },
+  "H01_observe": {
+    "label": "Study the message before acting",
+    "outcome": "You identify an administrative trap and keep the information for later."
+  },
+  "H01_intervene": {
+    "label": "Question who sent the order",
+    "outcome": "No answer comes. A door closes, and your name enters a silent list."
+  },
+  "H02": {
+    "variant1": {
+      "title": "The breathing file",
+      "description": "In the archive, a folder pulses inside a drawer. Each beat carries a memory that is not yours."
+    },
+    "variant2": {
+      "title": "Ashes in the record",
+      "description": "The pages burned from within. A voice still reads the names."
+    }
+  },
+  "H02_seal": {
+    "label": "Force a seal over the file",
+    "outcome": "The pulse stops. The silence left behind demands something in return."
+  },
+  "H02_listen": {
+    "label": "Listen between the pages",
+    "outcome": "The voice reveals something useful and takes a fragment of your calm."
+  },
+  "T01": {
+    "variant1": {
+      "title": "The empty training yard",
+      "description": "Training begins after everyone leaves. The target still stands, though no one left it there."
+    },
+    "variant2": {
+      "title": "The crack in concrete",
+      "description": "Every strike opens the same crack. Something on the other side learns your rhythm."
+    }
+  },
+  "T01_repeat": {
+    "label": "Repeat the strike past your limit",
+    "outcome": "Your body records the violence. The technique improves, but rest feels impossible."
+  },
+  "T01_refine": {
+    "label": "Stop and correct your form",
+    "outcome": "You lose brute force and gain control over the mistake few can see."
+  },
+  "T02": {
+    "variant1": {
+      "title": "The pressure room",
+      "description": "The walls move closer each minute. The instructor watches without blinking."
+    },
+    "variant2": {
+      "title": "Breathing under the barrier",
+      "description": "The barrier weighs on your lungs. The exercise ends when someone gives in."
+    }
+  },
+  "T02_endure": {
+    "label": "Continue through the pressure",
+    "outcome": "You cross the barrier at the limit. Energy obeys, but charges the body."
+  },
+  "T02_retreat": {
+    "label": "Withdraw and study the pattern",
+    "outcome": "You abandon the perfect mark and find a flaw to exploit later."
+  },
+  "M01": {
+    "variant1": {
+      "title": "The station with no exit",
+      "description": "The trains pass empty. Something uses the tunnels to move people no one seeks."
+    },
+    "variant2": {
+      "title": "A call underground",
+      "description": "A plea for help repeats over the speakers. The sound comes from a demolished platform."
+    }
+  },
+  "M01_bait": {
+    "label": "Use a false human lure",
+    "outcome": "The curse follows the call. You save the target, but learn how alive a voice can sound."
+  },
+  "M01_wait": {
+    "label": "Wait for the next appearance",
+    "outcome": "You map the pattern and let the prey escape. The mission is safer, not cleaner."
+  },
+  "M02": {
+    "variant1": {
+      "title": "The incomplete barrier",
+      "description": "The perimeter was rushed. Inside it, the night follows different rules."
+    },
+    "variant2": {
+      "title": "The moving map",
+      "description": "The streets change when you look away. The exit is never in the same place twice."
+    }
+  },
+  "M02_break": {
+    "label": "Break the barrier through its center",
+    "outcome": "The barrier yields with a scream. The path opens, and something notices who opened it."
+  },
+  "M02_map": {
+    "label": "Draw an alternate route",
+    "outcome": "You trade speed for context and find an exit no one had recorded."
+  },
+  "S01": {
+    "variant1": {
+      "title": "The novice in the hall",
+      "description": "A new sorcerer grips the uniform like a debt. No one stops to explain."
+    },
+    "variant2": {
+      "title": "The untouched meal",
+      "description": "A cold plate waits in the common room. Its owner is still waiting to be invited."
+    }
+  },
+  "S01_share": {
+    "label": "Share what you know",
+    "outcome": "The novice listens. Trust begins small, but can grow where fear cannot."
+  },
+  "S01_dismiss": {
+    "label": "Tell them to learn alone",
+    "outcome": "You preserve your time. The hall grows quieter and less willing to help them."
+  },
+  "S02": {
+    "variant1": {
+      "title": "The mentor's question",
+      "description": "Your mentor asks about the last mission. They already know what you plan to hide."
+    },
+    "variant2": {
+      "title": "The incomplete report",
+      "description": "A page is missing from the report. The blank weighs more than the written facts."
+    }
+  },
+  "S02_confess": {
+    "label": "Tell what really happened",
+    "outcome": "Truth hurts less than waiting. For now, your mentor stays beside you."
+  },
+  "S02_lie": {
+    "label": "Submit an acceptable version",
+    "outcome": "The lie passes through the room. It will wait for the right moment to collect."
+  },
+  "S04": {
+    "variant1": {
+      "title": "The rooftop challenge",
+      "description": "A colleague blocks the way. The city watches without knowing a duel has begun."
+    },
+    "variant2": {
+      "title": "A debt of honor",
+      "description": "The invitation arrives with a blade on the table. Refusing will also be an answer."
+    }
+  },
+  "S04_accept": {
+    "label": "Accept the duel",
+    "outcome": "You accept violence as a language. Victory may earn respect or fear."
+  },
+  "S04_refuse": {
+    "label": "Refuse without lowering your eyes",
+    "outcome": "You keep control of the night. The insult remains and will find another occasion."
+  },
+  "C01": {
+    "variant1": {
+      "title": "The corridor of teeth",
+      "description": "The curse sealed the corridor with bones. Each light reveals a different mouth."
+    },
+    "variant2": {
+      "title": "The bell in the empty building",
+      "description": "A bell rings inside the abandoned building. What answers already knows your technique."
+    }
+  },
+  "C01_advance": {
+    "label": "Advance before it can hide",
+    "outcome": "You force the confrontation. The strike is decisive, but fear does not leave with the blood."
+  },
+  "C01_prepare": {
+    "label": "Read the curse's pattern",
+    "outcome": "You give up a few seconds and find an opening. The creature also learns from your patience."
+  },
+  "combatTest": {
+    "title": "Test confrontation",
+    "description": "A curse blocks your path."
+  }
+}

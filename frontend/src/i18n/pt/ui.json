@@ -1,0 +1,58 @@
+{
+  "app": {
+    "title": "Jujutsu Career",
+    "subtitle": "Sobreviva ao próximo mês."
+  },
+  "home": {
+    "illustration": "Lua sobre uma cidade silenciosa",
+    "newGame": "Novo jogo",
+    "continue": "Continuar",
+    "continueWithSave": "Continuar · mês {{month}} · grau {{rank}}",
+    "noSave": "Nenhuma carreira salva",
+    "endings": "Finais desbloqueados",
+    "settings": "Configurações",
+    "back": "Voltar"
+  },
+  "language": {
+    "label": "Idioma",
+    "pt": "Português",
+    "en": "Inglês"
+  },
+  "sync": {
+    "synchronized": "Sincronizado",
+    "pending": "Pendente",
+    "sending": "Enviando",
+    "offline": "Offline",
+    "conflict": "Conflito"
+  },
+  "conflict": {
+    "title": "Conflito de gravação",
+    "description": "Existem duas versões diferentes desta carreira. Escolha qual deve sobreviver.",
+    "local": "Este dispositivo",
+    "remote": "Nuvem",
+    "month": "Mês {{value}}",
+    "rank": "Grau {{value}}",
+    "revision": "Revisão {{value}}",
+    "date": "Data {{value}}",
+    "closed": "Carreira encerrada",
+    "active": "Carreira ativa",
+    "useLocal": "Usar este dispositivo",
+    "useRemote": "Usar nuvem"
+  },
+  "settings": {
+    "title": "Configurações",
+    "open": "Configurações",
+    "textSize": "Tamanho do texto",
+    "textSmall": "Pequeno",
+    "textMedium": "Médio",
+    "textLarge": "Grande",
+    "sound": "Som",
+    "soundOn": "Ligado",
+    "soundOff": "Desligado",
+    "export": "Exportar save",
+    "exportSlot": "Exportar slot {{value}}",
+    "deleteAll": "Apagar todos os meus dados",
+    "deleteConfirm": "Apagar todos os saves locais e remotos?",
+    "deleteDone": "Dados apagados"
+  }
+}

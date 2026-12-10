@@ -1,0 +1,42 @@
+{
+  "screenTitle": "Pessoas importantes",
+  "nightCurse": {
+    "name": "Maldição da noite"
+  },
+  "testCurse": {
+    "name": "Maldição de teste"
+  },
+  "c01Curse": {
+    "name": "Maldição do sino vazio"
+  },
+  "nanami": {
+    "name": "Kento Nanami",
+    "role": "Mestre",
+    "milestones": "30: confiança; 60: disciplina compartilhada; 90: legado"
+  },
+  "maki": {
+    "name": "Maki Zenin",
+    "role": "Colega",
+    "milestones": "30: respeito; 60: cobertura mútua; 90: irmandade"
+  },
+  "panda": {
+    "name": "Panda",
+    "role": "Colega",
+    "milestones": "30: companheirismo; 60: confissão; 90: lealdade"
+  },
+  "noritoshi": {
+    "name": "Noritoshi Kamo",
+    "role": "Rival",
+    "milestones": "30: trégua; 60: reconhecimento; 90: rivalidade honrada"
+  },
+  "shoko": {
+    "name": "Shoko Ieiri",
+    "role": "Aliada velha",
+    "milestones": "30: atendimento; 60: confiança clínica; 90: último recurso"
+  },
+  "meiMei": {
+    "name": "Mei Mei",
+    "role": "Informante",
+    "milestones": "30: preço justo; 60: informação rara; 90: acesso privilegiado"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "eyebrow": "Fechamento",
+  "title": "Resumo do mês",
+  "month": "Mês {{value}} concluído",
+  "attributes": "Variação de atributos",
+  "bonds": "Variação de vínculos",
+  "rank": "Grau",
+  "empty": "Nenhuma mudança registrada.",
+  "continue": "Continuar carreira"
+}

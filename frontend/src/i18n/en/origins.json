@@ -1,0 +1,23 @@
+{
+  "screenTitle": "Origins",
+  "survivor": {
+    "name": "Veil Survivor",
+    "description": "You learned to survive where sorcerers refuse to look.",
+    "bonus": "Physical strength and caution; low cost."
+  },
+  "clanExile": {
+    "name": "Clan Exile",
+    "description": "Your blood opened doors, then closed every one of them.",
+    "bonus": "Intelligence and ambition; high cost."
+  },
+  "vessel": {
+    "name": "Marked Vessel",
+    "description": "Something inside you never fully goes to sleep.",
+    "bonus": "Cursed energy and ethics; high cost."
+  },
+  "streetSorcerer": {
+    "name": "Street Sorcerer",
+    "description": "No master, no protection, only instinct and debt.",
+    "bonus": "Charisma and sociability; reduced cost."
+  }
+}

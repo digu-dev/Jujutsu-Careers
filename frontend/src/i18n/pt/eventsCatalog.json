@@ -1,0 +1,922 @@
+{
+  "C03": {
+    "variant1": {
+      "title": "Crise no perímetro C03",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C03",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C03",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C03"
+  },
+  "T06": {
+    "variant1": {
+      "title": "Treino em ruínas T06",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T06",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T06",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T06"
+  },
+  "H05": {
+    "variant1": {
+      "title": "Registro proibido H05",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H05",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H05",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H05"
+  },
+  "M07": {
+    "variant1": {
+      "title": "Missão sem testemunhas M07",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M07",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M07",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M07"
+  },
+  "S05": {
+    "variant1": {
+      "title": "Conversa no corredor S05",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S05",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S05",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S05"
+  },
+  "M06": {
+    "variant1": {
+      "title": "Missão sem testemunhas M06",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M06",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M06",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M06"
+  },
+  "C07": {
+    "variant1": {
+      "title": "Crise no perímetro C07",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C07",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C07",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C07"
+  },
+  "C02": {
+    "variant1": {
+      "title": "Crise no perímetro C02",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C02",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C02",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C02"
+  },
+  "H09": {
+    "variant1": {
+      "title": "Registro proibido H09",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H09",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H09",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H09"
+  },
+  "M10": {
+    "variant1": {
+      "title": "Missão sem testemunhas M10",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M10",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M10",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M10"
+  },
+  "M04": {
+    "variant1": {
+      "title": "Missão sem testemunhas M04",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M04",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M04",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M04"
+  },
+  "S03": {
+    "variant1": {
+      "title": "Conversa no corredor S03",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S03",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S03",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S03"
+  },
+  "H04": {
+    "variant1": {
+      "title": "Registro proibido H04",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H04",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H04",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H04"
+  },
+  "H10": {
+    "variant1": {
+      "title": "Registro proibido H10",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H10",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H10",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H10"
+  },
+  "M03": {
+    "variant1": {
+      "title": "Missão sem testemunhas M03",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M03",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M03",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M03"
+  },
+  "T07": {
+    "variant1": {
+      "title": "Treino em ruínas T07",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T07",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T07",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T07"
+  },
+  "C10": {
+    "variant1": {
+      "title": "Crise no perímetro C10",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C10",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C10",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C10"
+  },
+  "C09": {
+    "variant1": {
+      "title": "Crise no perímetro C09",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C09",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C09",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C09"
+  },
+  "C06": {
+    "variant1": {
+      "title": "Crise no perímetro C06",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C06",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C06",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C06"
+  },
+  "C08": {
+    "variant1": {
+      "title": "Crise no perímetro C08",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C08",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C08",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C08"
+  },
+  "T10": {
+    "variant1": {
+      "title": "Treino em ruínas T10",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T10",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T10",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T10"
+  },
+  "T04": {
+    "variant1": {
+      "title": "Treino em ruínas T04",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T04",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T04",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T04"
+  },
+  "H06": {
+    "variant1": {
+      "title": "Registro proibido H06",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H06",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H06",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H06"
+  },
+  "C05": {
+    "variant1": {
+      "title": "Crise no perímetro C05",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C05",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C05",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C05"
+  },
+  "M05": {
+    "variant1": {
+      "title": "Missão sem testemunhas M05",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M05",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M05",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M05"
+  },
+  "T03": {
+    "variant1": {
+      "title": "Treino em ruínas T03",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T03",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T03",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T03"
+  },
+  "S09": {
+    "variant1": {
+      "title": "Conversa no corredor S09",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S09",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S09",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S09"
+  },
+  "H08": {
+    "variant1": {
+      "title": "Registro proibido H08",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H08",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H08",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H08"
+  },
+  "S08": {
+    "variant1": {
+      "title": "Conversa no corredor S08",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S08",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S08",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S08"
+  },
+  "C04": {
+    "variant1": {
+      "title": "Crise no perímetro C04",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A barreira falha C04",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Alarme no escuro C04",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição C04"
+  },
+  "S07": {
+    "variant1": {
+      "title": "Conversa no corredor S07",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S07",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S07",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S07"
+  },
+  "T09": {
+    "variant1": {
+      "title": "Treino em ruínas T09",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T09",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T09",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T09"
+  },
+  "M09": {
+    "variant1": {
+      "title": "Missão sem testemunhas M09",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M09",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M09",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M09"
+  },
+  "H07": {
+    "variant1": {
+      "title": "Registro proibido H07",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H07",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H07",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H07"
+  },
+  "M08": {
+    "variant1": {
+      "title": "Missão sem testemunhas M08",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "O chamado interrompido M08",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Rastro apagado M08",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição M08"
+  },
+  "H03": {
+    "variant1": {
+      "title": "Registro proibido H03",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A memória retorna H03",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Cinzas no arquivo H03",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição H03"
+  },
+  "S10": {
+    "variant1": {
+      "title": "Conversa no corredor S10",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S10",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S10",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S10"
+  },
+  "T08": {
+    "variant1": {
+      "title": "Treino em ruínas T08",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T08",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T08",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T08"
+  },
+  "T05": {
+    "variant1": {
+      "title": "Treino em ruínas T05",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A lição que sangra T05",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Última repetição T05",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição T05"
+  },
+  "S06": {
+    "variant1": {
+      "title": "Conversa no corredor S06",
+      "description": "A noite deixa uma tarefa curta. O que ficar para trás terá um preço."
+    },
+    "variant2": {
+      "title": "A resposta atrasada S06",
+      "description": "A mesma situação muda quando você olha de novo. Nada nela parece acidental."
+    },
+    "variant3": {
+      "title": "Silêncio entre dois S06",
+      "description": "Uma escolha simples fecha uma porta e deixa outra aberta para algo pior."
+    },
+    "choiceA": {
+      "label": "Aceitar o custo imediato",
+      "outcome": "Você consegue avançar, mas a consequência fica marcada no corpo."
+    },
+    "choiceB": {
+      "label": "Preservar uma saída",
+      "outcome": "Você evita o pior agora e entrega ao futuro uma dívida maior."
+    },
+    "enemy": "Maldição S06"
+  }
+}

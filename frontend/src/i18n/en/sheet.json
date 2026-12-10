@@ -1,0 +1,15 @@
+{
+  "open": "Open character sheet",
+  "close": "Close character sheet",
+  "title": "Character sheet",
+  "rank": "Rank",
+  "attributes": "Attributes",
+  "technique": "Technique",
+  "bonds": "Bonds",
+  "history": "History",
+  "flags": "Flags",
+  "empty": "Nothing recorded.",
+  "unknown": "Unknown",
+  "active": "active",
+  "inactive": "inactive"
+}
