@@ -94,7 +94,7 @@ export function StartScreen({
           </button>
         </nav>
         <a
-          className="mt-5 self-center text-xs text-zinc-500 underline-offset-4 hover:text-zinc-300 hover:underline"
+          className="mt-5 self-center text-xs text-zinc-300 underline-offset-4 hover:text-white hover:underline"
           href={feedbackUrl}
           rel="noreferrer"
           target="_blank"

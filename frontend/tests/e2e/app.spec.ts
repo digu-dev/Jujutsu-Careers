@@ -2,7 +2,9 @@ import { expect, test, type Page } from '@playwright/test'
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
-    window.localStorage.setItem('jujutsu-career.privacy-notice-v1', 'accepted')
+    if (!window.localStorage.getItem('jujutsu-career.test-show-privacy')) {
+      window.localStorage.setItem('jujutsu-career.privacy-notice-v1', 'accepted')
+    }
   })
 })
 
@@ -105,6 +107,7 @@ test('shows the career title', async ({ page }) => {
 
 test('shows and remembers the first-opening privacy notice', async ({ page }) => {
   await page.goto('/')
+  await page.evaluate(() => window.localStorage.setItem('jujutsu-career.test-show-privacy', '1'))
   await page.evaluate(() => window.localStorage.removeItem('jujutsu-career.privacy-notice-v1'))
   await page.reload()
   await expect(page.getByRole('dialog')).toBeVisible()
