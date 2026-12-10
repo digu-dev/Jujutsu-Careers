@@ -269,6 +269,10 @@ export type GameState = {
     eventId: string
     month: number
   }>
+  eventVariants?: Record<
+    string,
+    Pick<EventVariant, 'titleKey' | 'descriptionKey'>
+  >
   deadNpcs?: string[]
   endingId?: string
 }

@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-10T11:35:56.480Z",
+  "careers": 100000,
+  "completed": 100000,
+  "errors": 0,
+  "errorSamples": [],
+  "totalTimeMs": 90033.02,
+  "monthSortP95Ms": 0.24,
+  "memory": {
+    "samples": [
+      {
+        "careers": 10000,
+        "heapUsedBytes": 8864544
+      },
+      {
+        "careers": 20000,
+        "heapUsedBytes": 9643376
+      },
+      {
+        "careers": 30000,
+        "heapUsedBytes": 10330296
+      },
+      {
+        "careers": 40000,
+        "heapUsedBytes": 10329696
+      },
+      {
+        "careers": 50000,
+        "heapUsedBytes": 11361096
+      },
+      {
+        "careers": 60000,
+        "heapUsedBytes": 11359464
+      },
+      {
+        "careers": 70000,
+        "heapUsedBytes": 12904688
+      },
+      {
+        "careers": 80000,
+        "heapUsedBytes": 12905392
+      },
+      {
+        "careers": 90000,
+        "heapUsedBytes": 12905448
+      },
+      {
+        "careers": 100000,
+        "heapUsedBytes": 15224944
+      }
+    ],
+    "growthBytes": 6360400,
+    "stable": true,
+    "gcAvailable": true
+  },
+  "endings": {
+    "survivor": 19909,
+    "death": 60903,
+    "death-in-service": 17045,
+    "legend": 2143
+  },
+  "thresholds": {
+    "monthSortP95Ms": 50,
+    "memoryGrowthMultiplier": 2.5
+  }
+}

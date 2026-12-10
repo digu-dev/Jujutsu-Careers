@@ -103,4 +103,17 @@ describe('effects', () => {
     expect(dead.character.vitals.isDead).toBe(true)
     expect(dead.status).toBe('dead')
   })
+
+  it('keeps attributes within the configured bounds', () => {
+    const state = createState()
+    const result = applyEffect(state, {
+      stat: {
+        charisma: 100,
+        control: -100,
+      },
+    })
+
+    expect(result.character.stats.charisma).toBe(30)
+    expect(result.character.stats.control).toBe(5)
+  })
 })

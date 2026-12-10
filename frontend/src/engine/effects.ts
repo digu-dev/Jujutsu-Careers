@@ -1,4 +1,5 @@
 import type { Effect, GameState, Stats } from './types'
+import { ATTRIBUTE_MAX, ATTRIBUTE_MIN } from './config'
 
 const applyStatEffect = (
   stats: Stats,
@@ -9,7 +10,10 @@ const applyStatEffect = (
     keyof Stats,
     number,
   ][]) {
-    nextStats[stat] += amount
+    nextStats[stat] = Math.max(
+      ATTRIBUTE_MIN,
+      Math.min(ATTRIBUTE_MAX, nextStats[stat] + amount),
+    )
   }
   return nextStats
 }

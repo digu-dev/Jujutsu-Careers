@@ -1,9 +1,11 @@
 import { create } from 'zustand'
 import { selectMonthlyEvents } from '../engine/eventSelector'
+import { createRng } from '../engine/rng'
+import { promoteCharacter } from '../engine/progression'
+import { MONTHLY_EVENT_COUNT } from '../engine/config'
 import { applyEffect } from '../engine/effects'
 import type { CombatResult } from '../engine/combat'
 import { resolveEnding } from '../engine/endings'
-import { createRng } from '../engine/rng'
 import type {
   Character,
   EventDefinition,
@@ -63,6 +65,31 @@ const snapshotCharacter = (character: Character): MonthSnapshot => ({
 const difference = (current: number, previous: number): number =>
   current - previous
 
+const restoreMonthlyEvents = (
+  state: GameState,
+  catalog: readonly EventDefinition[],
+): SelectedEvent[] => {
+  const eventIds = (state.eventHistory ?? [])
+    .filter((entry) => entry.month === state.month)
+    .map((entry) => entry.eventId)
+  if (eventIds.length !== MONTHLY_EVENT_COUNT) {
+    return []
+  }
+
+  return eventIds.flatMap((eventId) => {
+    const event = catalog.find((candidate) => candidate.id === eventId)
+    if (!event) {
+      return []
+    }
+    const variant = state.eventVariants?.[eventId]
+    return [{
+      event: variant ? { ...event, ...variant } : event,
+      mode: 'normal' as const,
+      score: 0,
+    }]
+  })
+}
+
 const initialState = (input: NewGameInput): GameState => ({
   seed: input.seed,
   month: 1,
@@ -71,6 +98,7 @@ const initialState = (input: NewGameInput): GameState => ({
   history: [],
   schedule: [...input.character.schedule],
   eventHistory: [],
+  eventVariants: {},
   character: {
     ...input.character,
     vitals: { ...input.character.vitals },
@@ -146,6 +174,15 @@ export const createGameStore = (
       const nextState = {
         ...current,
         eventHistory,
+        eventVariants: Object.fromEntries(
+          monthlyEvents.map(({ event }) => [
+            event.id,
+            {
+              titleKey: event.titleKey,
+              descriptionKey: event.descriptionKey,
+            },
+          ]),
+        ),
         history: [
           ...current.history,
           ...monthlyEvents.map(({ event }) => event.id),
@@ -208,10 +245,15 @@ export const createGameStore = (
       }
 
       const monthStart = get().monthStart ?? snapshotCharacter(current.character)
+      const promotedCharacter = promoteCharacter(
+        current.character,
+        createRng(`${current.seed}:promotion:${current.month}`).next() < 0.65,
+      )
       const nextState = {
         ...current,
         month: current.month + 1,
         eventIndex: 0,
+        character: promotedCharacter,
       }
       const statKeys: readonly (keyof Character['stats'])[] = [
         'cursedEnergy',
@@ -242,7 +284,7 @@ export const createGameStore = (
           ]),
         ),
         rankBefore: monthStart.rank,
-        rankAfter: current.character.rank,
+        rankAfter: promotedCharacter.rank,
       }
       set({
         game: nextState,
@@ -313,7 +355,7 @@ export const createGameStore = (
         }
         set({
           game: envelope.state,
-          monthlyEvents: [],
+          monthlyEvents: restoreMonthlyEvents(envelope.state, catalog),
           currentEventIndex: envelope.state.eventIndex,
           activeSlot: slot,
           monthSummary: null,
@@ -326,7 +368,7 @@ export const createGameStore = (
       if (result.action !== 'conflito' && result.action !== 'vazio') {
         set({
           game: result.envelope.state,
-          monthlyEvents: [],
+          monthlyEvents: restoreMonthlyEvents(result.envelope.state, catalog),
           currentEventIndex: result.envelope.state.eventIndex,
           activeSlot: slot,
         })
@@ -341,7 +383,7 @@ export const createGameStore = (
 
       set({
         game: envelope.state,
-        monthlyEvents: [],
+        monthlyEvents: restoreMonthlyEvents(envelope.state, catalog),
         currentEventIndex: envelope.state.eventIndex,
         activeSlot: slot,
         monthSummary: null,

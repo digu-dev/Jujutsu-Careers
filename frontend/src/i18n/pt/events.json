@@ -24,7 +24,8 @@
     "choosePosture": "Escolha uma postura",
     "log": {
       "title": "Log",
-      "empty": "O silêncio termina quando você decide."
+      "empty": "O silêncio termina quando você decide.",
+      "round": "Rodada {{round}}: {{posture}}"
     },
     "result": "Você venceu {{playerWins}} rodadas; o inimigo venceu {{enemyWins}}.",
     "continue": "Continuar",

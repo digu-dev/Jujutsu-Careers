@@ -3,6 +3,14 @@
     "title": "Jujutsu Career",
     "subtitle": "Sobreviva ao próximo mês."
   },
+  "privacy": {
+    "eyebrow": "Aviso de privacidade",
+    "title": "Antes de entrar no véu",
+    "description": "Jujutsu Career é um projeto de fã, gratuito e sem afiliação com os autores ou proprietários de Jujutsu Kaisen.",
+    "storage": "Seu progresso é salvo localmente neste dispositivo e, quando a nuvem está configurada, enviado a um banco de dados Supabase. Você pode exportar o save ou apagar todos os seus dados em Configurações.",
+    "accept": "Entendi e continuar"
+  },
+  "feedback": "Enviar feedback",
   "home": {
     "illustration": "Lua sobre uma cidade silenciosa",
     "newGame": "Novo jogo",
@@ -51,6 +59,9 @@
     "soundOff": "Desligado",
     "export": "Exportar save",
     "exportSlot": "Exportar slot {{value}}",
+    "importSlot": "Importar slot {{value}}",
+    "importSuccess": "Save importado",
+    "importError": "Não foi possível importar este save",
     "deleteAll": "Apagar todos os meus dados",
     "deleteConfirm": "Apagar todos os saves locais e remotos?",
     "deleteDone": "Dados apagados"

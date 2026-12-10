@@ -30,7 +30,7 @@ export function EndingsScreen({
                 className={`rounded border p-4 ${
                   unlocked
                     ? 'border-blood/60 bg-blood/5 text-zinc-200'
-                    : 'border-zinc-800 text-zinc-600'
+                    : 'border-zinc-800 text-zinc-400'
                 }`}
                 key={ending.id}
               >

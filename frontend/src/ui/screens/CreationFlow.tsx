@@ -154,13 +154,13 @@ export function CreationFlow({ onCancel, onConfirm }: CreationFlowProps) {
           >
             {t('creation.back')}
           </button>
-          <span className="text-xs uppercase tracking-widest text-zinc-500">
+          <span className="text-xs uppercase tracking-widest text-zinc-400">
             {t('creation.step', { current: step + 1, total: 6 })}
           </span>
         </header>
 
         <section className="mt-8 flex-1">
-          <p className="text-xs uppercase tracking-[0.3em] text-blood">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#F08A80]">
             {t('creation.screenTitle')}
           </p>
           {step === 0 && (
@@ -294,7 +294,7 @@ function OriginStep({
             <p className="mt-3 text-xs text-zinc-300">
               {t('creation.originBonus')}: {formatBonuses(t, origin.startingStats)}
             </p>
-            <p className="mt-1 text-xs text-blood">
+            <p className="mt-1 text-xs text-[#F08A80]">
               {t('creation.originCost', { value: origin.cost })}
             </p>
           </button>

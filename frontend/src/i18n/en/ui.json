@@ -3,6 +3,14 @@
     "title": "Jujutsu Career",
     "subtitle": "Survive the next month."
   },
+  "privacy": {
+    "eyebrow": "Privacy notice",
+    "title": "Before entering the veil",
+    "description": "Jujutsu Career is a free fan project and is not affiliated with the authors or rights holders of Jujutsu Kaisen.",
+    "storage": "Your progress is saved locally on this device and, when cloud storage is configured, sent to a Supabase database. You can export your save or delete all your data in Settings.",
+    "accept": "I understand and continue"
+  },
+  "feedback": "Send feedback",
   "home": {
     "illustration": "Moon over a silent city",
     "newGame": "New game",
@@ -51,6 +59,9 @@
     "soundOff": "Off",
     "export": "Export save",
     "exportSlot": "Export slot {{value}}",
+    "importSlot": "Import slot {{value}}",
+    "importSuccess": "Save imported",
+    "importError": "Unable to import this save",
     "deleteAll": "Delete all my data",
     "deleteConfirm": "Delete all local and remote saves?",
     "deleteDone": "Data deleted"

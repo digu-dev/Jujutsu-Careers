@@ -4,9 +4,14 @@ import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import i18n, { LANGUAGE_STORAGE_KEY } from '../../src/i18n'
 import { App } from '../../src/App'
+import { PRIVACY_NOTICE_STORAGE_KEY } from '../../src/ui/components/PrivacyNotice'
 import { ConflictScreen } from '../../src/ui/screens/ConflictScreen'
 import { SettingsScreen } from '../../src/ui/screens/SettingsScreen'
 import { StartScreen } from '../../src/ui/screens/StartScreen'
+import {
+  recordAnonymousMetric,
+  TELEMETRY_STORAGE_KEY,
+} from '../../src/persistence/telemetry'
 import type { OpenConflict } from '../../src/persistence/syncManager'
 import type { SaveEnvelope } from '../../src/persistence/localStore'
 
@@ -18,7 +23,34 @@ describe('app integration', () => {
 
   beforeEach(async () => {
     window.localStorage.clear()
+    window.localStorage.setItem(PRIVACY_NOTICE_STORAGE_KEY, 'accepted')
     await i18n.changeLanguage('pt')
+  })
+
+  it('shows the privacy notice on the first opening', () => {
+    window.localStorage.removeItem(PRIVACY_NOTICE_STORAGE_KEY)
+    render(<App />)
+
+    expect(screen.getByRole('dialog')).toBeInTheDocument()
+    expect(screen.getByText(/projeto de fã, gratuito/)).toBeInTheDocument()
+  })
+
+  it('accepts the privacy notice and remembers the choice', async () => {
+    const user = userEvent.setup()
+    window.localStorage.removeItem(PRIVACY_NOTICE_STORAGE_KEY)
+    render(<App />)
+
+    await user.click(screen.getByRole('button', { name: 'Entendi e continuar' }))
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    expect(window.localStorage.getItem(PRIVACY_NOTICE_STORAGE_KEY)).toBe('accepted')
+  })
+
+  it('records only anonymous aggregate metric counters locally', async () => {
+    await recordAnonymousMetric('career_started')
+    await recordAnonymousMetric('ending_reached')
+    expect(window.localStorage.getItem(TELEMETRY_STORAGE_KEY)).toBe(
+      JSON.stringify({ career_started: 1, ending_reached: 1 }),
+    )
   })
 
   it('renders the translated career title', () => {

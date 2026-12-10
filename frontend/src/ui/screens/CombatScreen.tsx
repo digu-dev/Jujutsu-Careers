@@ -21,11 +21,11 @@ const postures: readonly CombatPosture[] = [
 ]
 
 const postureKeys: Record<CombatPosture, string> = {
-  attack: 'combat.postures.attack',
-  defend: 'combat.postures.defend',
-  technique: 'combat.postures.technique',
-  observe: 'combat.postures.observe',
-  flee: 'combat.postures.flee',
+  attack: 'events.combat.postures.attack',
+  defend: 'events.combat.postures.defend',
+  technique: 'events.combat.postures.technique',
+  observe: 'events.combat.postures.observe',
+  flee: 'events.combat.postures.flee',
 }
 
 export function CombatScreen({
@@ -55,7 +55,7 @@ export function CombatScreen({
     setSelectedPostures(nextPostures)
     setLog((current) => [
       ...current,
-      t('combat.log.round', {
+      t('events.combat.log.round', {
         round: nextPostures.length,
         posture: t(postureKeys[posture]),
       }),
@@ -80,17 +80,17 @@ export function CombatScreen({
       <GameStatusBar onOpenProfile={onOpenProfile} />
       <div className="mx-auto w-full max-w-[390px]">
         <p className="text-xs uppercase tracking-[0.3em] text-blood">
-          {t('combat.eyebrow')}
+          {t('events.combat.eyebrow')}
         </p>
         <h1 className="mt-3 font-display text-4xl">{t(event.titleKey)}</h1>
 
         <section className="mt-6 rounded border border-blood/60 bg-zinc-950 p-4">
           <h2 className="font-display text-2xl">{t(event.enemy.nameKey)}</h2>
           <p className="mt-2 text-sm text-zinc-400">
-            {t('combat.enemyRank', { rank: event.enemy.rank })}
+            {t('events.combat.enemyRank', { rank: event.enemy.rank })}
           </p>
           <div className="mt-4 flex items-center justify-between text-sm">
-            <span className="text-zinc-400">{t('combat.enemyHealth')}</span>
+            <span className="text-zinc-400">{t('events.combat.enemyHealth')}</span>
             <strong className="text-blood">
               {enemyHealth}/{event.enemy.maximumHealth}
             </strong>
@@ -99,9 +99,9 @@ export function CombatScreen({
 
         <section className="mt-6">
           <div className="flex items-center justify-between">
-            <h2 className="font-display text-xl">{t('combat.round', { current: Math.min(selectedPostures.length + 1, rounds), total: rounds })}</h2>
+            <h2 className="font-display text-xl">{t('events.combat.round', { current: Math.min(selectedPostures.length + 1, rounds), total: rounds })}</h2>
             <span className="text-xs uppercase tracking-widest text-zinc-500">
-              {t('combat.choosePosture')}
+              {t('events.combat.choosePosture')}
             </span>
           </div>
           <div className="mt-3 grid grid-cols-2 gap-3">
@@ -120,19 +120,19 @@ export function CombatScreen({
         </section>
 
         <section className="mt-6 rounded border border-zinc-800 bg-zinc-950 p-4">
-          <h2 className="font-display text-xl text-zinc-300">{t('combat.log.title')}</h2>
+          <h2 className="font-display text-xl text-zinc-300">{t('events.combat.log.title')}</h2>
           <div className="mt-3 grid gap-2 text-sm text-zinc-400">
-            {log.length > 0 ? log.map((entry, index) => <p key={`${entry}-${index}`}>{entry}</p>) : <p>{t('combat.log.empty')}</p>}
+            {log.length > 0 ? log.map((entry, index) => <p key={`${entry}-${index}`}>{entry}</p>) : <p>{t('events.combat.log.empty')}</p>}
           </div>
         </section>
 
         {result && (
           <section className="mt-6 rounded border border-blood bg-blood/10 p-4">
             <h2 className="font-display text-2xl text-blood">
-              {t(`combat.outcomes.${result.outcome}`)}
+              {t(`events.combat.outcomes.${result.outcome}`)}
             </h2>
             <p className="mt-2 text-sm text-zinc-300">
-              {t('combat.result', {
+              {              t('events.combat.result', {
                 playerWins: result.playerWins,
                 enemyWins: result.enemyWins,
               })}
@@ -142,7 +142,7 @@ export function CombatScreen({
               onClick={onComplete}
               type="button"
             >
-              {t('combat.continue')}
+              {t('events.combat.continue')}
             </button>
           </section>
         )}

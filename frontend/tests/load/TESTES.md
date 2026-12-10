@@ -1,4 +1,61 @@
-# Testes de carga do `save_career`
+# Testes de carga
+
+## Carga do motor
+
+O runner `scripts/load-engine.ts` executa 100.000 carreiras completas com
+seeds diferentes. A cada carreira ele valida vida, energia, atributos e
+existência dos eventos; também mede o tempo de sorteio mensal, calcula o p95,
+acompanha amostras de memória e registra a distribuição de finais.
+
+```powershell
+npm run test:load:engine
+```
+
+O comando exige p95 do sorteio mensal abaixo de 50 ms, zero erros e memória
+estável. O relatório JSON é salvo em
+`tests/load/reports/engine-100k.json`. O runner usa `--expose-gc` para tornar
+as amostras de memória comparáveis.
+
+## Carga do site publicado (k6)
+
+O cenário é opcional e só executa quando `SITE_URL` estiver definido. Os
+arquivos de tradução devem estar publicados nos caminhos indicados por
+`TRANSLATION_PATHS`, separados por vírgula. O padrão aponta para os caminhos
+servidos pelo Vite em desenvolvimento; em produção, ajuste-os para os URLs
+reais dos arquivos.
+
+```powershell
+$env:SITE_URL = "https://seu-site.example"
+$env:TRANSLATION_PATHS = "/locales/pt/ui.json,/locales/pt/events.json,/locales/en/ui.json,/locales/en/events.json"
+npm run test:load:site:peak
+npm run test:load:site:ramp
+npm run test:load:site:endurance
+```
+
+Os cenários são:
+
+| Cenário | Carga |
+| --- | --- |
+| `peak` | 200 VUs constantes por 5 minutos |
+| `ramp` | 0 a 500 VUs em 3 minutos |
+| `endurance` | 50 VUs constantes por 30 minutos |
+
+Todos abrem a página inicial e carregam os quatro arquivos de tradução em
+cada iteração. Os limites são p95 abaixo de 800 ms, erros abaixo de 1% e
+checks acima de 99%. Cada execução salva
+`tests/load/reports/site-<cenário>-summary.json`.
+
+Para executar um cenário sem os aliases:
+
+```powershell
+$env:SITE_SCENARIO = "peak" # peak, ramp ou endurance
+npm run test:load:site
+```
+
+Sem `SITE_URL`, `npm run test:load:site` termina com sucesso e informa que a
+carga publicada foi ignorada.
+
+## Carga do `save_career`
 
 ## Cenários
 

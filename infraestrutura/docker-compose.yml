@@ -1,0 +1,77 @@
+services:
+  dev:
+    image: node:22-alpine
+    profiles: [dev]
+    working_dir: /app
+    ports:
+      - "5173:5173"
+    volumes:
+      - ../frontend:/app
+      - dev_node_modules:/app/node_modules
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+
+  app:
+    build:
+      context: ..
+      dockerfile: infraestrutura/Dockerfile
+      args:
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_ANON_KEY: ${VITE_SUPABASE_ANON_KEY:-}
+    image: ghcr.io/${GITHUB_REPOSITORY:-jujutsu-career/frontend}:local
+    profiles: [app, e2e, load]
+    ports:
+      - "8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://127.0.0.1:8080/saude"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  test:
+    image: mcr.microsoft.com/playwright:v1.65.2-noble
+    profiles: [test]
+    working_dir: /workspace/frontend
+    volumes:
+      - ..:/workspace
+      - test_node_modules:/workspace/frontend/node_modules
+    command: bash -lc "npm ci --ignore-scripts --no-audit --no-fund && npm run test:all"
+
+  e2e:
+    image: mcr.microsoft.com/playwright:v1.65.2-noble
+    profiles: [e2e]
+    working_dir: /workspace/frontend
+    depends_on:
+      app:
+        condition: service_healthy
+    volumes:
+      - ..:/workspace
+      - e2e_node_modules:/workspace/frontend/node_modules
+    environment:
+      PLAYWRIGHT_BASE_URL: http://app:8080
+      NO_PROXY: app,localhost,127.0.0.1
+      no_proxy: app,localhost,127.0.0.1
+      HTTP_PROXY: ""
+      HTTPS_PROXY: ""
+      http_proxy: ""
+      https_proxy: ""
+    command: bash -lc "npm ci --ignore-scripts --no-audit --no-fund && npm run test:e2e -- --config=../infraestrutura/playwright.docker.config.ts"
+
+  load:
+    image: grafana/k6:latest
+    profiles: [load]
+    depends_on:
+      app:
+        condition: service_healthy
+    volumes:
+      - ..:/workspace
+    working_dir: /workspace/frontend
+    environment:
+      SITE_URL: http://app:8080
+      SITE_SCENARIO: ${SITE_SCENARIO:-peak}
+    command: run tests/load/published-site.js
+
+volumes:
+  dev_node_modules:
+  test_node_modules:
+  e2e_node_modules:

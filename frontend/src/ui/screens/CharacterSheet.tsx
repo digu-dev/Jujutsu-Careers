@@ -32,7 +32,11 @@ export function CharacterSheet({ game, onClose }: CharacterSheetProps) {
   const bonds = Object.entries(character.npcRelations)
 
   return (
-    <aside className="fixed inset-0 z-30 overflow-y-auto bg-ink px-5 py-6 text-white">
+    <aside
+      aria-modal="true"
+      className="fixed inset-0 z-30 overflow-y-auto bg-ink px-5 py-6 text-white"
+      role="dialog"
+    >
       <div className="mx-auto max-w-[390px]">
         <div className="flex items-center justify-between">
           <h1 className="font-display text-4xl text-blood">{t('sheet.title')}</h1>

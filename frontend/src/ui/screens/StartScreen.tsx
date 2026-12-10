@@ -23,6 +23,9 @@ export function StartScreen({
 }: StartScreenProps) {
   const { t } = useTranslation()
   const rank = latestSave ? String(latestSave.state.character.rank) : null
+  const feedbackUrl =
+    import.meta.env.VITE_FEEDBACK_URL ??
+    'https://github.com/digu-dev/jujutsu-career/issues/new'
 
   return (
     <motion.main
@@ -90,6 +93,14 @@ export function StartScreen({
             {t('ui.home.settings')}
           </button>
         </nav>
+        <a
+          className="mt-5 self-center text-xs text-zinc-500 underline-offset-4 hover:text-zinc-300 hover:underline"
+          href={feedbackUrl}
+          rel="noreferrer"
+          target="_blank"
+        >
+          {t('ui.feedback')}
+        </a>
       </div>
     </motion.main>
   )

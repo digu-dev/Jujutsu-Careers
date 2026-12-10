@@ -15,6 +15,11 @@ import { EndingScreen } from './ui/screens/EndingScreen'
 import { GameScreen } from './ui/screens/GameScreen'
 import { SettingsScreen } from './ui/screens/SettingsScreen'
 import { StartScreen } from './ui/screens/StartScreen'
+import {
+  PrivacyNotice,
+  PRIVACY_NOTICE_STORAGE_KEY,
+} from './ui/components/PrivacyNotice'
+import { recordAnonymousMetric } from './persistence/telemetry'
 
 export function App() {
   const [screen, setScreen] = useState<
@@ -25,6 +30,10 @@ export function App() {
   )
   const [finishedGame, setFinishedGame] = useState<GameState | null>(null)
   const [conflict, setConflict] = useState<OpenConflict | null>(null)
+  const [privacyAccepted, setPrivacyAccepted] = useState(
+    () => window.localStorage.getItem(PRIVACY_NOTICE_STORAGE_KEY) === 'accepted',
+  )
+  const [, refreshSaves] = useState(0)
   const persistence = getBrowserPersistence()
   const saves = [1, 2, 3]
     .map((slot) => ({ slot, envelope: persistence.localStore.load(slot as 1 | 2 | 3) }))
@@ -72,6 +81,10 @@ export function App() {
     return (
       <SettingsScreen
         onBack={() => setScreen('start')}
+        onImport={(slot, json) => {
+          persistence.localStore.importJson(slot, json)
+          refreshSaves((value) => value + 1)
+        }}
         onDeleteAll={async () => {
           if (persistence.syncManager) {
             await persistence.syncManager.deleteAllData()
@@ -80,6 +93,7 @@ export function App() {
           }
           browserUnlockedEndings.clear()
           setUnlockedEndings([])
+          refreshSaves((value) => value + 1)
         }}
         onExport={(slot) => {
           const json = persistence.localStore.exportJson(slot)
@@ -130,6 +144,7 @@ export function App() {
           if (game.endingId && isEndingId(game.endingId)) {
             setUnlockedEndings(browserUnlockedEndings.unlock(game.endingId))
           }
+          void recordAnonymousMetric('ending_reached')
           setFinishedGame(game)
           setScreen('ending')
         }}
@@ -159,31 +174,63 @@ export function App() {
           store.novoJogo({ slot, seed, character })
           store.sortearMes()
           store.salvarAtual()
+          void recordAnonymousMetric('career_started')
           setScreen('game')
         }}
       />
     )
   }
 
-  return (
+  const startScreen = (
     <StartScreen
       latestSave={latestSave?.envelope ?? null}
       onContinue={() => {
         if (latestSave) {
+          const continueLocal = () => {
+            const store = useGameStore.getState()
+            if (!store.carregar(latestSave.slot as 1 | 2 | 3)) {
+              return false
+            }
+            const loadedStore = useGameStore.getState()
+            if (loadedStore.game && loadedStore.game.status !== 'active') {
+              setFinishedGame(loadedStore.game)
+              setScreen('ending')
+              return true
+            }
+            if (loadedStore.monthlyEvents.length === 0) {
+              loadedStore.sortearMes()
+            }
+            setScreen('game')
+            return true
+          }
+          if (continueLocal()) {
+            return
+          }
           void useGameStore
             .getState()
             .abrirJogo(latestSave.slot as 1 | 2 | 3)
             .then((result) => {
-              if (result.action !== 'conflito' && result.action !== 'vazio') {
-                const store = useGameStore.getState()
-                if (store.monthlyEvents.length === 0) {
-                  store.sortearMes()
-                }
-                setScreen('game')
+              if (result.action === 'conflito') {
+                return
               }
+              if (result.action === 'vazio') {
+                continueLocal()
+                return
+              }
+              const store = useGameStore.getState()
+              if (store.game && store.game.status !== 'active') {
+                setFinishedGame(store.game)
+                setScreen('ending')
+                return
+              }
+              if (store.monthlyEvents.length === 0) {
+                store.sortearMes()
+              }
+              setScreen('game')
             })
             .catch((error: unknown) => {
-              console.error('Unable to continue saved game', error)
+              console.error('Unable to continue saved game remotely', error)
+              continueLocal()
             })
         }
       }}
@@ -192,5 +239,19 @@ export function App() {
       onSettings={() => setScreen('settings')}
       syncStatus={status}
     />
+  )
+
+  return (
+    <>
+      {startScreen}
+      {!privacyAccepted && (
+        <PrivacyNotice
+          onAccept={() => {
+            window.localStorage.setItem(PRIVACY_NOTICE_STORAGE_KEY, 'accepted')
+            setPrivacyAccepted(true)
+          }}
+        />
+      )}
+    </>
   )
 }
