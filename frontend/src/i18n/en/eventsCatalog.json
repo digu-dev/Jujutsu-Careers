@@ -1,1082 +1,1082 @@
 {
   "C03": {
     "variant1": {
-      "title": "Perimeter crisis C03",
-      "description": "The crisis of \"Perimeter crisis C03\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the flooded room",
+      "description": "The crisis of \"Perimeter crisis — the flooded room\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C03",
-      "description": "In \"The barrier fails C03\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the flooded room",
+      "description": "In \"The barrier fails — the flooded room\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C03",
-      "description": "When \"Alarm in the dark C03\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the flooded room",
+      "description": "When \"Alarm in the dark — the flooded room\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C03 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the flooded room\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C03 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the flooded room\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C03",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C03 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the flooded room\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "T06": {
     "variant1": {
-      "title": "Training in ruins T06",
-      "description": "The training in \"Training in ruins T06\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the breathing door",
+      "description": "The training in \"Training in ruins — the breathing door\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T06",
-      "description": "In \"The lesson that bleeds T06\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the breathing door",
+      "description": "In \"The lesson that bleeds — the breathing door\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T06",
-      "description": "When \"Last repetition T06\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the breathing door",
+      "description": "When \"Last repetition — the breathing door\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T06 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the breathing door\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T06 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the breathing door\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T06",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T06 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the breathing door\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "H05": {
     "variant1": {
-      "title": "Forbidden record H05",
-      "description": "The record of \"Forbidden record H05\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the last carriage",
+      "description": "The record of \"Forbidden record — the last carriage\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H05",
-      "description": "In \"Memory returns H05\", a memory returns with details no one should know."
+      "title": "Memory returns — the last carriage",
+      "description": "In \"Memory returns — the last carriage\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H05",
-      "description": "After \"Ashes in the file H05\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the last carriage",
+      "description": "After \"Ashes in the file — the last carriage\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H05 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the last carriage\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H05 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the last carriage\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H05",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H05 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the last carriage\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "M07": {
     "variant1": {
-      "title": "Mission without witnesses M07",
-      "description": "The mission \"Mission without witnesses M07\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the flooded archive",
+      "description": "The mission \"Mission without witnesses — the flooded archive\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M07",
-      "description": "In \"The interrupted call M07\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the flooded archive",
+      "description": "In \"The interrupted call — the flooded archive\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M07",
-      "description": "The end of \"Erased trail M07\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the flooded archive",
+      "description": "When \"Erased trail — the flooded archive\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M07 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the flooded archive\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M07 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the flooded archive\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M07",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M07 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the flooded archive\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "S05": {
     "variant1": {
-      "title": "Talk in the hall S05",
-      "description": "The conversation in \"Talk in the hall S05\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the empty square",
+      "description": "The conversation in \"Talk in the hall — the empty square\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S05",
-      "description": "In \"The delayed answer S05\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the empty square",
+      "description": "In \"The delayed answer — the empty square\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S05",
-      "description": "After \"Silence between two S05\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the empty square",
+      "description": "After \"Silence between two — the empty square\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S05 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the empty square\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S05 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the empty square\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S05",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S05 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the empty square\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "M06": {
     "variant1": {
-      "title": "Mission without witnesses M06",
-      "description": "The mission \"Mission without witnesses M06\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the motionless witness",
+      "description": "The mission \"Mission without witnesses — the motionless witness\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M06",
-      "description": "In \"The interrupted call M06\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the motionless witness",
+      "description": "In \"The interrupted call — the motionless witness\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M06",
-      "description": "The end of \"Erased trail M06\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the motionless witness",
+      "description": "When \"Erased trail — the motionless witness\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M06 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the motionless witness\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M06 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the motionless witness\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M06",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M06 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the motionless witness\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "C07": {
     "variant1": {
-      "title": "Perimeter crisis C07",
-      "description": "The crisis of \"Perimeter crisis C07\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the sealed window",
+      "description": "The crisis of \"Perimeter crisis — the sealed window\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C07",
-      "description": "In \"The barrier fails C07\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the sealed window",
+      "description": "In \"The barrier fails — the sealed window\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C07",
-      "description": "When \"Alarm in the dark C07\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the sealed window",
+      "description": "When \"Alarm in the dark — the sealed window\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C07 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the sealed window\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C07 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the sealed window\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C07",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C07 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the sealed window\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "C02": {
     "variant1": {
-      "title": "Perimeter crisis C02",
-      "description": "The crisis of \"Perimeter crisis C02\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the shadowless gate",
+      "description": "The crisis of \"Perimeter crisis — the shadowless gate\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C02",
-      "description": "In \"The barrier fails C02\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the shadowless gate",
+      "description": "In \"The barrier fails — the shadowless gate\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C02",
-      "description": "When \"Alarm in the dark C02\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the shadowless gate",
+      "description": "When \"Alarm in the dark — the shadowless gate\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C02 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the shadowless gate\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C02 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the shadowless gate\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C02",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C02 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the shadowless gate\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "H09": {
     "variant1": {
-      "title": "Forbidden record H09",
-      "description": "The record of \"Forbidden record H09\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the closed garden",
+      "description": "The record of \"Forbidden record — the closed garden\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H09",
-      "description": "In \"Memory returns H09\", a memory returns with details no one should know."
+      "title": "Memory returns — the closed garden",
+      "description": "In \"Memory returns — the closed garden\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H09",
-      "description": "After \"Ashes in the file H09\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the closed garden",
+      "description": "After \"Ashes in the file — the closed garden\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H09 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the closed garden\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H09 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the closed garden\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H09",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H09 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the closed garden\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "M10": {
     "variant1": {
-      "title": "Mission without witnesses M10",
-      "description": "The mission \"Mission without witnesses M10\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the mark on the ceiling",
+      "description": "The mission \"Mission without witnesses — the mark on the ceiling\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M10",
-      "description": "In \"The interrupted call M10\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the mark on the ceiling",
+      "description": "In \"The interrupted call — the mark on the ceiling\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M10",
-      "description": "The end of \"Erased trail M10\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the mark on the ceiling",
+      "description": "When \"Erased trail — the mark on the ceiling\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M10 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the mark on the ceiling\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M10 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the mark on the ceiling\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M10",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M10 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the mark on the ceiling\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "M04": {
     "variant1": {
-      "title": "Mission without witnesses M04",
-      "description": "The mission \"Mission without witnesses M04\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the forgotten name",
+      "description": "The mission \"Mission without witnesses — the forgotten name\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M04",
-      "description": "In \"The interrupted call M04\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the forgotten name",
+      "description": "In \"The interrupted call — the forgotten name\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M04",
-      "description": "The end of \"Erased trail M04\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the forgotten name",
+      "description": "When \"Erased trail — the forgotten name\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M04 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the forgotten name\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M04 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the forgotten name\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M04",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M04 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the forgotten name\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "S03": {
     "variant1": {
-      "title": "Talk in the hall S03",
-      "description": "The conversation in \"Talk in the hall S03\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the distant bell",
+      "description": "The conversation in \"Talk in the hall — the distant bell\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S03",
-      "description": "In \"The delayed answer S03\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the distant bell",
+      "description": "In \"The delayed answer — the distant bell\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S03",
-      "description": "After \"Silence between two S03\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the distant bell",
+      "description": "After \"Silence between two — the distant bell\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S03 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the distant bell\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S03 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the distant bell\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S03",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S03 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the distant bell\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "H04": {
     "variant1": {
-      "title": "Forbidden record H04",
-      "description": "The record of \"Forbidden record H04\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the mirror street",
+      "description": "The record of \"Forbidden record — the mirror street\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H04",
-      "description": "In \"Memory returns H04\", a memory returns with details no one should know."
+      "title": "Memory returns — the mirror street",
+      "description": "In \"Memory returns — the mirror street\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H04",
-      "description": "After \"Ashes in the file H04\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the mirror street",
+      "description": "After \"Ashes in the file — the mirror street\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H04 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the mirror street\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H04 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the mirror street\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H04",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H04 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the mirror street\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "H10": {
     "variant1": {
-      "title": "Forbidden record H10",
-      "description": "The record of \"Forbidden record H10\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the absent council",
+      "description": "The record of \"Forbidden record — the absent council\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H10",
-      "description": "In \"Memory returns H10\", a memory returns with details no one should know."
+      "title": "Memory returns — the absent council",
+      "description": "In \"Memory returns — the absent council\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H10",
-      "description": "After \"Ashes in the file H10\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the absent council",
+      "description": "After \"Ashes in the file — the absent council\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H10 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the absent council\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H10 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the absent council\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H10",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H10 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the absent council\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "M03": {
     "variant1": {
-      "title": "Mission without witnesses M03",
-      "description": "The mission \"Mission without witnesses M03\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the unsigned letter",
+      "description": "The mission \"Mission without witnesses — the unsigned letter\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M03",
-      "description": "In \"The interrupted call M03\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the unsigned letter",
+      "description": "In \"The interrupted call — the unsigned letter\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M03",
-      "description": "The end of \"Erased trail M03\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the unsigned letter",
+      "description": "When \"Erased trail — the unsigned letter\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M03 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the unsigned letter\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M03 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the unsigned letter\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M03",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M03 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the unsigned letter\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "T07": {
     "variant1": {
-      "title": "Training in ruins T07",
-      "description": "The training in \"Training in ruins T07\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the red thread",
+      "description": "The training in \"Training in ruins — the red thread\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T07",
-      "description": "In \"The lesson that bleeds T07\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the red thread",
+      "description": "In \"The lesson that bleeds — the red thread\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T07",
-      "description": "When \"Last repetition T07\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the red thread",
+      "description": "When \"Last repetition — the red thread\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T07 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the red thread\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T07 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the red thread\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T07",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T07 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the red thread\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "C10": {
     "variant1": {
-      "title": "Perimeter crisis C10",
-      "description": "The crisis of \"Perimeter crisis C10\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the dead station",
+      "description": "The crisis of \"Perimeter crisis — the dead station\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C10",
-      "description": "In \"The barrier fails C10\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the dead station",
+      "description": "In \"The barrier fails — the dead station\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C10",
-      "description": "When \"Alarm in the dark C10\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the dead station",
+      "description": "When \"Alarm in the dark — the dead station\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C10 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the dead station\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C10 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the dead station\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C10",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C10 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the dead station\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "C09": {
     "variant1": {
-      "title": "Perimeter crisis C09",
-      "description": "The crisis of \"Perimeter crisis C09\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the soaked map",
+      "description": "The crisis of \"Perimeter crisis — the soaked map\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C09",
-      "description": "In \"The barrier fails C09\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the soaked map",
+      "description": "In \"The barrier fails — the soaked map\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C09",
-      "description": "When \"Alarm in the dark C09\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the soaked map",
+      "description": "When \"Alarm in the dark — the soaked map\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C09 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the soaked map\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C09 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the soaked map\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C09",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C09 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the soaked map\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "C06": {
     "variant1": {
-      "title": "Perimeter crisis C06",
-      "description": "The crisis of \"Perimeter crisis C06\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the salt corridor",
+      "description": "The crisis of \"Perimeter crisis — the salt corridor\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C06",
-      "description": "In \"The barrier fails C06\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the salt corridor",
+      "description": "In \"The barrier fails — the salt corridor\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C06",
-      "description": "When \"Alarm in the dark C06\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the salt corridor",
+      "description": "When \"Alarm in the dark — the salt corridor\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C06 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the salt corridor\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C06 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the salt corridor\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C06",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C06 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the salt corridor\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "C08": {
     "variant1": {
-      "title": "Perimeter crisis C08",
-      "description": "The crisis of \"Perimeter crisis C08\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the moonless yard",
+      "description": "The crisis of \"Perimeter crisis — the moonless yard\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C08",
-      "description": "In \"The barrier fails C08\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the moonless yard",
+      "description": "In \"The barrier fails — the moonless yard\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C08",
-      "description": "When \"Alarm in the dark C08\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the moonless yard",
+      "description": "When \"Alarm in the dark — the moonless yard\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C08 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the moonless yard\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C08 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the moonless yard\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C08",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C08 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the moonless yard\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "T10": {
     "variant1": {
-      "title": "Training in ruins T10",
-      "description": "The training in \"Training in ruins T10\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the last lantern",
+      "description": "The training in \"Training in ruins — the last lantern\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T10",
-      "description": "In \"The lesson that bleeds T10\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the last lantern",
+      "description": "In \"The lesson that bleeds — the last lantern\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T10",
-      "description": "When \"Last repetition T10\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the last lantern",
+      "description": "When \"Last repetition — the last lantern\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T10 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the last lantern\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T10 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the last lantern\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T10",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T10 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the last lantern\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "T04": {
     "variant1": {
-      "title": "Training in ruins T04",
-      "description": "The training in \"Training in ruins T04\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the third-floor window",
+      "description": "The training in \"Training in ruins — the third-floor window\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T04",
-      "description": "In \"The lesson that bleeds T04\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the third-floor window",
+      "description": "In \"The lesson that bleeds — the third-floor window\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T04",
-      "description": "When \"Last repetition T04\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the third-floor window",
+      "description": "When \"Last repetition — the third-floor window\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T04 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the third-floor window\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T04 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the third-floor window\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T04",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T04 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the third-floor window\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "H06": {
     "variant1": {
-      "title": "Forbidden record H06",
-      "description": "The record of \"Forbidden record H06\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the voice on the phone",
+      "description": "The record of \"Forbidden record — the voice on the phone\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H06",
-      "description": "In \"Memory returns H06\", a memory returns with details no one should know."
+      "title": "Memory returns — the voice on the phone",
+      "description": "In \"Memory returns — the voice on the phone\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H06",
-      "description": "After \"Ashes in the file H06\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the voice on the phone",
+      "description": "After \"Ashes in the file — the voice on the phone\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H06 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the voice on the phone\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H06 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the voice on the phone\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H06",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H06 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the voice on the phone\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "C05": {
     "variant1": {
-      "title": "Perimeter crisis C05",
-      "description": "The crisis of \"Perimeter crisis C05\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the empty bridge",
+      "description": "The crisis of \"Perimeter crisis — the empty bridge\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C05",
-      "description": "In \"The barrier fails C05\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the empty bridge",
+      "description": "In \"The barrier fails — the empty bridge\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C05",
-      "description": "When \"Alarm in the dark C05\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the empty bridge",
+      "description": "When \"Alarm in the dark — the empty bridge\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C05 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the empty bridge\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C05 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the empty bridge\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C05",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C05 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the empty bridge\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "M05": {
     "variant1": {
-      "title": "Mission without witnesses M05",
-      "description": "The mission \"Mission without witnesses M05\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the cold photograph",
+      "description": "The mission \"Mission without witnesses — the cold photograph\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M05",
-      "description": "In \"The interrupted call M05\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the cold photograph",
+      "description": "In \"The interrupted call — the cold photograph\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M05",
-      "description": "The end of \"Erased trail M05\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the cold photograph",
+      "description": "When \"Erased trail — the cold photograph\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M05 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the cold photograph\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M05 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the cold photograph\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M05",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M05 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the cold photograph\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "T03": {
     "variant1": {
-      "title": "Training in ruins T03",
-      "description": "The training in \"Training in ruins T03\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the altar without an offering",
+      "description": "The training in \"Training in ruins — the altar without an offering\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T03",
-      "description": "In \"The lesson that bleeds T03\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the altar without an offering",
+      "description": "In \"The lesson that bleeds — the altar without an offering\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T03",
-      "description": "When \"Last repetition T03\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the altar without an offering",
+      "description": "When \"Last repetition — the altar without an offering\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T03 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the altar without an offering\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T03 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the altar without an offering\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T03",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T03 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the altar without an offering\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "S09": {
     "variant1": {
-      "title": "Talk in the hall S09",
-      "description": "The conversation in \"Talk in the hall S09\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the stopped clock",
+      "description": "The conversation in \"Talk in the hall — the stopped clock\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S09",
-      "description": "In \"The delayed answer S09\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the stopped clock",
+      "description": "In \"The delayed answer — the stopped clock\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S09",
-      "description": "After \"Silence between two S09\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the stopped clock",
+      "description": "After \"Silence between two — the stopped clock\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S09 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the stopped clock\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S09 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the stopped clock\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S09",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S09 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the stopped clock\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "H08": {
     "variant1": {
-      "title": "Forbidden record H08",
-      "description": "The record of \"Forbidden record H08\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the cracked mask",
+      "description": "The record of \"Forbidden record — the cracked mask\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H08",
-      "description": "In \"Memory returns H08\", a memory returns with details no one should know."
+      "title": "Memory returns — the cracked mask",
+      "description": "In \"Memory returns — the cracked mask\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H08",
-      "description": "After \"Ashes in the file H08\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the cracked mask",
+      "description": "After \"Ashes in the file — the cracked mask\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H08 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the cracked mask\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H08 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the cracked mask\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H08",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H08 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the cracked mask\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "S08": {
     "variant1": {
-      "title": "Talk in the hall S08",
-      "description": "The conversation in \"Talk in the hall S08\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the narrow staircase",
+      "description": "The conversation in \"Talk in the hall — the narrow staircase\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S08",
-      "description": "In \"The delayed answer S08\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the narrow staircase",
+      "description": "In \"The delayed answer — the narrow staircase\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S08",
-      "description": "After \"Silence between two S08\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the narrow staircase",
+      "description": "After \"Silence between two — the narrow staircase\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S08 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the narrow staircase\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S08 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the narrow staircase\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S08",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S08 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the narrow staircase\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "C04": {
     "variant1": {
-      "title": "Perimeter crisis C04",
-      "description": "The crisis of \"Perimeter crisis C04\" breaks routine in seconds. The weakest barrier is inside you."
+      "title": "Perimeter crisis — the broken bell",
+      "description": "The crisis of \"Perimeter crisis — the broken bell\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
     },
     "variant2": {
-      "title": "The barrier fails C04",
-      "description": "In \"The barrier fails C04\", the threat changes direction without warning. There is no time for a perfect choice."
+      "title": "The barrier fails — the broken bell",
+      "description": "In \"The barrier fails — the broken bell\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
     },
     "variant3": {
-      "title": "Alarm in the dark C04",
-      "description": "When \"Alarm in the dark C04\" reaches its limit, fear stops being a warning. It becomes part of the scene."
+      "title": "Alarm in the dark — the broken bell",
+      "description": "When \"Alarm in the dark — the broken bell\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
     },
     "choiceA": {
-      "label": "Contain the threat",
-      "outcome": "You face Perimeter crisis C04 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Contain the threat before it reaches civilians",
+      "outcome": "You contain \"Perimeter crisis — the broken bell\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
     },
     "choiceB": {
-      "label": "Find the source",
-      "outcome": "You read the signs in Perimeter crisis C04 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Trace the source and risk losing time",
+      "outcome": "You trace the source of \"Perimeter crisis — the broken bell\" and find who pulled the strings. The crisis weakens, but does not end where expected."
     },
-    "enemy": "Curse C04",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Save whoever still breathes",
-      "outcome": "You retreat from Perimeter crisis C04 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Save whoever still breathes and abandon the position",
+      "outcome": "You abandon your position in \"Perimeter crisis — the broken bell\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
     }
   },
   "S07": {
     "variant1": {
-      "title": "Talk in the hall S07",
-      "description": "The conversation in \"Talk in the hall S07\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the face in the smoke",
+      "description": "The conversation in \"Talk in the hall — the face in the smoke\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S07",
-      "description": "In \"The delayed answer S07\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the face in the smoke",
+      "description": "In \"The delayed answer — the face in the smoke\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S07",
-      "description": "After \"Silence between two S07\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the face in the smoke",
+      "description": "After \"Silence between two — the face in the smoke\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S07 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the face in the smoke\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S07 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the face in the smoke\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S07",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S07 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the face in the smoke\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "T09": {
     "variant1": {
-      "title": "Training in ruins T09",
-      "description": "The training in \"Training in ruins T09\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the back room",
+      "description": "The training in \"Training in ruins — the back room\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T09",
-      "description": "In \"The lesson that bleeds T09\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the back room",
+      "description": "In \"The lesson that bleeds — the back room\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T09",
-      "description": "When \"Last repetition T09\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the back room",
+      "description": "When \"Last repetition — the back room\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T09 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the back room\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T09 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the back room\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T09",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T09 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the back room\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "M09": {
     "variant1": {
-      "title": "Mission without witnesses M09",
-      "description": "The mission \"Mission without witnesses M09\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the interrupted ritual",
+      "description": "The mission \"Mission without witnesses — the interrupted ritual\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M09",
-      "description": "In \"The interrupted call M09\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the interrupted ritual",
+      "description": "In \"The interrupted call — the interrupted ritual\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M09",
-      "description": "The end of \"Erased trail M09\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the interrupted ritual",
+      "description": "When \"Erased trail — the interrupted ritual\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M09 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the interrupted ritual\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M09 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the interrupted ritual\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M09",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M09 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the interrupted ritual\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "H07": {
     "variant1": {
-      "title": "Forbidden record H07",
-      "description": "The record of \"Forbidden record H07\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the room without a clock",
+      "description": "The record of \"Forbidden record — the room without a clock\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H07",
-      "description": "In \"Memory returns H07\", a memory returns with details no one should know."
+      "title": "Memory returns — the room without a clock",
+      "description": "In \"Memory returns — the room without a clock\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H07",
-      "description": "After \"Ashes in the file H07\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the room without a clock",
+      "description": "After \"Ashes in the file — the room without a clock\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H07 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the room without a clock\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H07 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the room without a clock\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H07",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H07 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the room without a clock\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "M08": {
     "variant1": {
-      "title": "Mission without witnesses M08",
-      "description": "The mission \"Mission without witnesses M08\" begins without witnesses. The safest trail also looks the most dangerous."
+      "title": "Mission without witnesses — the old debt",
+      "description": "The mission \"Mission without witnesses — the old debt\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
     },
     "variant2": {
-      "title": "The interrupted call M08",
-      "description": "In \"The interrupted call M08\", the signs do not match. Someone arranged the scene to be found."
+      "title": "The interrupted call — the old debt",
+      "description": "In \"The interrupted call — the old debt\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
     },
     "variant3": {
-      "title": "Erased trail M08",
-      "description": "The end of \"Erased trail M08\" arrives sooner than expected. Retreat may cost more than moving forward."
+      "title": "Erased trail — the old debt",
+      "description": "When \"Erased trail — the old debt\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
     },
     "choiceA": {
-      "label": "Enter through the main route",
-      "outcome": "You face Mission without witnesses M08 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Enter through the main route and draw the threat out",
+      "outcome": "You enter \"Mission without witnesses — the old debt\" from the front and force the threat to react. The advance is quick, but it knows your style now."
     },
     "choiceB": {
-      "label": "Follow the secondary signal",
-      "outcome": "You read the signs in Mission without witnesses M08 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Follow the secondary signal without revealing yourself",
+      "outcome": "You follow the smaller clue in \"Mission without witnesses — the old debt\" and find what was hidden. The mission changes targets before it ends."
     },
-    "enemy": "Curse M08",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Retreat and set a trap",
-      "outcome": "You retreat from Mission without witnesses M08 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Retreat, set a trap, and wait for the creature",
+      "outcome": "You retreat from \"Mission without witnesses — the old debt\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
     }
   },
   "H03": {
     "variant1": {
-      "title": "Forbidden record H03",
-      "description": "The record of \"Forbidden record H03\" contains an absence impossible to ignore. The past is still waiting."
+      "title": "Forbidden record — the inverted tunnel",
+      "description": "The record of \"Forbidden record — the inverted tunnel\" contains an absence impossible to ignore. The past is still waiting, and someone erased the part that would explain why."
     },
     "variant2": {
-      "title": "Memory returns H03",
-      "description": "In \"Memory returns H03\", a memory returns with details no one should know."
+      "title": "Memory returns — the inverted tunnel",
+      "description": "In \"Memory returns — the inverted tunnel\", a memory returns with details no one should know. The truth seems alive enough to choose who will find it."
     },
     "variant3": {
-      "title": "Ashes in the file H03",
-      "description": "After \"Ashes in the file H03\", the archive looks different. Someone erased the part that mattered most."
+      "title": "Ashes in the file — the inverted tunnel",
+      "description": "After \"Ashes in the file — the inverted tunnel\", the archive looks different. The secret may protect one person, destroy a family, or drag your career into an old war."
     },
     "choiceA": {
-      "label": "Open the record",
-      "outcome": "You face Forbidden record H03 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Open the record and read the erased name",
+      "outcome": "You open \"Forbidden record — the inverted tunnel\" and read the name everyone tried to erase. The discovery creates a debt to someone who may already be dead."
     },
     "choiceB": {
-      "label": "Burn the evidence",
-      "outcome": "You read the signs in Forbidden record H03 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Burn the evidence before it compromises someone",
+      "outcome": "You burn the evidence from \"Forbidden record — the inverted tunnel\" before it can be used. The danger shrinks, but the lack of proof may condemn an innocent person."
     },
-    "enemy": "Curse H03",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Take the secret to the council",
-      "outcome": "You retreat from Forbidden record H03 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Take the secret to the council and accept judgment",
+      "outcome": "You take the secret from \"Forbidden record — the inverted tunnel\" to the council. The decision is no longer yours alone, and judgment now follows your name."
     }
   },
   "S10": {
     "variant1": {
-      "title": "Talk in the hall S10",
-      "description": "The conversation in \"Talk in the hall S10\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the paper child",
+      "description": "The conversation in \"Talk in the hall — the paper child\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S10",
-      "description": "In \"The delayed answer S10\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the paper child",
+      "description": "In \"The delayed answer — the paper child\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S10",
-      "description": "After \"Silence between two S10\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the paper child",
+      "description": "After \"Silence between two — the paper child\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S10 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the paper child\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S10 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the paper child\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S10",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S10 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the paper child\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   },
   "T08": {
     "variant1": {
-      "title": "Training in ruins T08",
-      "description": "The training in \"Training in ruins T08\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the soundless rain",
+      "description": "The training in \"Training in ruins — the soundless rain\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T08",
-      "description": "In \"The lesson that bleeds T08\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the soundless rain",
+      "description": "In \"The lesson that bleeds — the soundless rain\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T08",
-      "description": "When \"Last repetition T08\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the soundless rain",
+      "description": "When \"Last repetition — the soundless rain\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T08 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the soundless rain\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T08 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the soundless rain\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T08",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T08 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the soundless rain\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "T05": {
     "variant1": {
-      "title": "Training in ruins T05",
-      "description": "The training in \"Training in ruins T05\" forces a limit the body tries to hide. Every repetition demands precision."
+      "title": "Training in ruins — the ash road",
+      "description": "The training in \"Training in ruins — the ash road\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
     },
     "variant2": {
-      "title": "The lesson that bleeds T05",
-      "description": "In \"The lesson that bleeds T05\", a small mistake changes the rhythm. The technique answers, but forgives no distraction."
+      "title": "The lesson that bleeds — the ash road",
+      "description": "In \"The lesson that bleeds — the ash road\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
     },
     "variant3": {
-      "title": "Last repetition T05",
-      "description": "When \"Last repetition T05\" ends, the pain leaves an unfinished lesson. You must decide what it is worth."
+      "title": "Last repetition — the ash road",
+      "description": "When \"Last repetition — the ash road\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
     },
     "choiceA": {
-      "label": "Push past the limit",
-      "outcome": "You face Training in ruins T05 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Push the limit until your body gives",
+      "outcome": "You face \"Training in ruins — the ash road\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
     },
     "choiceB": {
-      "label": "Break down the pattern",
-      "outcome": "You read the signs in Training in ruins T05 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Study the pattern and correct the movement",
+      "outcome": "You take \"Training in ruins — the ash road\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
     },
-    "enemy": "Curse T05",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Stop before the damage",
-      "outcome": "You retreat from Training in ruins T05 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Stop, record the error, and return with a plan",
+      "outcome": "You stop \"Training in ruins — the ash road\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
     }
   },
   "S06": {
     "variant1": {
-      "title": "Talk in the hall S06",
-      "description": "The conversation in \"Talk in the hall S06\" hides a question no one wants to ask. Silence answers too."
+      "title": "Talk in the hall — the burned shelter",
+      "description": "The conversation in \"Talk in the hall — the burned shelter\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
     },
     "variant2": {
-      "title": "The delayed answer S06",
-      "description": "In \"The delayed answer S06\", an old bond rises to the surface. Trust arrives with a debt attached."
+      "title": "The delayed answer — the burned shelter",
+      "description": "In \"The delayed answer — the burned shelter\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
     },
     "variant3": {
-      "title": "Silence between two S06",
-      "description": "After \"Silence between two S06\", every word carries weight. A careless promise can become a threat."
+      "title": "Silence between two — the burned shelter",
+      "description": "After \"Silence between two — the burned shelter\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
     },
     "choiceA": {
-      "label": "Tell the truth",
-      "outcome": "You face Talk in the hall S06 head-on. Victory opens a door, but leaves its mark on the next conflict."
+      "label": "Tell the truth and accept what it breaks",
+      "outcome": "You tell the truth in \"Talk in the hall — the burned shelter\" and accept the silence that follows. The relationship changes without disappearing completely."
     },
     "choiceB": {
-      "label": "Test their loyalty",
-      "outcome": "You read the signs in Talk in the hall S06 before acting. The truth helps, though someone notices the scrutiny."
+      "label": "Test their loyalty with an impossible question",
+      "outcome": "You test loyalty in \"Talk in the hall — the burned shelter\" with a question that allows no neutral answer. The result creates an ally or an observer."
     },
-    "enemy": "Curse S06",
+    "enemy": "Curse",
     "choiceC": {
-      "label": "Change the subject",
-      "outcome": "You retreat from Talk in the hall S06 at the right moment. The career loses ground now, but avoids the full price."
+      "label": "Change the subject and save the information for later",
+      "outcome": "You keep the information from \"Talk in the hall — the burned shelter\" and change the course of the conversation. The chance passes, but the secret remains useful."
     }
   }
 }

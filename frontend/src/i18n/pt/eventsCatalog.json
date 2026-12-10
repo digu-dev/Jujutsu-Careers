@@ -1,1082 +1,1082 @@
 {
   "C03": {
     "variant1": {
-      "title": "Crise no perímetro C03",
-      "description": "A crise de \"Crise no perímetro C03\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — a sala inundada",
+      "description": "A crise de \"Crise no perímetro — a sala inundada\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C03",
-      "description": "Em \"A barreira falha C03\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — a sala inundada",
+      "description": "Em \"A barreira falha — a sala inundada\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C03",
-      "description": "Quando \"Alarme no escuro C03\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — a sala inundada",
+      "description": "Quando \"Alarme no escuro — a sala inundada\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C03 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — a sala inundada\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C03 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — a sala inundada\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C03",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C03 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — a sala inundada\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "T06": {
     "variant1": {
-      "title": "Treino em ruínas T06",
-      "description": "O treino de \"Treino em ruínas T06\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — a porta que respira",
+      "description": "O treino de \"Treino em ruínas — a porta que respira\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T06",
-      "description": "Em \"A lição que sangra T06\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — a porta que respira",
+      "description": "Em \"A lição que sangra — a porta que respira\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T06",
-      "description": "Quando \"Última repetição T06\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — a porta que respira",
+      "description": "Quando \"Última repetição — a porta que respira\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T06 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — a porta que respira\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T06 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — a porta que respira\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T06",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T06 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — a porta que respira\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "H05": {
     "variant1": {
-      "title": "Registro proibido H05",
-      "description": "O registro de \"Registro proibido H05\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — o último vagão",
+      "description": "O registro de \"Registro proibido — o último vagão\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H05",
-      "description": "Em \"A memória retorna H05\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — o último vagão",
+      "description": "Em \"A memória retorna — o último vagão\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H05",
-      "description": "Depois de \"Cinzas no arquivo H05\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — o último vagão",
+      "description": "Depois de \"Cinzas no arquivo — o último vagão\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H05 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — o último vagão\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H05 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — o último vagão\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H05",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H05 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — o último vagão\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "M07": {
     "variant1": {
-      "title": "Missão sem testemunhas M07",
-      "description": "A missão \"Missão sem testemunhas M07\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — o arquivo submerso",
+      "description": "A missão \"Missão sem testemunhas — o arquivo submerso\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M07",
-      "description": "Em \"O chamado interrompido M07\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — o arquivo submerso",
+      "description": "Em \"O chamado interrompido — o arquivo submerso\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M07",
-      "description": "O fim de \"Rastro apagado M07\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — o arquivo submerso",
+      "description": "Quando \"Rastro apagado — o arquivo submerso\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M07 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — o arquivo submerso\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M07 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o arquivo submerso\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M07",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M07 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — o arquivo submerso\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "S05": {
     "variant1": {
-      "title": "Conversa no corredor S05",
-      "description": "A conversa em \"Conversa no corredor S05\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — a praça vazia",
+      "description": "A conversa em \"Conversa no corredor — a praça vazia\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S05",
-      "description": "Em \"A resposta atrasada S05\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — a praça vazia",
+      "description": "Em \"A resposta atrasada — a praça vazia\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S05",
-      "description": "Depois de \"Silêncio entre dois S05\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — a praça vazia",
+      "description": "Depois de \"Silêncio entre dois — a praça vazia\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S05 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — a praça vazia\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S05 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — a praça vazia\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S05",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S05 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — a praça vazia\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "M06": {
     "variant1": {
-      "title": "Missão sem testemunhas M06",
-      "description": "A missão \"Missão sem testemunhas M06\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — a testemunha imóvel",
+      "description": "A missão \"Missão sem testemunhas — a testemunha imóvel\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M06",
-      "description": "Em \"O chamado interrompido M06\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — a testemunha imóvel",
+      "description": "Em \"O chamado interrompido — a testemunha imóvel\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M06",
-      "description": "O fim de \"Rastro apagado M06\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — a testemunha imóvel",
+      "description": "Quando \"Rastro apagado — a testemunha imóvel\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M06 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — a testemunha imóvel\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M06 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a testemunha imóvel\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M06",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M06 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — a testemunha imóvel\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "C07": {
     "variant1": {
-      "title": "Crise no perímetro C07",
-      "description": "A crise de \"Crise no perímetro C07\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — a janela selada",
+      "description": "A crise de \"Crise no perímetro — a janela selada\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C07",
-      "description": "Em \"A barreira falha C07\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — a janela selada",
+      "description": "Em \"A barreira falha — a janela selada\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C07",
-      "description": "Quando \"Alarme no escuro C07\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — a janela selada",
+      "description": "Quando \"Alarme no escuro — a janela selada\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C07 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — a janela selada\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C07 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — a janela selada\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C07",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C07 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — a janela selada\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "C02": {
     "variant1": {
-      "title": "Crise no perímetro C02",
-      "description": "A crise de \"Crise no perímetro C02\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — o portão sem sombra",
+      "description": "A crise de \"Crise no perímetro — o portão sem sombra\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C02",
-      "description": "Em \"A barreira falha C02\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — o portão sem sombra",
+      "description": "Em \"A barreira falha — o portão sem sombra\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C02",
-      "description": "Quando \"Alarme no escuro C02\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — o portão sem sombra",
+      "description": "Quando \"Alarme no escuro — o portão sem sombra\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C02 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — o portão sem sombra\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C02 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — o portão sem sombra\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C02",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C02 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — o portão sem sombra\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "H09": {
     "variant1": {
-      "title": "Registro proibido H09",
-      "description": "O registro de \"Registro proibido H09\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — o jardim fechado",
+      "description": "O registro de \"Registro proibido — o jardim fechado\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H09",
-      "description": "Em \"A memória retorna H09\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — o jardim fechado",
+      "description": "Em \"A memória retorna — o jardim fechado\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H09",
-      "description": "Depois de \"Cinzas no arquivo H09\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — o jardim fechado",
+      "description": "Depois de \"Cinzas no arquivo — o jardim fechado\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H09 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — o jardim fechado\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H09 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — o jardim fechado\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H09",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H09 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — o jardim fechado\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "M10": {
     "variant1": {
-      "title": "Missão sem testemunhas M10",
-      "description": "A missão \"Missão sem testemunhas M10\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — a marca no teto",
+      "description": "A missão \"Missão sem testemunhas — a marca no teto\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M10",
-      "description": "Em \"O chamado interrompido M10\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — a marca no teto",
+      "description": "Em \"O chamado interrompido — a marca no teto\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M10",
-      "description": "O fim de \"Rastro apagado M10\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — a marca no teto",
+      "description": "Quando \"Rastro apagado — a marca no teto\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M10 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — a marca no teto\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M10 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a marca no teto\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M10",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M10 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — a marca no teto\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "M04": {
     "variant1": {
-      "title": "Missão sem testemunhas M04",
-      "description": "A missão \"Missão sem testemunhas M04\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — o nome esquecido",
+      "description": "A missão \"Missão sem testemunhas — o nome esquecido\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M04",
-      "description": "Em \"O chamado interrompido M04\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — o nome esquecido",
+      "description": "Em \"O chamado interrompido — o nome esquecido\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M04",
-      "description": "O fim de \"Rastro apagado M04\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — o nome esquecido",
+      "description": "Quando \"Rastro apagado — o nome esquecido\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M04 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — o nome esquecido\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M04 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o nome esquecido\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M04",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M04 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — o nome esquecido\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "S03": {
     "variant1": {
-      "title": "Conversa no corredor S03",
-      "description": "A conversa em \"Conversa no corredor S03\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — o sino distante",
+      "description": "A conversa em \"Conversa no corredor — o sino distante\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S03",
-      "description": "Em \"A resposta atrasada S03\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — o sino distante",
+      "description": "Em \"A resposta atrasada — o sino distante\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S03",
-      "description": "Depois de \"Silêncio entre dois S03\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — o sino distante",
+      "description": "Depois de \"Silêncio entre dois — o sino distante\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S03 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — o sino distante\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S03 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — o sino distante\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S03",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S03 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — o sino distante\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "H04": {
     "variant1": {
-      "title": "Registro proibido H04",
-      "description": "O registro de \"Registro proibido H04\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — a rua dos espelhos",
+      "description": "O registro de \"Registro proibido — a rua dos espelhos\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H04",
-      "description": "Em \"A memória retorna H04\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — a rua dos espelhos",
+      "description": "Em \"A memória retorna — a rua dos espelhos\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H04",
-      "description": "Depois de \"Cinzas no arquivo H04\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — a rua dos espelhos",
+      "description": "Depois de \"Cinzas no arquivo — a rua dos espelhos\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H04 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — a rua dos espelhos\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H04 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — a rua dos espelhos\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H04",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H04 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — a rua dos espelhos\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "H10": {
     "variant1": {
-      "title": "Registro proibido H10",
-      "description": "O registro de \"Registro proibido H10\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — o conselho ausente",
+      "description": "O registro de \"Registro proibido — o conselho ausente\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H10",
-      "description": "Em \"A memória retorna H10\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — o conselho ausente",
+      "description": "Em \"A memória retorna — o conselho ausente\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H10",
-      "description": "Depois de \"Cinzas no arquivo H10\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — o conselho ausente",
+      "description": "Depois de \"Cinzas no arquivo — o conselho ausente\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H10 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — o conselho ausente\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H10 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — o conselho ausente\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H10",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H10 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — o conselho ausente\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "M03": {
     "variant1": {
-      "title": "Missão sem testemunhas M03",
-      "description": "A missão \"Missão sem testemunhas M03\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — a carta sem assinatura",
+      "description": "A missão \"Missão sem testemunhas — a carta sem assinatura\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M03",
-      "description": "Em \"O chamado interrompido M03\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — a carta sem assinatura",
+      "description": "Em \"O chamado interrompido — a carta sem assinatura\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M03",
-      "description": "O fim de \"Rastro apagado M03\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — a carta sem assinatura",
+      "description": "Quando \"Rastro apagado — a carta sem assinatura\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M03 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — a carta sem assinatura\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M03 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a carta sem assinatura\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M03",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M03 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — a carta sem assinatura\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "T07": {
     "variant1": {
-      "title": "Treino em ruínas T07",
-      "description": "O treino de \"Treino em ruínas T07\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — o fio vermelho",
+      "description": "O treino de \"Treino em ruínas — o fio vermelho\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T07",
-      "description": "Em \"A lição que sangra T07\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — o fio vermelho",
+      "description": "Em \"A lição que sangra — o fio vermelho\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T07",
-      "description": "Quando \"Última repetição T07\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — o fio vermelho",
+      "description": "Quando \"Última repetição — o fio vermelho\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T07 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — o fio vermelho\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T07 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — o fio vermelho\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T07",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T07 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — o fio vermelho\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "C10": {
     "variant1": {
-      "title": "Crise no perímetro C10",
-      "description": "A crise de \"Crise no perímetro C10\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — a estação morta",
+      "description": "A crise de \"Crise no perímetro — a estação morta\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C10",
-      "description": "Em \"A barreira falha C10\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — a estação morta",
+      "description": "Em \"A barreira falha — a estação morta\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C10",
-      "description": "Quando \"Alarme no escuro C10\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — a estação morta",
+      "description": "Quando \"Alarme no escuro — a estação morta\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C10 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — a estação morta\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C10 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — a estação morta\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C10",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C10 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — a estação morta\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "C09": {
     "variant1": {
-      "title": "Crise no perímetro C09",
-      "description": "A crise de \"Crise no perímetro C09\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — o mapa molhado",
+      "description": "A crise de \"Crise no perímetro — o mapa molhado\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C09",
-      "description": "Em \"A barreira falha C09\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — o mapa molhado",
+      "description": "Em \"A barreira falha — o mapa molhado\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C09",
-      "description": "Quando \"Alarme no escuro C09\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — o mapa molhado",
+      "description": "Quando \"Alarme no escuro — o mapa molhado\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C09 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — o mapa molhado\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C09 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — o mapa molhado\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C09",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C09 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — o mapa molhado\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "C06": {
     "variant1": {
-      "title": "Crise no perímetro C06",
-      "description": "A crise de \"Crise no perímetro C06\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — o corredor de sal",
+      "description": "A crise de \"Crise no perímetro — o corredor de sal\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C06",
-      "description": "Em \"A barreira falha C06\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — o corredor de sal",
+      "description": "Em \"A barreira falha — o corredor de sal\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C06",
-      "description": "Quando \"Alarme no escuro C06\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — o corredor de sal",
+      "description": "Quando \"Alarme no escuro — o corredor de sal\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C06 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — o corredor de sal\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C06 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — o corredor de sal\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C06",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C06 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — o corredor de sal\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "C08": {
     "variant1": {
-      "title": "Crise no perímetro C08",
-      "description": "A crise de \"Crise no perímetro C08\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — o pátio sem lua",
+      "description": "A crise de \"Crise no perímetro — o pátio sem lua\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C08",
-      "description": "Em \"A barreira falha C08\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — o pátio sem lua",
+      "description": "Em \"A barreira falha — o pátio sem lua\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C08",
-      "description": "Quando \"Alarme no escuro C08\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — o pátio sem lua",
+      "description": "Quando \"Alarme no escuro — o pátio sem lua\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C08 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — o pátio sem lua\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C08 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — o pátio sem lua\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C08",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C08 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — o pátio sem lua\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "T10": {
     "variant1": {
-      "title": "Treino em ruínas T10",
-      "description": "O treino de \"Treino em ruínas T10\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — a última lanterna",
+      "description": "O treino de \"Treino em ruínas — a última lanterna\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T10",
-      "description": "Em \"A lição que sangra T10\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — a última lanterna",
+      "description": "Em \"A lição que sangra — a última lanterna\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T10",
-      "description": "Quando \"Última repetição T10\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — a última lanterna",
+      "description": "Quando \"Última repetição — a última lanterna\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T10 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — a última lanterna\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T10 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — a última lanterna\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T10",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T10 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — a última lanterna\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "T04": {
     "variant1": {
-      "title": "Treino em ruínas T04",
-      "description": "O treino de \"Treino em ruínas T04\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — a janela do terceiro andar",
+      "description": "O treino de \"Treino em ruínas — a janela do terceiro andar\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T04",
-      "description": "Em \"A lição que sangra T04\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — a janela do terceiro andar",
+      "description": "Em \"A lição que sangra — a janela do terceiro andar\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T04",
-      "description": "Quando \"Última repetição T04\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — a janela do terceiro andar",
+      "description": "Quando \"Última repetição — a janela do terceiro andar\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T04 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — a janela do terceiro andar\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T04 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — a janela do terceiro andar\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T04",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T04 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — a janela do terceiro andar\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "H06": {
     "variant1": {
-      "title": "Registro proibido H06",
-      "description": "O registro de \"Registro proibido H06\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — a voz no telefone",
+      "description": "O registro de \"Registro proibido — a voz no telefone\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H06",
-      "description": "Em \"A memória retorna H06\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — a voz no telefone",
+      "description": "Em \"A memória retorna — a voz no telefone\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H06",
-      "description": "Depois de \"Cinzas no arquivo H06\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — a voz no telefone",
+      "description": "Depois de \"Cinzas no arquivo — a voz no telefone\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H06 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — a voz no telefone\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H06 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — a voz no telefone\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H06",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H06 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — a voz no telefone\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "C05": {
     "variant1": {
-      "title": "Crise no perímetro C05",
-      "description": "A crise de \"Crise no perímetro C05\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — a ponte vazia",
+      "description": "A crise de \"Crise no perímetro — a ponte vazia\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C05",
-      "description": "Em \"A barreira falha C05\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — a ponte vazia",
+      "description": "Em \"A barreira falha — a ponte vazia\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C05",
-      "description": "Quando \"Alarme no escuro C05\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — a ponte vazia",
+      "description": "Quando \"Alarme no escuro — a ponte vazia\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C05 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — a ponte vazia\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C05 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — a ponte vazia\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C05",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C05 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — a ponte vazia\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "M05": {
     "variant1": {
-      "title": "Missão sem testemunhas M05",
-      "description": "A missão \"Missão sem testemunhas M05\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — a fotografia fria",
+      "description": "A missão \"Missão sem testemunhas — a fotografia fria\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M05",
-      "description": "Em \"O chamado interrompido M05\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — a fotografia fria",
+      "description": "Em \"O chamado interrompido — a fotografia fria\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M05",
-      "description": "O fim de \"Rastro apagado M05\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — a fotografia fria",
+      "description": "Quando \"Rastro apagado — a fotografia fria\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M05 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — a fotografia fria\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M05 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a fotografia fria\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M05",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M05 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — a fotografia fria\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "T03": {
     "variant1": {
-      "title": "Treino em ruínas T03",
-      "description": "O treino de \"Treino em ruínas T03\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — o altar sem oferenda",
+      "description": "O treino de \"Treino em ruínas — o altar sem oferenda\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T03",
-      "description": "Em \"A lição que sangra T03\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — o altar sem oferenda",
+      "description": "Em \"A lição que sangra — o altar sem oferenda\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T03",
-      "description": "Quando \"Última repetição T03\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — o altar sem oferenda",
+      "description": "Quando \"Última repetição — o altar sem oferenda\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T03 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — o altar sem oferenda\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T03 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — o altar sem oferenda\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T03",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T03 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — o altar sem oferenda\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "S09": {
     "variant1": {
-      "title": "Conversa no corredor S09",
-      "description": "A conversa em \"Conversa no corredor S09\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — o relógio parado",
+      "description": "A conversa em \"Conversa no corredor — o relógio parado\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S09",
-      "description": "Em \"A resposta atrasada S09\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — o relógio parado",
+      "description": "Em \"A resposta atrasada — o relógio parado\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S09",
-      "description": "Depois de \"Silêncio entre dois S09\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — o relógio parado",
+      "description": "Depois de \"Silêncio entre dois — o relógio parado\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S09 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — o relógio parado\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S09 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — o relógio parado\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S09",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S09 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — o relógio parado\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "H08": {
     "variant1": {
-      "title": "Registro proibido H08",
-      "description": "O registro de \"Registro proibido H08\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — a máscara rachada",
+      "description": "O registro de \"Registro proibido — a máscara rachada\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H08",
-      "description": "Em \"A memória retorna H08\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — a máscara rachada",
+      "description": "Em \"A memória retorna — a máscara rachada\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H08",
-      "description": "Depois de \"Cinzas no arquivo H08\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — a máscara rachada",
+      "description": "Depois de \"Cinzas no arquivo — a máscara rachada\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H08 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — a máscara rachada\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H08 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — a máscara rachada\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H08",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H08 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — a máscara rachada\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "S08": {
     "variant1": {
-      "title": "Conversa no corredor S08",
-      "description": "A conversa em \"Conversa no corredor S08\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — a escada estreita",
+      "description": "A conversa em \"Conversa no corredor — a escada estreita\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S08",
-      "description": "Em \"A resposta atrasada S08\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — a escada estreita",
+      "description": "Em \"A resposta atrasada — a escada estreita\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S08",
-      "description": "Depois de \"Silêncio entre dois S08\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — a escada estreita",
+      "description": "Depois de \"Silêncio entre dois — a escada estreita\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S08 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — a escada estreita\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S08 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — a escada estreita\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S08",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S08 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — a escada estreita\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "C04": {
     "variant1": {
-      "title": "Crise no perímetro C04",
-      "description": "A crise de \"Crise no perímetro C04\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você."
+      "title": "Crise no perímetro — o sino quebrado",
+      "description": "A crise de \"Crise no perímetro — o sino quebrado\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
     },
     "variant2": {
-      "title": "A barreira falha C04",
-      "description": "Em \"A barreira falha C04\", a ameaça muda de direção sem aviso. Não há tempo para uma escolha perfeita."
+      "title": "A barreira falha — o sino quebrado",
+      "description": "Em \"A barreira falha — o sino quebrado\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
     },
     "variant3": {
-      "title": "Alarme no escuro C04",
-      "description": "Quando \"Alarme no escuro C04\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário."
+      "title": "Alarme no escuro — o sino quebrado",
+      "description": "Quando \"Alarme no escuro — o sino quebrado\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
     },
     "choiceA": {
-      "label": "Conter a ameaça",
-      "outcome": "Você enfrenta Crise no perímetro C04 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Conter a ameaça antes que alcance os civis",
+      "outcome": "Você contém \"Crise no perímetro — o sino quebrado\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
     },
     "choiceB": {
-      "label": "Procurar a origem",
-      "outcome": "Você lê os sinais de Crise no perímetro C04 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Rastrear a origem e arriscar perder tempo",
+      "outcome": "Você rastreia a origem de \"Crise no perímetro — o sino quebrado\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
     },
-    "enemy": "Maldição C04",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira",
-      "outcome": "Você recua de Crise no perímetro C04 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Salvar quem ainda respira e abandonar a posição",
+      "outcome": "Você abandona a posição em \"Crise no perímetro — o sino quebrado\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
     }
   },
   "S07": {
     "variant1": {
-      "title": "Conversa no corredor S07",
-      "description": "A conversa em \"Conversa no corredor S07\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — o rosto na fumaça",
+      "description": "A conversa em \"Conversa no corredor — o rosto na fumaça\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S07",
-      "description": "Em \"A resposta atrasada S07\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — o rosto na fumaça",
+      "description": "Em \"A resposta atrasada — o rosto na fumaça\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S07",
-      "description": "Depois de \"Silêncio entre dois S07\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — o rosto na fumaça",
+      "description": "Depois de \"Silêncio entre dois — o rosto na fumaça\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S07 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — o rosto na fumaça\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S07 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — o rosto na fumaça\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S07",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S07 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — o rosto na fumaça\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "T09": {
     "variant1": {
-      "title": "Treino em ruínas T09",
-      "description": "O treino de \"Treino em ruínas T09\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — o quarto dos fundos",
+      "description": "O treino de \"Treino em ruínas — o quarto dos fundos\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T09",
-      "description": "Em \"A lição que sangra T09\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — o quarto dos fundos",
+      "description": "Em \"A lição que sangra — o quarto dos fundos\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T09",
-      "description": "Quando \"Última repetição T09\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — o quarto dos fundos",
+      "description": "Quando \"Última repetição — o quarto dos fundos\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T09 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — o quarto dos fundos\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T09 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — o quarto dos fundos\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T09",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T09 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — o quarto dos fundos\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "M09": {
     "variant1": {
-      "title": "Missão sem testemunhas M09",
-      "description": "A missão \"Missão sem testemunhas M09\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — o ritual interrompido",
+      "description": "A missão \"Missão sem testemunhas — o ritual interrompido\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M09",
-      "description": "Em \"O chamado interrompido M09\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — o ritual interrompido",
+      "description": "Em \"O chamado interrompido — o ritual interrompido\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M09",
-      "description": "O fim de \"Rastro apagado M09\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — o ritual interrompido",
+      "description": "Quando \"Rastro apagado — o ritual interrompido\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M09 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — o ritual interrompido\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M09 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o ritual interrompido\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M09",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M09 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — o ritual interrompido\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "H07": {
     "variant1": {
-      "title": "Registro proibido H07",
-      "description": "O registro de \"Registro proibido H07\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — o quarto sem relógio",
+      "description": "O registro de \"Registro proibido — o quarto sem relógio\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H07",
-      "description": "Em \"A memória retorna H07\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — o quarto sem relógio",
+      "description": "Em \"A memória retorna — o quarto sem relógio\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H07",
-      "description": "Depois de \"Cinzas no arquivo H07\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — o quarto sem relógio",
+      "description": "Depois de \"Cinzas no arquivo — o quarto sem relógio\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H07 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — o quarto sem relógio\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H07 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — o quarto sem relógio\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H07",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H07 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — o quarto sem relógio\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "M08": {
     "variant1": {
-      "title": "Missão sem testemunhas M08",
-      "description": "A missão \"Missão sem testemunhas M08\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso."
+      "title": "Missão sem testemunhas — a dívida antiga",
+      "description": "A missão \"Missão sem testemunhas — a dívida antiga\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
     },
     "variant2": {
-      "title": "O chamado interrompido M08",
-      "description": "Em \"O chamado interrompido M08\", os sinais não combinam. Alguém preparou a cena para ser encontrada."
+      "title": "O chamado interrompido — a dívida antiga",
+      "description": "Em \"O chamado interrompido — a dívida antiga\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
     },
     "variant3": {
-      "title": "Rastro apagado M08",
-      "description": "O fim de \"Rastro apagado M08\" se aproxima antes do esperado. A retirada pode custar mais que o avanço."
+      "title": "Rastro apagado — a dívida antiga",
+      "description": "Quando \"Rastro apagado — a dívida antiga\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal",
-      "outcome": "Você enfrenta Missão sem testemunhas M08 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Entrar pela rota principal e chamar a ameaça",
+      "outcome": "Você entra em \"Missão sem testemunhas — a dívida antiga\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário",
-      "outcome": "Você lê os sinais de Missão sem testemunhas M08 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Seguir o sinal secundário sem revelar sua presença",
+      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a dívida antiga\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
     },
-    "enemy": "Maldição M08",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Recuar e preparar uma armadilha",
-      "outcome": "Você recua de Missão sem testemunhas M08 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Recuar, preparar uma armadilha e esperar a criatura",
+      "outcome": "Você recua de \"Missão sem testemunhas — a dívida antiga\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
     }
   },
   "H03": {
     "variant1": {
-      "title": "Registro proibido H03",
-      "description": "O registro de \"Registro proibido H03\" traz uma ausência impossível de ignorar. O passado ainda está esperando."
+      "title": "Registro proibido — o túnel invertido",
+      "description": "O registro de \"Registro proibido — o túnel invertido\" traz uma ausência impossível de ignorar. O passado ainda está esperando, e alguém apagou a parte que explicaria o motivo."
     },
     "variant2": {
-      "title": "A memória retorna H03",
-      "description": "Em \"A memória retorna H03\", uma memória retorna com detalhes que ninguém deveria conhecer."
+      "title": "A memória retorna — o túnel invertido",
+      "description": "Em \"A memória retorna — o túnel invertido\", uma memória retorna com detalhes que ninguém deveria conhecer. A verdade parece viva o bastante para escolher quem a encontrará."
     },
     "variant3": {
-      "title": "Cinzas no arquivo H03",
-      "description": "Depois de \"Cinzas no arquivo H03\", o arquivo parece diferente. Alguém apagou a parte que mais importava."
+      "title": "Cinzas no arquivo — o túnel invertido",
+      "description": "Depois de \"Cinzas no arquivo — o túnel invertido\", o arquivo parece diferente. O segredo pode proteger uma pessoa, destruir uma família ou arrastar sua carreira para uma guerra antiga."
     },
     "choiceA": {
-      "label": "Abrir o registro",
-      "outcome": "Você enfrenta Registro proibido H03 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Abrir o registro e ler o nome apagado",
+      "outcome": "Você abre \"Registro proibido — o túnel invertido\" e lê o nome que todos tentaram apagar. A descoberta cria uma dívida com alguém que talvez já esteja morto."
     },
     "choiceB": {
-      "label": "Queimar a prova",
-      "outcome": "Você lê os sinais de Registro proibido H03 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Queimar a prova antes que ela comprometa alguém",
+      "outcome": "Você queima a prova de \"Registro proibido — o túnel invertido\" antes que ela seja usada. O perigo diminui, mas a ausência de evidências também pode condenar um inocente."
     },
-    "enemy": "Maldição H03",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Levar o segredo ao conselho",
-      "outcome": "Você recua de Registro proibido H03 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Levar o segredo ao conselho e aceitar o julgamento",
+      "outcome": "Você leva o segredo de \"Registro proibido — o túnel invertido\" ao conselho. A decisão deixa de ser apenas sua, e o julgamento passa a acompanhar seu nome."
     }
   },
   "S10": {
     "variant1": {
-      "title": "Conversa no corredor S10",
-      "description": "A conversa em \"Conversa no corredor S10\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — a criança de papel",
+      "description": "A conversa em \"Conversa no corredor — a criança de papel\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S10",
-      "description": "Em \"A resposta atrasada S10\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — a criança de papel",
+      "description": "Em \"A resposta atrasada — a criança de papel\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S10",
-      "description": "Depois de \"Silêncio entre dois S10\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — a criança de papel",
+      "description": "Depois de \"Silêncio entre dois — a criança de papel\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S10 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — a criança de papel\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S10 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — a criança de papel\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S10",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S10 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — a criança de papel\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   },
   "T08": {
     "variant1": {
-      "title": "Treino em ruínas T08",
-      "description": "O treino de \"Treino em ruínas T08\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — a chuva sem som",
+      "description": "O treino de \"Treino em ruínas — a chuva sem som\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T08",
-      "description": "Em \"A lição que sangra T08\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — a chuva sem som",
+      "description": "Em \"A lição que sangra — a chuva sem som\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T08",
-      "description": "Quando \"Última repetição T08\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — a chuva sem som",
+      "description": "Quando \"Última repetição — a chuva sem som\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T08 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — a chuva sem som\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T08 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — a chuva sem som\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T08",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T08 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — a chuva sem som\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "T05": {
     "variant1": {
-      "title": "Treino em ruínas T05",
-      "description": "O treino de \"Treino em ruínas T05\" força um limite que o corpo tenta esconder. Cada repetição cobra precisão."
+      "title": "Treino em ruínas — o caminho de cinzas",
+      "description": "O treino de \"Treino em ruínas — o caminho de cinzas\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
     },
     "variant2": {
-      "title": "A lição que sangra T05",
-      "description": "Em \"A lição que sangra T05\", um erro pequeno muda o ritmo. A técnica responde, mas não perdoa distrações."
+      "title": "A lição que sangra — o caminho de cinzas",
+      "description": "Em \"A lição que sangra — o caminho de cinzas\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
     },
     "variant3": {
-      "title": "Última repetição T05",
-      "description": "Quando \"Última repetição T05\" termina, a dor deixa uma lição incompleta. Você terá de decidir o que ela vale."
+      "title": "Última repetição — o caminho de cinzas",
+      "description": "Quando \"Última repetição — o caminho de cinzas\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
     },
     "choiceA": {
-      "label": "Forçar o limite",
-      "outcome": "Você enfrenta Treino em ruínas T05 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Forçar o limite até o corpo ceder",
+      "outcome": "Você enfrenta \"Treino em ruínas — o caminho de cinzas\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
     },
     "choiceB": {
-      "label": "Desmontar o padrão",
-      "outcome": "Você lê os sinais de Treino em ruínas T05 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Observar o padrão e corrigir o movimento",
+      "outcome": "Você desmonta \"Treino em ruínas — o caminho de cinzas\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
     },
-    "enemy": "Maldição T05",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Parar antes do dano",
-      "outcome": "Você recua de Treino em ruínas T05 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Parar, registrar o erro e voltar com um plano",
+      "outcome": "Você interrompe \"Treino em ruínas — o caminho de cinzas\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
     }
   },
   "S06": {
     "variant1": {
-      "title": "Conversa no corredor S06",
-      "description": "A conversa em \"Conversa no corredor S06\" esconde uma pergunta que ninguém quer fazer. O silêncio também responde."
+      "title": "Conversa no corredor — o abrigo queimado",
+      "description": "A conversa em \"Conversa no corredor — o abrigo queimado\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
     },
     "variant2": {
-      "title": "A resposta atrasada S06",
-      "description": "Em \"A resposta atrasada S06\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida."
+      "title": "A resposta atrasada — o abrigo queimado",
+      "description": "Em \"A resposta atrasada — o abrigo queimado\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
     },
     "variant3": {
-      "title": "Silêncio entre dois S06",
-      "description": "Depois de \"Silêncio entre dois S06\", cada palavra ganha peso. Uma promessa mal colocada pode virar ameaça."
+      "title": "Silêncio entre dois — o abrigo queimado",
+      "description": "Depois de \"Silêncio entre dois — o abrigo queimado\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
     },
     "choiceA": {
-      "label": "Dizer a verdade",
-      "outcome": "Você enfrenta Conversa no corredor S06 de frente. A vitória abre uma porta, mas deixa sua marca no próximo conflito."
+      "label": "Dizer a verdade e aceitar o que ela quebrar",
+      "outcome": "Você diz a verdade em \"Conversa no corredor — o abrigo queimado\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
     },
     "choiceB": {
-      "label": "Testar a lealdade",
-      "outcome": "Você lê os sinais de Conversa no corredor S06 antes de agir. A verdade ajuda, embora alguém perceba que foi observado."
+      "label": "Testar a lealdade com uma pergunta impossível",
+      "outcome": "Você testa a lealdade em \"Conversa no corredor — o abrigo queimado\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
     },
-    "enemy": "Maldição S06",
+    "enemy": "Maldição",
     "choiceC": {
-      "label": "Mudar de assunto",
-      "outcome": "Você recua de Conversa no corredor S06 no momento certo. A carreira perde espaço agora, mas evita pagar o preço inteiro."
+      "label": "Mudar de assunto e guardar a informação para depois",
+      "outcome": "Você guarda a informação de \"Conversa no corredor — o abrigo queimado\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
     }
   }
 }
