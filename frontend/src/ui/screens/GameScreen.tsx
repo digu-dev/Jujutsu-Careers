@@ -45,6 +45,7 @@ export function GameScreen({ onExit, onFinish }: GameScreenProps) {
   const advance = useGameStore((state) => state.avancarEvento)
   const drawMonth = useGameStore((state) => state.sortearMes)
   const monthSummary = useGameStore((state) => state.monthSummary)
+  const lastCheck = useGameStore((state) => state.lastCheck)
   const clearMonthSummary = useGameStore((state) => state.limparResumoMes)
   const [selectedChoice, setSelectedChoice] = useState<Choice | null>(null)
   const [profileOpen, setProfileOpen] = useState(false)
@@ -186,8 +187,20 @@ export function GameScreen({ onExit, onFinish }: GameScreenProps) {
                 {t(selectedEvent.titleKey)}
               </h1>
               <div className="mt-6 rounded border border-zinc-800 bg-zinc-950 p-5">
+                {lastCheck && (
+                  <p className="mb-3 text-sm text-zinc-300">
+                    {t('events.game.d20Result', {
+                      roll: lastCheck.roll,
+                      modifier: lastCheck.modifier,
+                      total: lastCheck.total,
+                      difficulty: lastCheck.difficulty,
+                    })}
+                  </p>
+                )}
                 <p className="text-sm uppercase tracking-widest text-zinc-500">
-                  {t(selectedChoice.outcome.textKey)}
+                  {lastCheck && !lastCheck.success
+                    ? t('events.game.checkFailed')
+                    : t(selectedChoice.outcome.textKey)}
                 </p>
               </div>
               <button

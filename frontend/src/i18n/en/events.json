@@ -10,6 +10,8 @@
     "stress": "Stress",
     "continue": "Continue",
     "difficulty": "Difficulty: {{value}}",
+    "d20Result": "D20: {{roll}} + {{modifier}} = {{total}} against {{difficulty}}",
+    "checkFailed": "The check fails. The situation takes its price before you can react.",
     "easy": "Easy",
     "risky": "Risky",
     "dangerous": "Dangerous",
@@ -26,6 +28,9 @@
       "title": "Log",
       "empty": "Silence ends when you decide.",
       "round": "Round {{round}}: {{posture}}"
+      ,"d20": "Round {{round}}: your d20 {{playerRoll}} against the enemy's {{enemyRoll}} — {{result}}"
+      ,"success": "passed"
+      ,"failure": "failed"
     },
     "result": "You won {{playerWins}} rounds; the enemy won {{enemyWins}}.",
     "continue": "Continue",

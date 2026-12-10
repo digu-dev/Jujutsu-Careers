@@ -4,6 +4,7 @@ import { createRng } from '../engine/rng'
 import { promoteCharacter } from '../engine/progression'
 import { MONTHLY_EVENT_COUNT } from '../engine/config'
 import { applyEffect } from '../engine/effects'
+import { d20Check, type D20CheckResult } from '../engine/check'
 import type { CombatResult } from '../engine/combat'
 import { resolveEnding } from '../engine/endings'
 import type {
@@ -35,6 +36,7 @@ export type GameStore = {
   currentEventIndex: number
   activeSlot: SaveSlot | null
   monthSummary: MonthlySummary | null
+  lastCheck: D20CheckResult | null
   monthStart: MonthSnapshot | null
   novoJogo: (input: NewGameInput) => void
   sortearMes: () => void
@@ -141,6 +143,7 @@ export const createGameStore = (
     currentEventIndex: 0,
     activeSlot: null,
     monthSummary: null,
+    lastCheck: null,
     monthStart: null,
     novoJogo: (input) => {
       const state = initialState(input)
@@ -150,6 +153,7 @@ export const createGameStore = (
         currentEventIndex: 0,
         activeSlot: input.slot,
         monthSummary: null,
+        lastCheck: null,
         monthStart: snapshotCharacter(state.character),
       })
     },
@@ -194,6 +198,7 @@ export const createGameStore = (
         game: nextState,
         monthlyEvents,
         currentEventIndex: 0,
+        lastCheck: null,
       })
     },
     escolher: (choiceId) => {
@@ -210,7 +215,26 @@ export const createGameStore = (
         throw new Error(`Choice ${choiceId} does not exist in current event`)
       }
 
-      const nextState = choice.outcome.effects.reduce(
+      const checkResult = choice.test
+        ? d20Check(
+            createRng(
+              `${game.seed}:d20:${game.month}:${currentEventIndex}:${choice.id}`,
+            ),
+            game.character.stats[choice.test.attribute],
+            choice.test.difficulty,
+          )
+        : null
+      const deathRisk = choice.test?.deathRisk ?? 0
+      const effects = checkResult && !checkResult.success
+        ? [
+            {
+              stress: Math.max(4, Math.round(deathRisk * 40)),
+              hp: -Math.round(deathRisk * 20),
+              flag: { key: `${choice.id}:failed`, value: true },
+            },
+          ]
+        : choice.outcome.effects
+      const nextState = effects.reduce(
         (state, effect) => applyEffect(state, effect),
         game,
       )
@@ -219,7 +243,7 @@ export const createGameStore = (
         : nextState.status !== 'active'
           ? { ...nextState, endingId: resolveEnding(nextState) }
           : nextState
-      set({ game: finalState })
+      set({ game: finalState, lastCheck: checkResult })
       saveCompletedEvent(finalState, activeSlot)
     },
     avancarEvento: () => {
@@ -236,6 +260,7 @@ export const createGameStore = (
       set({
         currentEventIndex,
         game: { ...game, eventIndex: currentEventIndex },
+        lastCheck: null,
       })
     },
     fimDoMes: () => {

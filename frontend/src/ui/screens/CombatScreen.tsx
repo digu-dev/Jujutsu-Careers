@@ -70,6 +70,19 @@ export function CombatScreen({
       )
       resolve(combatResult)
       setResult(combatResult)
+      setLog((current) => [
+        ...current,
+        ...combatResult.roundRolls.map((roll) =>
+          t('events.combat.log.d20', {
+            round: roll.round,
+            playerRoll: roll.playerRoll,
+            enemyRoll: roll.enemyRoll,
+            result: roll.success
+              ? t('events.combat.log.success')
+              : t('events.combat.log.failure'),
+          }),
+        ),
+      ])
     }
   }
 

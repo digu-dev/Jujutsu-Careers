@@ -10,6 +10,8 @@
     "stress": "Estresse",
     "continue": "Continuar",
     "difficulty": "Dificuldade: {{value}}",
+    "d20Result": "D20: {{roll}} + {{modifier}} = {{total}} contra {{difficulty}}",
+    "checkFailed": "O teste falha. A situação cobra um preço antes que você consiga reagir.",
     "easy": "Fácil",
     "risky": "Arriscado",
     "dangerous": "Perigoso",
@@ -26,6 +28,9 @@
       "title": "Log",
       "empty": "O silêncio termina quando você decide.",
       "round": "Rodada {{round}}: {{posture}}"
+      ,"d20": "Rodada {{round}}: seu d20 {{playerRoll}} contra {{enemyRoll}} do inimigo — {{result}}"
+      ,"success": "passou"
+      ,"failure": "falhou"
     },
     "result": "Você venceu {{playerWins}} rodadas; o inimigo venceu {{enemyWins}}.",
     "continue": "Continuar",

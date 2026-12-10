@@ -42,7 +42,12 @@ const character: Character = {
 const scriptedRng = (values: number[], rounds = 3) => {
   let index = 0
   return {
-    int: () => rounds,
+    int: (minimum: number, maximum: number) => {
+      if (maximum === 5) {
+        return rounds
+      }
+      return values[index++] ?? minimum
+    },
     next: () => values[index++] ?? 0,
   }
 }
@@ -107,7 +112,7 @@ describe('combat', () => {
     const result = resolveCombat(
       wounded,
       testCombatEvent.enemy,
-      scriptedRng([0.9, 0.1, 0.1, 0.9, 0.1, 0.9]),
+      scriptedRng([1, 20, 1, 20, 20, 1]),
     )
 
     expect(result.outcome).toBe('narrow-survival')
@@ -171,7 +176,8 @@ const createSeededCombatRng = (seed: number) => {
     return state / 4294967296
   }
   return {
-    int: () => 3 + Math.floor(next() * 3),
+    int: (minimum: number, maximum: number) =>
+      Math.floor(next() * (maximum - minimum + 1)) + minimum,
     next,
   }
 }

@@ -29,6 +29,16 @@ export type CombatResult = {
   remainingEnemyHealth: number
   remainingEnergy: number
   effects: Effect[]
+  roundRolls: readonly CombatRoundRoll[]
+}
+
+export type CombatRoundRoll = {
+  round: number
+  playerRoll: number
+  enemyRoll: number
+  playerTotal: number
+  enemyTotal: number
+  success: boolean
 }
 
 const rankValue = (rank: Rank): number => {
@@ -132,6 +142,7 @@ export const resolveCombat = (
   let energy = character.vitals.energy ?? character.stats.cursedEnergy
   let playerWins = 0
   let enemyWins = 0
+  const roundRolls: CombatRoundRoll[] = []
 
   for (let round = 0; round < rounds; round += 1) {
     const playerPosture = postures[round] ?? 'attack'
@@ -149,6 +160,7 @@ export const resolveCombat = (
         ),
         remainingEnergy: energy,
         effects: combatEffects('escape', character, health),
+        roundRolls,
       }
     }
 
@@ -160,20 +172,33 @@ export const resolveCombat = (
       energy -= TECHNIQUE_ENERGY_COST
     }
 
-    const playerScore =
+    const playerRoll = rng.int(1, 20)
+    const enemyRoll = rng.int(1, 20)
+    const playerTotal =
       averageStats(character) +
       rankValue(character.rank) +
       character.stats[enemy.weakness] / 10 +
-      rng.next() * 10 +
+      playerRoll +
       postureAdvantage(playerPosture, enemyPosture) -
       techniquePenalty +
       (playerPosture === 'technique' ? 8 : 0)
-    const enemyScore =
+    const enemyTotal =
       enemy.threat +
       rankValue(enemy.rank) +
-      rng.next() * 10
+      enemyRoll
+    const success =
+      playerRoll === 20 ||
+      (playerRoll !== 1 && playerTotal >= enemyTotal)
+    roundRolls.push({
+      round: round + 1,
+      playerRoll,
+      enemyRoll,
+      playerTotal,
+      enemyTotal,
+      success,
+    })
 
-    if (playerScore >= enemyScore) {
+    if (success) {
       playerWins += 1
     } else {
       enemyWins += 1
@@ -203,5 +228,6 @@ export const resolveCombat = (
     ),
     remainingEnergy: energy,
     effects: combatEffects(outcome, character, health),
+    roundRolls,
   }
 }

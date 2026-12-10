@@ -161,7 +161,7 @@ export function App() {
             ([1, 2, 3] as const).find(
               (candidate) => persistence.localStore.load(candidate) === null,
             ) ?? 1
-          const seed = `creation:${result.name}:${result.origin.id}:${result.technique.id}`
+          const seed = createCareerSeed()
           const character = buildCharacter({
             id: `character-${seed}`,
             name: result.name,
@@ -254,4 +254,14 @@ export function App() {
       )}
     </>
   )
+}
+
+const createCareerSeed = (): string => {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return `career:${crypto.randomUUID()}`
+  }
+
+  const values = new Uint32Array(2)
+  crypto.getRandomValues(values)
+  return `career:${values[0]}-${values[1]}`
 }

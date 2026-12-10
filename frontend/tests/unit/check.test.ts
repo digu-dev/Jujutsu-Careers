@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { calculateChance, check } from '../../src/engine/check'
+import { calculateChance, check, d20Check } from '../../src/engine/check'
 
 describe('checks', () => {
   it('calculates and clamps the requested chance formula', () => {
@@ -18,6 +18,25 @@ describe('checks', () => {
       chance: 50,
       roll: 90,
       success: false,
+    })
+
+  })
+
+  it('resolves a seeded d20 check with critical results', () => {
+    expect(d20Check({ int: () => 20 }, 5, 30)).toMatchObject({
+      roll: 20,
+      success: true,
+    })
+    expect(d20Check({ int: () => 1 }, 30, 1)).toMatchObject({
+      roll: 1,
+      success: false,
+    })
+    expect(d20Check({ int: () => 10 }, 15, 12)).toMatchObject({
+      roll: 10,
+      modifier: 5,
+      total: 15,
+      difficulty: 12,
+      success: true,
     })
   })
 })

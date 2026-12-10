@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { allEvents } from '../../content/events'
 import { techniques } from '../../content/techniques'
 import type { GameState, Stats } from '../../engine/types'
 
@@ -87,7 +88,12 @@ export function CharacterSheet({ game, onClose }: CharacterSheetProps) {
           title={t('sheet.history')}
           empty={t('sheet.empty')}
           items={history.map((eventId) =>
-            t(`events.${eventId}.title`, { defaultValue: eventId }),
+            (() => {
+              const event = allEvents.find((candidate) => candidate.id === eventId)
+              return event
+                ? t(event.titleKey)
+                : t(`events.${eventId}.title`, { defaultValue: eventId })
+            })(),
           )}
         />
         <SheetList

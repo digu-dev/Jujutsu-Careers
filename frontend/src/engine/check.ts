@@ -6,6 +6,14 @@ export type CheckResult = {
   success: boolean
 }
 
+export type D20CheckResult = {
+  roll: number
+  modifier: number
+  total: number
+  difficulty: number
+  success: boolean
+}
+
 const clamp = (value: number, minimum: number, maximum: number): number =>
   Math.min(maximum, Math.max(minimum, value))
 
@@ -23,5 +31,25 @@ export const check = (
     chance,
     roll,
     success: roll < chance,
+  }
+}
+
+export const attributeModifier = (stat: number): number =>
+  Math.floor(stat / 3)
+
+export const d20Check = (
+  rng: Pick<SeededRng, 'int'>,
+  stat: number,
+  difficulty: number,
+): D20CheckResult => {
+  const roll = rng.int(1, 20)
+  const modifier = attributeModifier(stat)
+  const total = roll + modifier
+  return {
+    roll,
+    modifier,
+    total,
+    difficulty,
+    success: roll === 20 || (roll !== 1 && total >= difficulty),
   }
 }
