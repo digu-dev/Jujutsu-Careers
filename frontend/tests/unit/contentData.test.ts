@@ -7,9 +7,9 @@ import ptEventsCatalog from '../../src/i18n/pt/eventsCatalog.json'
 
 describe('career content catalog', () => {
   it('defines the requested NPC roles and bond milestones', () => {
-    expect(npcs).toHaveLength(6)
+    expect(npcs).toHaveLength(12)
     expect(npcs.map((npc) => npc.milestones)).toEqual(
-      Array.from({ length: 6 }, () => [30, 60, 90]),
+      Array.from({ length: 12 }, () => [30, 60, 90]),
     )
     expect(npcs.map((npc) => npc.roleKey)).toEqual(
       expect.arrayContaining([
@@ -35,8 +35,8 @@ describe('career content catalog', () => {
     ).toBe(true)
   })
 
-  it('keeps four origins and five translated ending records', () => {
-    expect(origins).toHaveLength(4)
+  it('keeps three campaign origins and five translated ending records', () => {
+    expect(origins).toHaveLength(3)
     expect(origins.every((origin) => origin.bonusKey && origin.cost >= 0)).toBe(true)
     expect(endings).toHaveLength(5)
     expect(endings.every((ending) => ending.titleKey && ending.descriptionKey)).toBe(true)

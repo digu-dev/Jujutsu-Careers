@@ -1,20 +1,20 @@
 {
   "screenTitle": "Endings",
   "legend": {
-    "title": "Legend",
-    "description": "Your name crossed the jujutsu world without asking permission. Others survive because you existed."
+    "title": "Heroic victory",
+    "description": "You stop the Convergence, but the city will never forget the price paid to keep the barrier standing."
   },
   "survivor": {
-    "title": "Survivor",
-    "description": "You lived long enough to learn that staying alive can also be a sentence."
+    "title": "The vow's sacrifice",
+    "description": "Your binding vow closes the cult's route. You survive, but an essential part of your life remains inside the seal."
   },
   "cursed": {
-    "title": "Cursed",
-    "description": "The curse did not win at once. It won through small choices that felt necessary."
+    "title": "The curse user ascends",
+    "description": "You accept the Convergence's logic and become the human voice the curse needed."
   },
   "deathInService": {
-    "title": "Death in service",
-    "description": "Your final act protected someone. The world did not stop to thank you."
+    "title": "Total collapse",
+    "description": "The barriers fall in sequence. The cult wins the night, and the jujutsu world wakes inside a new rule."
   },
   "deserter": {
     "title": "Deserter",

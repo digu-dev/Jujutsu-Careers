@@ -1,23 +1,18 @@
 {
   "screenTitle": "Origins",
-  "survivor": {
-    "name": "Veil Survivor",
-    "description": "You learned to survive where sorcerers refuse to look.",
-    "bonus": "Physical strength and caution; low cost."
+  "clanHeir": {
+    "name": "Minor Clan Heir",
+    "description": "Your surname opens small doors and collects old debts.",
+    "bonus": "Control and intelligence; starts under clan scrutiny."
   },
-  "clanExile": {
-    "name": "Clan Exile",
-    "description": "Your blood opened doors, then closed every one of them.",
-    "bonus": "Intelligence and ambition; high cost."
+  "awakened": {
+    "name": "Awakened Sorcerer",
+    "description": "You noticed curses too late, then learned to see them alone.",
+    "bonus": "Charisma and intelligence; starts without a patron."
   },
-  "vessel": {
-    "name": "Marked Vessel",
-    "description": "Something inside you never fully goes to sleep.",
-    "bonus": "Cursed energy and ethics; high cost."
-  },
-  "streetSorcerer": {
-    "name": "Street Sorcerer",
-    "description": "No master, no protection, only instinct and debt.",
-    "bonus": "Charisma and sociability; reduced cost."
+  "divineRestriction": {
+    "name": "Divine Restriction Bearer",
+    "description": "Your body paid the price your cursed energy would not.",
+    "bonus": "Physical strength and control; failed techniques cost more."
   }
 }

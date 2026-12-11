@@ -12,8 +12,8 @@ const allocation = {
 }
 
 describe('character creation', () => {
-  it('provides four origins and six techniques as data', () => {
-    expect(origins).toHaveLength(4)
+  it('provides three campaign origins and six techniques as data', () => {
+    expect(origins).toHaveLength(3)
     expect(techniques).toHaveLength(6)
     expect(origins.every((origin) => origin.nameKey.startsWith('origins.'))).toBe(true)
     expect(techniques.every((technique) => technique.nameKey.startsWith('techniques.'))).toBe(true)
@@ -29,8 +29,8 @@ describe('character creation', () => {
       randomTechnique: true,
     })
 
-    expect(character.stats.control).toBe(13)
-    expect(character.stats.physicalStrength).toBe(11)
+    expect(character.stats.control).toBe(14)
+    expect(character.stats.physicalStrength).toBe(10)
     expect(character.vitals.stress).toBe(origins[0].cost)
     expect(character.vitals.isDead).toBe(false)
   })

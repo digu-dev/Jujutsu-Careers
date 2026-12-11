@@ -1,23 +1,18 @@
 {
   "screenTitle": "Origens",
-  "survivor": {
-    "name": "Sobrevivente do Véu",
-    "description": "Você aprendeu a sobreviver onde os feiticeiros não olham.",
-    "bonus": "Força física e cautela; custo baixo."
+  "clanHeir": {
+    "name": "Herdeiro de Clã Secundário",
+    "description": "Seu sobrenome abre portas pequenas e cobra dívidas antigas.",
+    "bonus": "Controle e inteligência; começa sob vigilância do clã."
   },
-  "clanExile": {
-    "name": "Exilado de Clã",
-    "description": "Seu sangue abriu portas, e depois fechou todas elas.",
-    "bonus": "Inteligência e ambição; custo alto."
+  "awakened": {
+    "name": "Feiticeiro Despertado",
+    "description": "Você percebeu as maldições tarde demais, mas aprendeu a enxergá-las sozinho.",
+    "bonus": "Carisma e inteligência; começa sem patrono."
   },
-  "vessel": {
-    "name": "Vaso Marcado",
-    "description": "Há algo dentro de você que nunca dorme completamente.",
-    "bonus": "Energia amaldiçoada e ética; custo alto."
-  },
-  "streetSorcerer": {
-    "name": "Feiticeiro das Ruas",
-    "description": "Sem mestre, sem proteção, apenas instinto e dívida.",
-    "bonus": "Carisma e sociabilidade; custo reduzido."
+  "divineRestriction": {
+    "name": "Portador de Restrição Divina",
+    "description": "Seu corpo pagou o preço que sua energia amaldiçoada não pagaria.",
+    "bonus": "Força física e controle; falhas custam caro."
   }
 }

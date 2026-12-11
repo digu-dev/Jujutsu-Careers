@@ -12,9 +12,9 @@ const createCharacter = async (page: Page): Promise<void> => {
   await page.getByRole('button', { name: /Novo jogo|New game/ }).click()
   await page.getByRole('textbox', { name: /Nome|Name/ }).fill('Yuki')
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
-  await page.getByRole('button', { name: /Sobrevivente do Véu|Veil Survivor/ }).click()
+  await page.getByRole('button', { name: /Herdeiro de Clã Secundário|Minor Clan Heir/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
-  await page.getByRole('button', { name: /Escrita de Sangue|Blood Script/ }).click()
+  await page.getByRole('button', { name: /Voto de Sangue|Blood Vow/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
@@ -80,7 +80,7 @@ const activeSave = (overrides: Record<string, unknown> = {}) => ({
       },
       rank: 4,
       techniqueId: 'blood-script',
-      originId: 'survivor',
+      originId: 'clan-heir',
       decisionProfile: {
         aggressive: 0,
         cautious: 0,
@@ -137,9 +137,9 @@ test('allows editing attributes without crashing creation', async ({ page }) => 
   await page.getByRole('button', { name: /Novo jogo|New game/ }).click()
   await page.getByRole('textbox', { name: /Nome|Name/ }).fill('Yuki')
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
-  await page.getByRole('button', { name: /Sobrevivente do Véu|Veil Survivor/ }).click()
+  await page.getByRole('button', { name: /Herdeiro de Clã Secundário|Minor Clan Heir/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
-  await page.getByRole('button', { name: /Escrita de Sangue|Blood Script/ }).click()
+  await page.getByRole('button', { name: /Voto de Sangue|Blood Vow/ }).click()
   await page.getByRole('button', { name: /Continuar|Continue/ }).click()
 
   await page.getByRole('button', { name: /Diminuir Energia Amaldiçoada|Decrease Cursed Energy/ }).click()

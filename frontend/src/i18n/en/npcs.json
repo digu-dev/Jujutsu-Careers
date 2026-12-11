@@ -1,5 +1,35 @@
 {
   "screenTitle": "Important people",
+  "gojo": {
+    "name": "Satoru Gojo",
+    "role": "Instructor and authority",
+    "milestones": "30: curiosity; 60: trust; 90: final order"
+  },
+  "ijichi": {
+    "name": "Kiyotaka Ijichi",
+    "role": "Barrier coordinator",
+    "milestones": "30: logistics; 60: cover; 90: evacuation"
+  },
+  "megumi": {
+    "name": "Megumi Fushiguro",
+    "role": "Ally",
+    "milestones": "30: caution; 60: strategy; 90: quiet trust"
+  },
+  "nobara": {
+    "name": "Nobara Kugisaki",
+    "role": "Classmate",
+    "milestones": "30: provocation; 60: partnership; 90: loyalty"
+  },
+  "todo": {
+    "name": "Aoi Todo",
+    "role": "Kyoto rival",
+    "milestones": "30: test; 60: respect; 90: battle support"
+  },
+  "utahime": {
+    "name": "Utahime Iori",
+    "role": "Kyoto instructor",
+    "milestones": "30: supervision; 60: trust; 90: joint command"
+  },
   "nightCurse": {
     "name": "Night curse"
   },

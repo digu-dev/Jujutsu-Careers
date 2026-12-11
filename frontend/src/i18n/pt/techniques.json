@@ -1,16 +1,16 @@
 {
   "screenTitle": "Técnicas",
   "bloodScript": {
-    "name": "Escrita de Sangue",
-    "description": "Selos escritos na pele transformam dor em precisão."
+    "name": "Voto de Sangue",
+    "description": "Você converte uma promessa dolorosa em precisão temporária."
   },
   "shadowStep": {
-    "name": "Passo das Sombras",
-    "description": "Você desaparece por um instante antes do golpe."
+    "name": "Domínio Simples",
+    "description": "Uma área mínima de defesa interrompe o acerto garantido de um domínio."
   },
   "echoSight": {
-    "name": "Visão de Eco",
-    "description": "Resíduos de energia revelam o que aconteceu aqui."
+    "name": "Leitura de Resíduos",
+    "description": "Resíduos de energia revelam a passagem do culto e a direção de uma barreira."
   },
   "ratioTechnique": {
     "name": "Técnica da Proporção",

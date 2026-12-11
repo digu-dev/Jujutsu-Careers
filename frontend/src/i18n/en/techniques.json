@@ -1,16 +1,16 @@
 {
   "screenTitle": "Techniques",
   "bloodScript": {
-    "name": "Blood Script",
-    "description": "Marks written on skin turn pain into precision."
+    "name": "Blood Vow",
+    "description": "You turn a painful promise into temporary precision."
   },
   "shadowStep": {
-    "name": "Shadow Step",
-    "description": "You vanish for a heartbeat before the strike."
+    "name": "Simple Domain",
+    "description": "A small defensive area interrupts a domain's guaranteed hit."
   },
   "echoSight": {
-    "name": "Echo Sight",
-    "description": "Traces of cursed energy reveal what happened here."
+    "name": "Residue Reading",
+    "description": "Energy residue reveals the cult's path and the direction of a barrier."
   },
   "ratioTechnique": {
     "name": "Ratio Technique",

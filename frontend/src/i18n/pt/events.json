@@ -27,10 +27,10 @@
     "log": {
       "title": "Log",
       "empty": "O silêncio termina quando você decide.",
-      "round": "Rodada {{round}}: {{posture}}"
-      ,"d20": "Rodada {{round}}: seu d20 {{playerRoll}} contra {{enemyRoll}} do inimigo — {{result}}"
-      ,"success": "passou"
-      ,"failure": "falhou"
+      "round": "Rodada {{round}}: {{posture}}",
+      "d20": "Rodada {{round}}: seu d20 {{playerRoll}} contra {{enemyRoll}} do inimigo — {{result}}",
+      "success": "passou",
+      "failure": "falhou"
     },
     "result": "Você venceu {{playerWins}} rodadas; o inimigo venceu {{enemyWins}}.",
     "continue": "Continuar",
@@ -122,12 +122,12 @@
   },
   "H01": {
     "variant1": {
-      "title": "A convocação sem rosto",
-      "description": "Um envelope sem remetente espera no armário. O selo traz o símbolo de uma família apagada."
+      "title": "Convocação em Kawasaki",
+      "description": "Um envelope com o selo do Colégio Técnico convoca você para Kawasaki. O nome de uma família apagada foi raspado do papel, mas o resíduo amaldiçoado ainda pulsa."
     },
     "variant2": {
-      "title": "O nome sob a tinta",
-      "description": "A ordem parece simples. Uma linha raspada revela que alguém já tentou escondê-la."
+      "title": "Convocação em Kawasaki — o segundo sinal",
+      "description": "Um envelope com o selo do Colégio Técnico convoca você para Kawasaki. O nome de uma família apagada foi raspado do papel, mas o resíduo amaldiçoado ainda pulsa. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "H01_observe": {
@@ -140,12 +140,12 @@
   },
   "H02": {
     "variant1": {
-      "title": "O arquivo que respira",
-      "description": "No depósito, uma pasta pulsa dentro da gaveta. Cada batida acompanha uma memória que não é sua."
+      "title": "O hospital que não aparece no mapa",
+      "description": "No Hospital Municipal de Kawasaki, pacientes dormem em quartos vazios enquanto uma barreira dobra os corredores. Ijichi pede que você conte os passos antes de abrir qualquer porta."
     },
     "variant2": {
-      "title": "Cinzas no registro",
-      "description": "As páginas queimaram por dentro. Ainda assim, uma voz continua lendo os nomes."
+      "title": "O hospital que não aparece no mapa — o segundo sinal",
+      "description": "No Hospital Municipal de Kawasaki, pacientes dormem em quartos vazios enquanto uma barreira dobra os corredores. Ijichi pede que você conte os passos antes de abrir qualquer porta. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "H02_seal": {
@@ -158,12 +158,12 @@
   },
   "T01": {
     "variant1": {
-      "title": "O pátio sem testemunhas",
-      "description": "O treino começa depois que todos vão embora. O alvo continua de pé, embora ninguém o tenha deixado ali."
+      "title": "Resíduos sob a ponte",
+      "description": "A chuva arrasta energia amaldiçoada para baixo de uma ponte ferroviária. O padrão não pertence a uma maldição comum: alguém está testando a resistência da barreira."
     },
     "variant2": {
-      "title": "A marca no concreto",
-      "description": "Cada golpe abre a mesma rachadura. Do outro lado, alguma coisa aprende seu ritmo."
+      "title": "Resíduos sob a ponte — o segundo sinal",
+      "description": "A chuva arrasta energia amaldiçoada para baixo de uma ponte ferroviária. O padrão não pertence a uma maldição comum: alguém está testando a resistência da barreira. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "T01_repeat": {
@@ -176,12 +176,12 @@
   },
   "T02": {
     "variant1": {
-      "title": "A sala de pressão",
-      "description": "As paredes se aproximam um pouco a cada minuto. O instrutor observa sem piscar."
+      "title": "Civis presos no véu",
+      "description": "O véu fecha sobre uma rua comercial. Há civis presos de um lado e o rastro de um usuário de maldição do outro; qualquer hesitação aumenta o número de vítimas."
     },
     "variant2": {
-      "title": "Respirar sob a barreira",
-      "description": "A barreira pesa sobre seus pulmões. O exercício termina quando alguém desistir."
+      "title": "Civis presos no véu — o segundo sinal",
+      "description": "O véu fecha sobre uma rua comercial. Há civis presos de um lado e o rastro de um usuário de maldição do outro; qualquer hesitação aumenta o número de vítimas. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "T02_endure": {
@@ -194,12 +194,12 @@
   },
   "M01": {
     "variant1": {
-      "title": "A estação sem saída",
-      "description": "Os trens passam vazios. Algo usa os túneis para mover pessoas que ninguém procura."
+      "title": "A perseguição pelo distrito industrial",
+      "description": "O suspeito atravessa depósitos abandonados deixando talismãs queimados. Nanami ordena que você escolha entre salvar os trabalhadores escondidos e não perder o único rastro."
     },
     "variant2": {
-      "title": "Chamado no subterrâneo",
-      "description": "Um pedido de socorro repete-se nos alto-falantes. O som vem de uma plataforma demolida."
+      "title": "A perseguição pelo distrito industrial — o segundo sinal",
+      "description": "O suspeito atravessa depósitos abandonados deixando talismãs queimados. Nanami ordena que você escolha entre salvar os trabalhadores escondidos e não perder o único rastro. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "M01_bait": {
@@ -212,12 +212,12 @@
   },
   "M02": {
     "variant1": {
-      "title": "A barreira incompleta",
-      "description": "O perímetro foi montado às pressas. Dentro dele, a noite tem regras diferentes."
+      "title": "A Sombra da Convergência",
+      "description": "Um culto ancestral reuniu símbolos em torno de um sino rachado. A cerimônia fala de Kawasaki, Kyoto e de uma convergência que precisa de um feiticeiro vivo."
     },
     "variant2": {
-      "title": "O mapa que se move",
-      "description": "As ruas desenhadas mudam quando você desvia os olhos. A saída não está no mesmo lugar duas vezes."
+      "title": "A Sombra da Convergência — o segundo sinal",
+      "description": "Um culto ancestral reuniu símbolos em torno de um sino rachado. A cerimônia fala de Kawasaki, Kyoto e de uma convergência que precisa de um feiticeiro vivo. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "M02_break": {
@@ -230,12 +230,12 @@
   },
   "S01": {
     "variant1": {
-      "title": "O novato no corredor",
-      "description": "Um feiticeiro recém-chegado segura o uniforme como se fosse uma dívida. Ninguém para para explicar."
+      "title": "Três caminhos sob a mesma barreira",
+      "description": "Os mapas de Tengen revelam três rotas: Tóquio, Kyoto e o submundo do mercado negro. A escolha muda quem ouvirá seu pedido quando a barreira cair."
     },
     "variant2": {
-      "title": "A refeição intacta",
-      "description": "Há um prato frio na sala comum. A pessoa que o deixou ainda espera ser convidada."
+      "title": "Três caminhos sob a mesma barreira — o segundo sinal",
+      "description": "Os mapas de Tengen revelam três rotas: Tóquio, Kyoto e o submundo do mercado negro. A escolha muda quem ouvirá seu pedido quando a barreira cair. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "S01_share": {
@@ -248,12 +248,12 @@
   },
   "S02": {
     "variant1": {
-      "title": "A pergunta do mentor",
-      "description": "Seu mentor pergunta sobre a última missão. Ele já sabe a resposta que você pretende esconder."
+      "title": "O relatório de Nanami",
+      "description": "Nanami revisa seu relatório sem levantar os olhos. Ele encontrou o mesmo símbolo em quatro cenas e quer saber se você seguirá a burocracia ou a pista que foi deliberadamente omitida."
     },
     "variant2": {
-      "title": "O relatório incompleto",
-      "description": "Uma página desapareceu do relatório. O espaço vazio pesa mais que os fatos escritos."
+      "title": "O relatório de Nanami — o segundo sinal",
+      "description": "Nanami revisa seu relatório sem levantar os olhos. Ele encontrou o mesmo símbolo em quatro cenas e quer saber se você seguirá a burocracia ou a pista que foi deliberadamente omitida. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "S02_confess": {
@@ -266,12 +266,12 @@
   },
   "S04": {
     "variant1": {
-      "title": "O desafio no telhado",
-      "description": "Um colega bloqueia a passagem. A cidade abaixo assiste sem saber que um duelo começou."
+      "title": "O convite para Kyoto",
+      "description": "Utahime chega com um convite para o intercâmbio de Kyoto. Todo transforma a recepção em um desafio público, enquanto Miwa observa quem será usado como moeda política."
     },
     "variant2": {
-      "title": "A dívida de honra",
-      "description": "O convite vem com uma lâmina sobre a mesa. Recusar também será uma resposta."
+      "title": "O convite para Kyoto — o segundo sinal",
+      "description": "Utahime chega com um convite para o intercâmbio de Kyoto. Todo transforma a recepção em um desafio público, enquanto Miwa observa quem será usado como moeda política. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "S04_accept": {
@@ -284,12 +284,12 @@
   },
   "C01": {
     "variant1": {
-      "title": "O corredor dos dentes",
-      "description": "A maldição fechou o corredor com ossos. Cada luz acesa revela uma boca diferente."
+      "title": "Flores no concreto",
+      "description": "Hanami surge no limite de um jardim urbano, alimentando-se do medo acumulado pela barreira. O primeiro golpe não decide a luta; decide quem terá tempo para retirar os civis."
     },
     "variant2": {
-      "title": "O sino no prédio vazio",
-      "description": "Um sino toca dentro do prédio abandonado. A coisa que responde já sabe sua técnica."
+      "title": "Flores no concreto — o segundo sinal",
+      "description": "Hanami surge no limite de um jardim urbano, alimentando-se do medo acumulado pela barreira. O primeiro golpe não decide a luta; decide quem terá tempo para retirar os civis. O segundo sinal revela que a cena faz parte de uma operação maior."
     }
   },
   "C01_advance": {

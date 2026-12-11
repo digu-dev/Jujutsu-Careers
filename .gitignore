@@ -7,4 +7,5 @@ test-results/
 .env.*
 !.env.example
 docs/
+infraestrutura/campanha-rpg-jujutsu-kaisen-v2.md
 supabase/.temp/

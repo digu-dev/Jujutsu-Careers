@@ -27,10 +27,10 @@
     "log": {
       "title": "Log",
       "empty": "Silence ends when you decide.",
-      "round": "Round {{round}}: {{posture}}"
-      ,"d20": "Round {{round}}: your d20 {{playerRoll}} against the enemy's {{enemyRoll}} — {{result}}"
-      ,"success": "passed"
-      ,"failure": "failed"
+      "round": "Round {{round}}: {{posture}}",
+      "d20": "Round {{round}}: your d20 {{playerRoll}} against the enemy's {{enemyRoll}} — {{result}}",
+      "success": "passed",
+      "failure": "failed"
     },
     "result": "You won {{playerWins}} rounds; the enemy won {{enemyWins}}.",
     "continue": "Continue",
@@ -122,12 +122,12 @@
   },
   "H01": {
     "variant1": {
-      "title": "The faceless summons",
-      "description": "An envelope with no sender waits in your locker. Its seal bears the mark of an erased family."
+      "title": "The Kawasaki summons",
+      "description": "The operation in The Kawasaki summons reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The name beneath the ink",
-      "description": "The order seems simple. A scraped line reveals that someone tried to hide it."
+      "title": "The Kawasaki summons — the second sign",
+      "description": "The operation in The Kawasaki summons reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "H01_observe": {
@@ -140,12 +140,12 @@
   },
   "H02": {
     "variant1": {
-      "title": "The breathing file",
-      "description": "In the archive, a folder pulses inside a drawer. Each beat carries a memory that is not yours."
+      "title": "The hospital outside the map",
+      "description": "The operation in The hospital outside the map reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "Ashes in the record",
-      "description": "The pages burned from within. A voice still reads the names."
+      "title": "The hospital outside the map — the second sign",
+      "description": "The operation in The hospital outside the map reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "H02_seal": {
@@ -158,12 +158,12 @@
   },
   "T01": {
     "variant1": {
-      "title": "The empty training yard",
-      "description": "Training begins after everyone leaves. The target still stands, though no one left it there."
+      "title": "Residue beneath the bridge",
+      "description": "The operation in Residue beneath the bridge reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The crack in concrete",
-      "description": "Every strike opens the same crack. Something on the other side learns your rhythm."
+      "title": "Residue beneath the bridge — the second sign",
+      "description": "The operation in Residue beneath the bridge reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "T01_repeat": {
@@ -176,12 +176,12 @@
   },
   "T02": {
     "variant1": {
-      "title": "The pressure room",
-      "description": "The walls move closer each minute. The instructor watches without blinking."
+      "title": "Civilians inside the veil",
+      "description": "The operation in Civilians inside the veil reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "Breathing under the barrier",
-      "description": "The barrier weighs on your lungs. The exercise ends when someone gives in."
+      "title": "Civilians inside the veil — the second sign",
+      "description": "The operation in Civilians inside the veil reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "T02_endure": {
@@ -194,12 +194,12 @@
   },
   "M01": {
     "variant1": {
-      "title": "The station with no exit",
-      "description": "The trains pass empty. Something uses the tunnels to move people no one seeks."
+      "title": "Pursuit through the industrial district",
+      "description": "The operation in Pursuit through the industrial district reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "A call underground",
-      "description": "A plea for help repeats over the speakers. The sound comes from a demolished platform."
+      "title": "Pursuit through the industrial district — the second sign",
+      "description": "The operation in Pursuit through the industrial district reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "M01_bait": {
@@ -212,12 +212,12 @@
   },
   "M02": {
     "variant1": {
-      "title": "The incomplete barrier",
-      "description": "The perimeter was rushed. Inside it, the night follows different rules."
+      "title": "The Shadow of Convergence",
+      "description": "The operation in The Shadow of Convergence reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The moving map",
-      "description": "The streets change when you look away. The exit is never in the same place twice."
+      "title": "The Shadow of Convergence — the second sign",
+      "description": "The operation in The Shadow of Convergence reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "M02_break": {
@@ -230,12 +230,12 @@
   },
   "S01": {
     "variant1": {
-      "title": "The novice in the hall",
-      "description": "A new sorcerer grips the uniform like a debt. No one stops to explain."
+      "title": "Three paths beneath one barrier",
+      "description": "The operation in Three paths beneath one barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The untouched meal",
-      "description": "A cold plate waits in the common room. Its owner is still waiting to be invited."
+      "title": "Three paths beneath one barrier — the second sign",
+      "description": "The operation in Three paths beneath one barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "S01_share": {
@@ -248,12 +248,12 @@
   },
   "S02": {
     "variant1": {
-      "title": "The mentor's question",
-      "description": "Your mentor asks about the last mission. They already know what you plan to hide."
+      "title": "Nanami’s report",
+      "description": "The operation in Nanami’s report reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The incomplete report",
-      "description": "A page is missing from the report. The blank weighs more than the written facts."
+      "title": "Nanami’s report — the second sign",
+      "description": "The operation in Nanami’s report reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "S02_confess": {
@@ -266,12 +266,12 @@
   },
   "S04": {
     "variant1": {
-      "title": "The rooftop challenge",
-      "description": "A colleague blocks the way. The city watches without knowing a duel has begun."
+      "title": "The Kyoto invitation",
+      "description": "The operation in The Kyoto invitation reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "A debt of honor",
-      "description": "The invitation arrives with a blade on the table. Refusing will also be an answer."
+      "title": "The Kyoto invitation — the second sign",
+      "description": "The operation in The Kyoto invitation reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "S04_accept": {
@@ -284,12 +284,12 @@
   },
   "C01": {
     "variant1": {
-      "title": "The corridor of teeth",
-      "description": "The curse sealed the corridor with bones. Each light reveals a different mouth."
+      "title": "Flowers in concrete",
+      "description": "The operation in Flowers in concrete reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The bell in the empty building",
-      "description": "A bell rings inside the abandoned building. What answers already knows your technique."
+      "title": "Flowers in concrete — the second sign",
+      "description": "The operation in Flowers in concrete reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     }
   },
   "C01_advance": {

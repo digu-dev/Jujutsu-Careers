@@ -126,7 +126,7 @@ const createEvent = (spec: EventSpec): EventDefinition => {
 
 const specs: EventSpec[] = [
   { id: 'T03', category: 'training', tag: 'training', attribute: 'control', difficulty: 13, futureId: 'T10' },
-  { id: 'T04', category: 'training', tag: 'training', attribute: 'physicalStrength', difficulty: 15, conditions: [{ type: 'origin', originId: 'survivor' }], futureId: 'H03' },
+  { id: 'T04', category: 'training', tag: 'training', attribute: 'physicalStrength', difficulty: 15, conditions: [{ type: 'origin', originId: 'divine-restriction' }], futureId: 'H03' },
   { id: 'T05', category: 'training', tag: 'training', attribute: 'cursedEnergy', difficulty: 17, conditions: [{ type: 'technique', techniqueId: 'blood-script' }] },
   { id: 'T06', category: 'training', tag: 'training', attribute: 'intelligence', difficulty: 12, futureId: 'S06' },
   { id: 'T07', category: 'training', tag: 'training', attribute: 'charisma', difficulty: 11 },
@@ -142,7 +142,7 @@ const specs: EventSpec[] = [
   { id: 'M09', category: 'mission', tag: 'mission', attribute: 'intelligence', difficulty: 17 },
   { id: 'M10', category: 'mission', tag: 'mission', attribute: 'charisma', difficulty: 16 },
   { id: 'S03', category: 'social', tag: 'social', attribute: 'charisma', difficulty: 12, futureId: 'M08' },
-  { id: 'S05', category: 'social', tag: 'social', attribute: 'intelligence', difficulty: 15, conditions: [{ type: 'origin', originId: 'street-sorcerer' }], futureId: 'C07' },
+  { id: 'S05', category: 'social', tag: 'social', attribute: 'intelligence', difficulty: 15, conditions: [{ type: 'origin', originId: 'awakened' }], futureId: 'C07' },
   { id: 'S06', category: 'social', tag: 'social', attribute: 'control', difficulty: 13 },
   { id: 'S07', category: 'social', tag: 'social', attribute: 'charisma', difficulty: 17, conditions: [{ type: 'flag', flag: 'keptSecret', value: true }] },
   { id: 'S08', category: 'social', tag: 'social', attribute: 'intelligence', difficulty: 14 },

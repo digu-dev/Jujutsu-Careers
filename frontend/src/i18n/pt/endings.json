@@ -1,20 +1,20 @@
 {
   "screenTitle": "Finais",
   "legend": {
-    "title": "Lenda",
-    "description": "Seu nome atravessou o mundo jujutsu sem pedir licença. Outros agora sobrevivem porque você existiu."
+    "title": "Vitória heroica",
+    "description": "Você impede a Convergência, mas a cidade nunca esquecerá o preço pago para manter a barreira de pé."
   },
   "survivor": {
-    "title": "Sobrevivente",
-    "description": "Você chegou longe o bastante para entender que continuar vivo também é uma forma de condenação."
+    "title": "Sacrifício do voto",
+    "description": "Seu voto vinculativo fecha a rota para o culto. Você sobrevive, mas uma parte essencial de sua vida fica presa ao selo."
   },
   "cursed": {
-    "title": "Maldito",
-    "description": "A maldição não venceu de uma vez. Ela venceu em pequenas escolhas que pareciam necessárias."
+    "title": "Ascensão do usuário de maldição",
+    "description": "Você aceita a lógica da Convergência e se torna a voz humana que a maldição precisava."
   },
   "deathInService": {
-    "title": "Morte em serviço",
-    "description": "Seu último ato protegeu alguém. O mundo não parou para agradecer."
+    "title": "Colapso total",
+    "description": "As barreiras caem em cadeia. O culto vence a noite, e o mundo jujutsu acorda dentro de uma regra nova."
   },
   "deserter": {
     "title": "Desertor",

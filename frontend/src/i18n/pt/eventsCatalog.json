@@ -1,29 +1,29 @@
 {
   "C03": {
     "variant1": {
-      "title": "Crise no perímetro — a sala inundada",
-      "description": "A crise de \"Crise no perímetro — a sala inundada\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "O jardim de Hanami",
+      "description": "Raízes rasgam o asfalto e cobrem os selos de evacuação. Hanami não ataca primeiro: oferece uma trégua para que você veja quem o Colégio abandonou."
     },
     "variant2": {
-      "title": "A barreira falha — a sala inundada",
-      "description": "Em \"A barreira falha — a sala inundada\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "O jardim de Hanami — o segundo sinal",
+      "description": "Raízes rasgam o asfalto e cobrem os selos de evacuação. Hanami não ataca primeiro: oferece uma trégua para que você veja quem o Colégio abandonou. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — a sala inundada",
-      "description": "Quando \"Alarme no escuro — a sala inundada\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "O jardim de Hanami — antes do sino",
+      "description": "Raízes rasgam o asfalto e cobrem os selos de evacuação. Hanami não ataca primeiro: oferece uma trégua para que você veja quem o Colégio abandonou. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — a sala inundada\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — a sala inundada\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — a sala inundada\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T06": {
@@ -82,137 +82,137 @@
   },
   "M07": {
     "variant1": {
-      "title": "Missão sem testemunhas — o arquivo submerso",
-      "description": "A missão \"Missão sem testemunhas — o arquivo submerso\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "A estação selada",
+      "description": "Trilhos abandonados levam a uma estação coberta por talismãs. Dentro, passageiros desaparecidos repetem a mesma frase sobre o Jogo do Abate."
     },
     "variant2": {
-      "title": "O chamado interrompido — o arquivo submerso",
-      "description": "Em \"O chamado interrompido — o arquivo submerso\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "A estação selada — o segundo sinal",
+      "description": "Trilhos abandonados levam a uma estação coberta por talismãs. Dentro, passageiros desaparecidos repetem a mesma frase sobre o Jogo do Abate. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — o arquivo submerso",
-      "description": "Quando \"Rastro apagado — o arquivo submerso\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "A estação selada — antes do sino",
+      "description": "Trilhos abandonados levam a uma estação coberta por talismãs. Dentro, passageiros desaparecidos repetem a mesma frase sobre o Jogo do Abate. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — o arquivo submerso\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o arquivo submerso\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — o arquivo submerso\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "S05": {
     "variant1": {
-      "title": "Conversa no corredor — a praça vazia",
-      "description": "A conversa em \"Conversa no corredor — a praça vazia\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "A voz de Miwa",
+      "description": "Miwa encontra uma página perdida do relatório de Kyoto. Ela pede que você a leia antes dos superiores, porque a última pessoa que tentou falar desapareceu."
     },
     "variant2": {
-      "title": "A resposta atrasada — a praça vazia",
-      "description": "Em \"A resposta atrasada — a praça vazia\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "A voz de Miwa — o segundo sinal",
+      "description": "Miwa encontra uma página perdida do relatório de Kyoto. Ela pede que você a leia antes dos superiores, porque a última pessoa que tentou falar desapareceu. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — a praça vazia",
-      "description": "Depois de \"Silêncio entre dois — a praça vazia\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "A voz de Miwa — antes do sino",
+      "description": "Miwa encontra uma página perdida do relatório de Kyoto. Ela pede que você a leia antes dos superiores, porque a última pessoa que tentou falar desapareceu. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — a praça vazia\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — a praça vazia\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — a praça vazia\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "M06": {
     "variant1": {
-      "title": "Missão sem testemunhas — a testemunha imóvel",
-      "description": "A missão \"Missão sem testemunhas — a testemunha imóvel\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "O mensageiro sem sombra",
+      "description": "Um mensageiro entrega uma ordem de Yaga e desaparece sem deixar sombra. A mensagem manda proteger um nome que não consta em nenhum registro."
     },
     "variant2": {
-      "title": "O chamado interrompido — a testemunha imóvel",
-      "description": "Em \"O chamado interrompido — a testemunha imóvel\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "O mensageiro sem sombra — o segundo sinal",
+      "description": "Um mensageiro entrega uma ordem de Yaga e desaparece sem deixar sombra. A mensagem manda proteger um nome que não consta em nenhum registro. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — a testemunha imóvel",
-      "description": "Quando \"Rastro apagado — a testemunha imóvel\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "O mensageiro sem sombra — antes do sino",
+      "description": "Um mensageiro entrega uma ordem de Yaga e desaparece sem deixar sombra. A mensagem manda proteger um nome que não consta em nenhum registro. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — a testemunha imóvel\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a testemunha imóvel\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — a testemunha imóvel\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C07": {
     "variant1": {
-      "title": "Crise no perímetro — a janela selada",
-      "description": "A crise de \"Crise no perímetro — a janela selada\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "O aliado dentro do véu",
+      "description": "Um aliado se revela preso ao culto desde o início. Ele conhece a saída, mas também sabe que alguém terá de ficar para manter o véu aberto."
     },
     "variant2": {
-      "title": "A barreira falha — a janela selada",
-      "description": "Em \"A barreira falha — a janela selada\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "O aliado dentro do véu — o segundo sinal",
+      "description": "Um aliado se revela preso ao culto desde o início. Ele conhece a saída, mas também sabe que alguém terá de ficar para manter o véu aberto. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — a janela selada",
-      "description": "Quando \"Alarme no escuro — a janela selada\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "O aliado dentro do véu — antes do sino",
+      "description": "Um aliado se revela preso ao culto desde o início. Ele conhece a saída, mas também sabe que alguém terá de ficar para manter o véu aberto. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — a janela selada\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — a janela selada\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — a janela selada\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C02": {
     "variant1": {
-      "title": "Crise no perímetro — o portão sem sombra",
-      "description": "A crise de \"Crise no perímetro — o portão sem sombra\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "A barreira de Tengen",
+      "description": "A barreira muda de geometria quando você cruza o segundo portão. Tengen não fala diretamente, mas os caminhos revelam o que a proteção está tentando esconder."
     },
     "variant2": {
-      "title": "A barreira falha — o portão sem sombra",
-      "description": "Em \"A barreira falha — o portão sem sombra\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "A barreira de Tengen — o segundo sinal",
+      "description": "A barreira muda de geometria quando você cruza o segundo portão. Tengen não fala diretamente, mas os caminhos revelam o que a proteção está tentando esconder. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — o portão sem sombra",
-      "description": "Quando \"Alarme no escuro — o portão sem sombra\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "A barreira de Tengen — antes do sino",
+      "description": "A barreira muda de geometria quando você cruza o segundo portão. Tengen não fala diretamente, mas os caminhos revelam o que a proteção está tentando esconder. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — o portão sem sombra\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — o portão sem sombra\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — o portão sem sombra\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H09": {
@@ -244,83 +244,83 @@
   },
   "M10": {
     "variant1": {
-      "title": "Missão sem testemunhas — a marca no teto",
-      "description": "A missão \"Missão sem testemunhas — a marca no teto\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "A ponte de Choso",
+      "description": "Choso aparece entre você e o próximo selo. Ele não quer lutar, mas exige uma prova de que seu plano não transformará irmãos em combustível."
     },
     "variant2": {
-      "title": "O chamado interrompido — a marca no teto",
-      "description": "Em \"O chamado interrompido — a marca no teto\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "A ponte de Choso — o segundo sinal",
+      "description": "Choso aparece entre você e o próximo selo. Ele não quer lutar, mas exige uma prova de que seu plano não transformará irmãos em combustível. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — a marca no teto",
-      "description": "Quando \"Rastro apagado — a marca no teto\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "A ponte de Choso — antes do sino",
+      "description": "Choso aparece entre você e o próximo selo. Ele não quer lutar, mas exige uma prova de que seu plano não transformará irmãos em combustível. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — a marca no teto\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a marca no teto\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — a marca no teto\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "M04": {
     "variant1": {
-      "title": "Missão sem testemunhas — o nome esquecido",
-      "description": "A missão \"Missão sem testemunhas — o nome esquecido\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "A sala dos resíduos",
+      "description": "Shoko encontra resíduos humanos no laboratório do hospital. A pista aponta para uma técnica de manipulação, mas também para alguém que está aprendendo a imitar a cura reversa."
     },
     "variant2": {
-      "title": "O chamado interrompido — o nome esquecido",
-      "description": "Em \"O chamado interrompido — o nome esquecido\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "A sala dos resíduos — o segundo sinal",
+      "description": "Shoko encontra resíduos humanos no laboratório do hospital. A pista aponta para uma técnica de manipulação, mas também para alguém que está aprendendo a imitar a cura reversa. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — o nome esquecido",
-      "description": "Quando \"Rastro apagado — o nome esquecido\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "A sala dos resíduos — antes do sino",
+      "description": "Shoko encontra resíduos humanos no laboratório do hospital. A pista aponta para uma técnica de manipulação, mas também para alguém que está aprendendo a imitar a cura reversa. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — o nome esquecido\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o nome esquecido\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — o nome esquecido\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "S03": {
     "variant1": {
-      "title": "Conversa no corredor — o sino distante",
-      "description": "A conversa em \"Conversa no corredor — o sino distante\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "A reunião dos diretores",
+      "description": "Yaga, Utahime e os representantes dos clãs discutem a operação. Cada voto abre uma rota e fecha outra, e ninguém admite quem já foi comprado."
     },
     "variant2": {
-      "title": "A resposta atrasada — o sino distante",
-      "description": "Em \"A resposta atrasada — o sino distante\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "A reunião dos diretores — o segundo sinal",
+      "description": "Yaga, Utahime e os representantes dos clãs discutem a operação. Cada voto abre uma rota e fecha outra, e ninguém admite quem já foi comprado. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — o sino distante",
-      "description": "Depois de \"Silêncio entre dois — o sino distante\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "A reunião dos diretores — antes do sino",
+      "description": "Yaga, Utahime e os representantes dos clãs discutem a operação. Cada voto abre uma rota e fecha outra, e ninguém admite quem já foi comprado. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — o sino distante\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — o sino distante\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — o sino distante\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H04": {
@@ -379,29 +379,29 @@
   },
   "M03": {
     "variant1": {
-      "title": "Missão sem testemunhas — a carta sem assinatura",
-      "description": "A missão \"Missão sem testemunhas — a carta sem assinatura\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "O arquivo de Kamo",
+      "description": "Um registro do clã Kamo descreve uma rota subterrânea sob Kyoto. Noritoshi reconhece a caligrafia de um ancestral que deveria ter morrido cem anos atrás."
     },
     "variant2": {
-      "title": "O chamado interrompido — a carta sem assinatura",
-      "description": "Em \"O chamado interrompido — a carta sem assinatura\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "O arquivo de Kamo — o segundo sinal",
+      "description": "Um registro do clã Kamo descreve uma rota subterrânea sob Kyoto. Noritoshi reconhece a caligrafia de um ancestral que deveria ter morrido cem anos atrás. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — a carta sem assinatura",
-      "description": "Quando \"Rastro apagado — a carta sem assinatura\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "O arquivo de Kamo — antes do sino",
+      "description": "Um registro do clã Kamo descreve uma rota subterrânea sob Kyoto. Noritoshi reconhece a caligrafia de um ancestral que deveria ter morrido cem anos atrás. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — a carta sem assinatura\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a carta sem assinatura\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — a carta sem assinatura\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T07": {
@@ -433,110 +433,110 @@
   },
   "C10": {
     "variant1": {
-      "title": "Crise no perímetro — a estação morta",
-      "description": "A crise de \"Crise no perímetro — a estação morta\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "O sino da convergência",
+      "description": "O sino rachado toca sobre Kawasaki, Kyoto e Tóquio ao mesmo tempo. O ritual finalmente reconhece seu nome e oferece uma última escolha antes do colapso."
     },
     "variant2": {
-      "title": "A barreira falha — a estação morta",
-      "description": "Em \"A barreira falha — a estação morta\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "O sino da convergência — o segundo sinal",
+      "description": "O sino rachado toca sobre Kawasaki, Kyoto e Tóquio ao mesmo tempo. O ritual finalmente reconhece seu nome e oferece uma última escolha antes do colapso. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — a estação morta",
-      "description": "Quando \"Alarme no escuro — a estação morta\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "O sino da convergência — antes do sino",
+      "description": "O sino rachado toca sobre Kawasaki, Kyoto e Tóquio ao mesmo tempo. O ritual finalmente reconhece seu nome e oferece uma última escolha antes do colapso. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — a estação morta\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — a estação morta\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — a estação morta\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C09": {
     "variant1": {
-      "title": "Crise no perímetro — o mapa molhado",
-      "description": "A crise de \"Crise no perímetro — o mapa molhado\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "Domínio Simples",
+      "description": "O domínio inimigo não pode ser vencido de frente. Seu treino de Domínio Simples compra alguns segundos, tempo suficiente para transformar uma defesa em rota de fuga."
     },
     "variant2": {
-      "title": "A barreira falha — o mapa molhado",
-      "description": "Em \"A barreira falha — o mapa molhado\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "Domínio Simples — o segundo sinal",
+      "description": "O domínio inimigo não pode ser vencido de frente. Seu treino de Domínio Simples compra alguns segundos, tempo suficiente para transformar uma defesa em rota de fuga. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — o mapa molhado",
-      "description": "Quando \"Alarme no escuro — o mapa molhado\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "Domínio Simples — antes do sino",
+      "description": "O domínio inimigo não pode ser vencido de frente. Seu treino de Domínio Simples compra alguns segundos, tempo suficiente para transformar uma defesa em rota de fuga. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — o mapa molhado\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — o mapa molhado\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — o mapa molhado\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C06": {
     "variant1": {
-      "title": "Crise no perímetro — o corredor de sal",
-      "description": "A crise de \"Crise no perímetro — o corredor de sal\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "A noite do Incidente Urbano",
+      "description": "As barreiras caem em bairros diferentes ao mesmo tempo. Você recebe três pedidos de socorro e apenas uma equipe capaz de chegar antes das maldições."
     },
     "variant2": {
-      "title": "A barreira falha — o corredor de sal",
-      "description": "Em \"A barreira falha — o corredor de sal\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "A noite do Incidente Urbano — o segundo sinal",
+      "description": "As barreiras caem em bairros diferentes ao mesmo tempo. Você recebe três pedidos de socorro e apenas uma equipe capaz de chegar antes das maldições. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — o corredor de sal",
-      "description": "Quando \"Alarme no escuro — o corredor de sal\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "A noite do Incidente Urbano — antes do sino",
+      "description": "As barreiras caem em bairros diferentes ao mesmo tempo. Você recebe três pedidos de socorro e apenas uma equipe capaz de chegar antes das maldições. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — o corredor de sal\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — o corredor de sal\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — o corredor de sal\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C08": {
     "variant1": {
-      "title": "Crise no perímetro — o pátio sem lua",
-      "description": "A crise de \"Crise no perímetro — o pátio sem lua\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "A colônia começa",
+      "description": "O Jogo do Abate transforma ruas conhecidas em território de caça. As regras aparecem em mensagens fragmentadas, e cada ponto conquistado atrai um inimigo mais preparado."
     },
     "variant2": {
-      "title": "A barreira falha — o pátio sem lua",
-      "description": "Em \"A barreira falha — o pátio sem lua\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "A colônia começa — o segundo sinal",
+      "description": "O Jogo do Abate transforma ruas conhecidas em território de caça. As regras aparecem em mensagens fragmentadas, e cada ponto conquistado atrai um inimigo mais preparado. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — o pátio sem lua",
-      "description": "Quando \"Alarme no escuro — o pátio sem lua\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "A colônia começa — antes do sino",
+      "description": "O Jogo do Abate transforma ruas conhecidas em território de caça. As regras aparecem em mensagens fragmentadas, e cada ponto conquistado atrai um inimigo mais preparado. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — o pátio sem lua\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — o pátio sem lua\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — o pátio sem lua\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T10": {
@@ -568,29 +568,29 @@
   },
   "T04": {
     "variant1": {
-      "title": "Treino em ruínas — a janela do terceiro andar",
-      "description": "O treino de \"Treino em ruínas — a janela do terceiro andar\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
+      "title": "O corpo contra a barreira",
+      "description": "Sua força é a única coisa capaz de sustentar uma passagem enquanto Ijichi redesenha os selos. A Restrição Divina transforma cada segundo em uma escolha física."
     },
     "variant2": {
-      "title": "A lição que sangra — a janela do terceiro andar",
-      "description": "Em \"A lição que sangra — a janela do terceiro andar\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
+      "title": "O corpo contra a barreira — o segundo sinal",
+      "description": "Sua força é a única coisa capaz de sustentar uma passagem enquanto Ijichi redesenha os selos. A Restrição Divina transforma cada segundo em uma escolha física. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Última repetição — a janela do terceiro andar",
-      "description": "Quando \"Última repetição — a janela do terceiro andar\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
+      "title": "O corpo contra a barreira — antes do sino",
+      "description": "Sua força é a única coisa capaz de sustentar uma passagem enquanto Ijichi redesenha os selos. A Restrição Divina transforma cada segundo em uma escolha física. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Forçar o limite até o corpo ceder",
-      "outcome": "Você enfrenta \"Treino em ruínas — a janela do terceiro andar\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Observar o padrão e corrigir o movimento",
-      "outcome": "Você desmonta \"Treino em ruínas — a janela do terceiro andar\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Parar, registrar o erro e voltar com um plano",
-      "outcome": "Você interrompe \"Treino em ruínas — a janela do terceiro andar\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H06": {
@@ -622,110 +622,110 @@
   },
   "C05": {
     "variant1": {
-      "title": "Crise no perímetro — a ponte vazia",
-      "description": "A crise de \"Crise no perímetro — a ponte vazia\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "O voto vinculativo",
+      "description": "Para atravessar o núcleo da barreira, você precisa prometer algo que não poderá recuperar. O voto dá poder real, mas registra sua dívida no próprio corpo."
     },
     "variant2": {
-      "title": "A barreira falha — a ponte vazia",
-      "description": "Em \"A barreira falha — a ponte vazia\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "O voto vinculativo — o segundo sinal",
+      "description": "Para atravessar o núcleo da barreira, você precisa prometer algo que não poderá recuperar. O voto dá poder real, mas registra sua dívida no próprio corpo. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — a ponte vazia",
-      "description": "Quando \"Alarme no escuro — a ponte vazia\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "O voto vinculativo — antes do sino",
+      "description": "Para atravessar o núcleo da barreira, você precisa prometer algo que não poderá recuperar. O voto dá poder real, mas registra sua dívida no próprio corpo. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — a ponte vazia\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — a ponte vazia\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — a ponte vazia\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "M05": {
     "variant1": {
-      "title": "Missão sem testemunhas — a fotografia fria",
-      "description": "A missão \"Missão sem testemunhas — a fotografia fria\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "Mercado negro",
+      "description": "Mei Mei oferece um mapa da barreira em troca de um serviço que o Colégio não autorizaria. O preço é informação: qual lado você aceita dever?"
     },
     "variant2": {
-      "title": "O chamado interrompido — a fotografia fria",
-      "description": "Em \"O chamado interrompido — a fotografia fria\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "Mercado negro — o segundo sinal",
+      "description": "Mei Mei oferece um mapa da barreira em troca de um serviço que o Colégio não autorizaria. O preço é informação: qual lado você aceita dever? O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — a fotografia fria",
-      "description": "Quando \"Rastro apagado — a fotografia fria\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "Mercado negro — antes do sino",
+      "description": "Mei Mei oferece um mapa da barreira em troca de um serviço que o Colégio não autorizaria. O preço é informação: qual lado você aceita dever? Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — a fotografia fria\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a fotografia fria\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — a fotografia fria\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T03": {
     "variant1": {
-      "title": "Treino em ruínas — o altar sem oferenda",
-      "description": "O treino de \"Treino em ruínas — o altar sem oferenda\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
+      "title": "O altar sem oferenda",
+      "description": "No pátio vazio do Colégio Técnico, marcas antigas formam um domínio incompleto. O treino é uma cópia imperfeita do ritual que o culto pretende concluir."
     },
     "variant2": {
-      "title": "A lição que sangra — o altar sem oferenda",
-      "description": "Em \"A lição que sangra — o altar sem oferenda\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
+      "title": "O altar sem oferenda — o segundo sinal",
+      "description": "No pátio vazio do Colégio Técnico, marcas antigas formam um domínio incompleto. O treino é uma cópia imperfeita do ritual que o culto pretende concluir. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Última repetição — o altar sem oferenda",
-      "description": "Quando \"Última repetição — o altar sem oferenda\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
+      "title": "O altar sem oferenda — antes do sino",
+      "description": "No pátio vazio do Colégio Técnico, marcas antigas formam um domínio incompleto. O treino é uma cópia imperfeita do ritual que o culto pretende concluir. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Forçar o limite até o corpo ceder",
-      "outcome": "Você enfrenta \"Treino em ruínas — o altar sem oferenda\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Observar o padrão e corrigir o movimento",
-      "outcome": "Você desmonta \"Treino em ruínas — o altar sem oferenda\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Parar, registrar o erro e voltar com um plano",
-      "outcome": "Você interrompe \"Treino em ruínas — o altar sem oferenda\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "S09": {
     "variant1": {
-      "title": "Conversa no corredor — o relógio parado",
-      "description": "A conversa em \"Conversa no corredor — o relógio parado\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "O preço de Mei Mei",
+      "description": "Mei Mei revela que o culto vendeu informações para três lados. Você pode comprar o próximo movimento ou destruir o mercado e perder todas as pistas."
     },
     "variant2": {
-      "title": "A resposta atrasada — o relógio parado",
-      "description": "Em \"A resposta atrasada — o relógio parado\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "O preço de Mei Mei — o segundo sinal",
+      "description": "Mei Mei revela que o culto vendeu informações para três lados. Você pode comprar o próximo movimento ou destruir o mercado e perder todas as pistas. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — o relógio parado",
-      "description": "Depois de \"Silêncio entre dois — o relógio parado\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "O preço de Mei Mei — antes do sino",
+      "description": "Mei Mei revela que o culto vendeu informações para três lados. Você pode comprar o próximo movimento ou destruir o mercado e perder todas as pistas. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — o relógio parado\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — o relógio parado\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — o relógio parado\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H08": {
@@ -757,83 +757,83 @@
   },
   "S08": {
     "variant1": {
-      "title": "Conversa no corredor — a escada estreita",
-      "description": "A conversa em \"Conversa no corredor — a escada estreita\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "A ordem de Gojo",
+      "description": "Gojo envia uma ordem curta através de Ijichi: não atravesse a barreira. A ausência de explicação é justamente o que torna a mensagem perigosa."
     },
     "variant2": {
-      "title": "A resposta atrasada — a escada estreita",
-      "description": "Em \"A resposta atrasada — a escada estreita\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "A ordem de Gojo — o segundo sinal",
+      "description": "Gojo envia uma ordem curta através de Ijichi: não atravesse a barreira. A ausência de explicação é justamente o que torna a mensagem perigosa. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — a escada estreita",
-      "description": "Depois de \"Silêncio entre dois — a escada estreita\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "A ordem de Gojo — antes do sino",
+      "description": "Gojo envia uma ordem curta através de Ijichi: não atravesse a barreira. A ausência de explicação é justamente o que torna a mensagem perigosa. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — a escada estreita\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — a escada estreita\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — a escada estreita\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "C04": {
     "variant1": {
-      "title": "Crise no perímetro — o sino quebrado",
-      "description": "A crise de \"Crise no perímetro — o sino quebrado\" rompe a rotina em poucos segundos. A barreira mais fraca está dentro de você, e os civis não terão outra chance."
+      "title": "Expansão incompleta",
+      "description": "O culto abre um domínio incompleto sobre um cruzamento. As regras mudam a cada sino, e uma falha agora pode selar a rota de retorno para todos."
     },
     "variant2": {
-      "title": "A barreira falha — o sino quebrado",
-      "description": "Em \"A barreira falha — o sino quebrado\", a ameaça muda de direção sem aviso. Encontrar a origem pode encerrar tudo, mas cada minuto gasto deixa alguém exposto."
+      "title": "Expansão incompleta — o segundo sinal",
+      "description": "O culto abre um domínio incompleto sobre um cruzamento. As regras mudam a cada sino, e uma falha agora pode selar a rota de retorno para todos. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Alarme no escuro — o sino quebrado",
-      "description": "Quando \"Alarme no escuro — o sino quebrado\" alcança o limite, o medo deixa de ser aviso. Ele passa a ser parte do cenário, junto com as pessoas que ainda pedem ajuda."
+      "title": "Expansão incompleta — antes do sino",
+      "description": "O culto abre um domínio incompleto sobre um cruzamento. As regras mudam a cada sino, e uma falha agora pode selar a rota de retorno para todos. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Conter a ameaça antes que alcance os civis",
-      "outcome": "Você contém \"Crise no perímetro — o sino quebrado\" antes que a área seja perdida. A vitória protege os outros, mas concentra o perigo em seu próprio corpo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Rastrear a origem e arriscar perder tempo",
-      "outcome": "Você rastreia a origem de \"Crise no perímetro — o sino quebrado\" e descobre quem puxava os fios. A crise diminui, porém não termina onde você esperava."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Salvar quem ainda respira e abandonar a posição",
-      "outcome": "Você abandona a posição em \"Crise no perímetro — o sino quebrado\" para salvar os sobreviventes. A escolha pesa na reputação, mas suas mãos não ficam vazias."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "S07": {
     "variant1": {
-      "title": "Conversa no corredor — o rosto na fumaça",
-      "description": "A conversa em \"Conversa no corredor — o rosto na fumaça\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "O nome de Megumi",
+      "description": "Megumi identifica uma shikigami seguindo o grupo desde Kawasaki. Ele oferece ajuda, mas avisa que a criatura está procurando alguém, não um lugar."
     },
     "variant2": {
-      "title": "A resposta atrasada — o rosto na fumaça",
-      "description": "Em \"A resposta atrasada — o rosto na fumaça\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "O nome de Megumi — o segundo sinal",
+      "description": "Megumi identifica uma shikigami seguindo o grupo desde Kawasaki. Ele oferece ajuda, mas avisa que a criatura está procurando alguém, não um lugar. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — o rosto na fumaça",
-      "description": "Depois de \"Silêncio entre dois — o rosto na fumaça\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "O nome de Megumi — antes do sino",
+      "description": "Megumi identifica uma shikigami seguindo o grupo desde Kawasaki. Ele oferece ajuda, mas avisa que a criatura está procurando alguém, não um lugar. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — o rosto na fumaça\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — o rosto na fumaça\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — o rosto na fumaça\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T09": {
@@ -865,29 +865,29 @@
   },
   "M09": {
     "variant1": {
-      "title": "Missão sem testemunhas — o ritual interrompido",
-      "description": "A missão \"Missão sem testemunhas — o ritual interrompido\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "A testemunha de Shibuya",
+      "description": "Uma testemunha descreve uma barreira que respirava. A lembrança muda quando você menciona o sino, como se outra presença escutasse pela memória."
     },
     "variant2": {
-      "title": "O chamado interrompido — o ritual interrompido",
-      "description": "Em \"O chamado interrompido — o ritual interrompido\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "A testemunha de Shibuya — o segundo sinal",
+      "description": "Uma testemunha descreve uma barreira que respirava. A lembrança muda quando você menciona o sino, como se outra presença escutasse pela memória. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — o ritual interrompido",
-      "description": "Quando \"Rastro apagado — o ritual interrompido\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "A testemunha de Shibuya — antes do sino",
+      "description": "Uma testemunha descreve uma barreira que respirava. A lembrança muda quando você menciona o sino, como se outra presença escutasse pela memória. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — o ritual interrompido\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — o ritual interrompido\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — o ritual interrompido\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H07": {
@@ -919,29 +919,29 @@
   },
   "M08": {
     "variant1": {
-      "title": "Missão sem testemunhas — a dívida antiga",
-      "description": "A missão \"Missão sem testemunhas — a dívida antiga\" começa sem testemunhas. O rastro mais seguro também parece o mais perigoso, como se alguém quisesse conduzir você até ele."
+      "title": "A sala dos espelhos",
+      "description": "Mahito deixa um corredor de reflexos onde cada imagem mostra uma decisão diferente. A saída existe, mas exige aceitar qual versão de você será abandonada."
     },
     "variant2": {
-      "title": "O chamado interrompido — a dívida antiga",
-      "description": "Em \"O chamado interrompido — a dívida antiga\", os sinais não combinam. Há uma segunda presença no local, e ela preparou a cena para ser encontrada."
+      "title": "A sala dos espelhos — o segundo sinal",
+      "description": "Mahito deixa um corredor de reflexos onde cada imagem mostra uma decisão diferente. A saída existe, mas exige aceitar qual versão de você será abandonada. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Rastro apagado — a dívida antiga",
-      "description": "Quando \"Rastro apagado — a dívida antiga\" exige uma decisão, a criatura já conhece suas rotas. A distância pode ser covardia ou a única forma de escolher o terreno."
+      "title": "A sala dos espelhos — antes do sino",
+      "description": "Mahito deixa um corredor de reflexos onde cada imagem mostra uma decisão diferente. A saída existe, mas exige aceitar qual versão de você será abandonada. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Entrar pela rota principal e chamar a ameaça",
-      "outcome": "Você entra em \"Missão sem testemunhas — a dívida antiga\" pela frente e força a ameaça a reagir. O avanço é rápido, mas agora ela conhece seu estilo."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Seguir o sinal secundário sem revelar sua presença",
-      "outcome": "Você segue a pista menor em \"Missão sem testemunhas — a dívida antiga\" e encontra a parte que foi escondida. A missão muda de alvo antes de terminar."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Recuar, preparar uma armadilha e esperar a criatura",
-      "outcome": "Você recua de \"Missão sem testemunhas — a dívida antiga\" para preparar o terreno. A ameaça escapa por enquanto, mas deixa uma trilha que poderá ser usada contra ela."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "H03": {
@@ -973,29 +973,29 @@
   },
   "S10": {
     "variant1": {
-      "title": "Conversa no corredor — a criança de papel",
-      "description": "A conversa em \"Conversa no corredor — a criança de papel\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "A máscara de Kyoto",
+      "description": "Durante o intercâmbio, um participante usa uma máscara marcada com o símbolo da convergência. O combate começa como exercício e termina como seleção de sacrifícios."
     },
     "variant2": {
-      "title": "A resposta atrasada — a criança de papel",
-      "description": "Em \"A resposta atrasada — a criança de papel\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "A máscara de Kyoto — o segundo sinal",
+      "description": "Durante o intercâmbio, um participante usa uma máscara marcada com o símbolo da convergência. O combate começa como exercício e termina como seleção de sacrifícios. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — a criança de papel",
-      "description": "Depois de \"Silêncio entre dois — a criança de papel\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "A máscara de Kyoto — antes do sino",
+      "description": "Durante o intercâmbio, um participante usa uma máscara marcada com o símbolo da convergência. O combate começa como exercício e termina como seleção de sacrifícios. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — a criança de papel\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — a criança de papel\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — a criança de papel\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "T08": {
@@ -1027,56 +1027,56 @@
   },
   "T05": {
     "variant1": {
-      "title": "Treino em ruínas — o caminho de cinzas",
-      "description": "O treino de \"Treino em ruínas — o caminho de cinzas\" acontece quando o pátio já está vazio. O instrutor não corrige seu golpe; apenas espera o instante em que você vai desistir."
+      "title": "Voto de silêncio",
+      "description": "Uma técnica de contenção exige que você não pronuncie o próprio nome durante uma noite. O voto oferece precisão, mas qualquer quebra alimenta o ritual inimigo."
     },
     "variant2": {
-      "title": "A lição que sangra — o caminho de cinzas",
-      "description": "Em \"A lição que sangra — o caminho de cinzas\", cada marca no chão pertence a alguém que falhou antes. O padrão só aparece quando você aceita repetir o movimento devagar."
+      "title": "Voto de silêncio — o segundo sinal",
+      "description": "Uma técnica de contenção exige que você não pronuncie o próprio nome durante uma noite. O voto oferece precisão, mas qualquer quebra alimenta o ritual inimigo. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Última repetição — o caminho de cinzas",
-      "description": "Quando \"Última repetição — o caminho de cinzas\" chega ao fim, seus músculos tremem e a técnica perde estabilidade. Continuar pode fortalecer seu controle ou transformar disciplina em mutilação."
+      "title": "Voto de silêncio — antes do sino",
+      "description": "Uma técnica de contenção exige que você não pronuncie o próprio nome durante uma noite. O voto oferece precisão, mas qualquer quebra alimenta o ritual inimigo. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Forçar o limite até o corpo ceder",
-      "outcome": "Você enfrenta \"Treino em ruínas — o caminho de cinzas\" sem aliviar o golpe. O corpo aprende, mas a dor ficará presente na próxima missão."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Observar o padrão e corrigir o movimento",
-      "outcome": "Você desmonta \"Treino em ruínas — o caminho de cinzas\" passo a passo. A descoberta parece pequena, porém muda a forma como seu treino será cobrado."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Parar, registrar o erro e voltar com um plano",
-      "outcome": "Você interrompe \"Treino em ruínas — o caminho de cinzas\" antes do colapso. Perde intensidade hoje, mas preserva uma parte de si para amanhã."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   },
   "S06": {
     "variant1": {
-      "title": "Conversa no corredor — o abrigo queimado",
-      "description": "A conversa em \"Conversa no corredor — o abrigo queimado\" esconde uma pergunta que ninguém quer fazer. A pessoa diante de você sorri, mas já decidiu o que perderá se responder."
+      "title": "O treino de Todo",
+      "description": "Todo pergunta que tipo de pessoa você salvaria quando só houvesse uma vaga no abrigo. A resposta é menos importante que a sinceridade do golpe seguinte."
     },
     "variant2": {
-      "title": "A resposta atrasada — o abrigo queimado",
-      "description": "Em \"A resposta atrasada — o abrigo queimado\", um vínculo antigo volta à superfície. A confiança chega acompanhada de uma dívida que não foi mencionada em voz alta."
+      "title": "O treino de Todo — o segundo sinal",
+      "description": "Todo pergunta que tipo de pessoa você salvaria quando só houvesse uma vaga no abrigo. A resposta é menos importante que a sinceridade do golpe seguinte. O segundo sinal altera a leitura da cena."
     },
     "variant3": {
-      "title": "Silêncio entre dois — o abrigo queimado",
-      "description": "Depois de \"Silêncio entre dois — o abrigo queimado\", cada palavra ganha peso. O silêncio protege a relação por uma noite, mas também deixa espaço para outra versão dos fatos."
+      "title": "O treino de Todo — antes do sino",
+      "description": "Todo pergunta que tipo de pessoa você salvaria quando só houvesse uma vaga no abrigo. A resposta é menos importante que a sinceridade do golpe seguinte. Antes do sino, ainda existe uma saída que ninguém quer nomear."
     },
     "choiceA": {
-      "label": "Dizer a verdade e aceitar o que ela quebrar",
-      "outcome": "Você diz a verdade em \"Conversa no corredor — o abrigo queimado\" e aceita o silêncio que vem depois. A relação muda, sem desaparecer completamente."
+      "label": "Confrontar a ameaça e abrir espaço à força",
+      "outcome": "Você assume o risco, força a passagem e deixa uma marca que o culto não consegue ignorar."
     },
     "choiceB": {
-      "label": "Testar a lealdade com uma pergunta impossível",
-      "outcome": "Você testa a lealdade em \"Conversa no corredor — o abrigo queimado\" com uma pergunta que não admite resposta neutra. O resultado cria um aliado ou um observador."
+      "label": "Investigar os sinais antes de agir",
+      "outcome": "Você desacelera o conflito, lê os resíduos e encontra uma conexão que muda o próximo passo."
     },
-    "enemy": "Maldição",
+    "enemy": "Usuário de maldição",
     "choiceC": {
-      "label": "Mudar de assunto e guardar a informação para depois",
-      "outcome": "Você guarda a informação de \"Conversa no corredor — o abrigo queimado\" e muda o rumo da conversa. A oportunidade passa, mas o segredo continua útil."
+      "label": "Negociar ou recuar para proteger os vivos",
+      "outcome": "Você preserva pessoas e recursos, mas entrega ao inimigo tempo para preparar a próxima cena."
     }
   }
 }

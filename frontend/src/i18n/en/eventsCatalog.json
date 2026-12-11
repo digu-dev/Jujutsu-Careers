@@ -1,29 +1,29 @@
 {
   "C03": {
     "variant1": {
-      "title": "Perimeter crisis — the flooded room",
-      "description": "The crisis of \"Perimeter crisis — the flooded room\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "Hanami’s garden",
+      "description": "The operation in Hanami’s garden reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the flooded room",
-      "description": "In \"The barrier fails — the flooded room\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "Hanami’s garden — the second sign",
+      "description": "The operation in Hanami’s garden reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the flooded room",
-      "description": "When \"Alarm in the dark — the flooded room\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "Hanami’s garden — before the bell",
+      "description": "The operation in Hanami’s garden reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the flooded room\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the flooded room\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the flooded room\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T06": {
@@ -82,137 +82,137 @@
   },
   "M07": {
     "variant1": {
-      "title": "Mission without witnesses — the flooded archive",
-      "description": "The mission \"Mission without witnesses — the flooded archive\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The sealed station",
+      "description": "The operation in The sealed station reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the flooded archive",
-      "description": "In \"The interrupted call — the flooded archive\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The sealed station — the second sign",
+      "description": "The operation in The sealed station reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the flooded archive",
-      "description": "When \"Erased trail — the flooded archive\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The sealed station — before the bell",
+      "description": "The operation in The sealed station reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the flooded archive\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the flooded archive\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the flooded archive\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "S05": {
     "variant1": {
-      "title": "Talk in the hall — the empty square",
-      "description": "The conversation in \"Talk in the hall — the empty square\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "Miwa’s voice",
+      "description": "The operation in Miwa’s voice reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the empty square",
-      "description": "In \"The delayed answer — the empty square\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "Miwa’s voice — the second sign",
+      "description": "The operation in Miwa’s voice reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the empty square",
-      "description": "After \"Silence between two — the empty square\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "Miwa’s voice — before the bell",
+      "description": "The operation in Miwa’s voice reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the empty square\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the empty square\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the empty square\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "M06": {
     "variant1": {
-      "title": "Mission without witnesses — the motionless witness",
-      "description": "The mission \"Mission without witnesses — the motionless witness\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The messenger without a shadow",
+      "description": "The operation in The messenger without a shadow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the motionless witness",
-      "description": "In \"The interrupted call — the motionless witness\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The messenger without a shadow — the second sign",
+      "description": "The operation in The messenger without a shadow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the motionless witness",
-      "description": "When \"Erased trail — the motionless witness\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The messenger without a shadow — before the bell",
+      "description": "The operation in The messenger without a shadow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the motionless witness\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the motionless witness\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the motionless witness\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C07": {
     "variant1": {
-      "title": "Perimeter crisis — the sealed window",
-      "description": "The crisis of \"Perimeter crisis — the sealed window\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "The ally inside the veil",
+      "description": "The operation in The ally inside the veil reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the sealed window",
-      "description": "In \"The barrier fails — the sealed window\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "The ally inside the veil — the second sign",
+      "description": "The operation in The ally inside the veil reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the sealed window",
-      "description": "When \"Alarm in the dark — the sealed window\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "The ally inside the veil — before the bell",
+      "description": "The operation in The ally inside the veil reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the sealed window\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the sealed window\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the sealed window\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C02": {
     "variant1": {
-      "title": "Perimeter crisis — the shadowless gate",
-      "description": "The crisis of \"Perimeter crisis — the shadowless gate\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "Tengen’s barrier",
+      "description": "The operation in Tengen’s barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the shadowless gate",
-      "description": "In \"The barrier fails — the shadowless gate\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "Tengen’s barrier — the second sign",
+      "description": "The operation in Tengen’s barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the shadowless gate",
-      "description": "When \"Alarm in the dark — the shadowless gate\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "Tengen’s barrier — before the bell",
+      "description": "The operation in Tengen’s barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the shadowless gate\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the shadowless gate\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the shadowless gate\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H09": {
@@ -244,83 +244,83 @@
   },
   "M10": {
     "variant1": {
-      "title": "Mission without witnesses — the mark on the ceiling",
-      "description": "The mission \"Mission without witnesses — the mark on the ceiling\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "Choso’s bridge",
+      "description": "The operation in Choso’s bridge reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the mark on the ceiling",
-      "description": "In \"The interrupted call — the mark on the ceiling\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "Choso’s bridge — the second sign",
+      "description": "The operation in Choso’s bridge reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the mark on the ceiling",
-      "description": "When \"Erased trail — the mark on the ceiling\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "Choso’s bridge — before the bell",
+      "description": "The operation in Choso’s bridge reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the mark on the ceiling\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the mark on the ceiling\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the mark on the ceiling\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "M04": {
     "variant1": {
-      "title": "Mission without witnesses — the forgotten name",
-      "description": "The mission \"Mission without witnesses — the forgotten name\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The residue room",
+      "description": "The operation in The residue room reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the forgotten name",
-      "description": "In \"The interrupted call — the forgotten name\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The residue room — the second sign",
+      "description": "The operation in The residue room reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the forgotten name",
-      "description": "When \"Erased trail — the forgotten name\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The residue room — before the bell",
+      "description": "The operation in The residue room reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the forgotten name\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the forgotten name\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the forgotten name\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "S03": {
     "variant1": {
-      "title": "Talk in the hall — the distant bell",
-      "description": "The conversation in \"Talk in the hall — the distant bell\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "The directors’ meeting",
+      "description": "The operation in The directors’ meeting reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the distant bell",
-      "description": "In \"The delayed answer — the distant bell\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "The directors’ meeting — the second sign",
+      "description": "The operation in The directors’ meeting reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the distant bell",
-      "description": "After \"Silence between two — the distant bell\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "The directors’ meeting — before the bell",
+      "description": "The operation in The directors’ meeting reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the distant bell\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the distant bell\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the distant bell\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H04": {
@@ -379,29 +379,29 @@
   },
   "M03": {
     "variant1": {
-      "title": "Mission without witnesses — the unsigned letter",
-      "description": "The mission \"Mission without witnesses — the unsigned letter\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The Kamo archive",
+      "description": "The operation in The Kamo archive reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the unsigned letter",
-      "description": "In \"The interrupted call — the unsigned letter\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The Kamo archive — the second sign",
+      "description": "The operation in The Kamo archive reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the unsigned letter",
-      "description": "When \"Erased trail — the unsigned letter\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The Kamo archive — before the bell",
+      "description": "The operation in The Kamo archive reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the unsigned letter\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the unsigned letter\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the unsigned letter\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T07": {
@@ -433,110 +433,110 @@
   },
   "C10": {
     "variant1": {
-      "title": "Perimeter crisis — the dead station",
-      "description": "The crisis of \"Perimeter crisis — the dead station\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "The convergence bell",
+      "description": "The operation in The convergence bell reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the dead station",
-      "description": "In \"The barrier fails — the dead station\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "The convergence bell — the second sign",
+      "description": "The operation in The convergence bell reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the dead station",
-      "description": "When \"Alarm in the dark — the dead station\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "The convergence bell — before the bell",
+      "description": "The operation in The convergence bell reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the dead station\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the dead station\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the dead station\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C09": {
     "variant1": {
-      "title": "Perimeter crisis — the soaked map",
-      "description": "The crisis of \"Perimeter crisis — the soaked map\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "Simple Domain",
+      "description": "The operation in Simple Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the soaked map",
-      "description": "In \"The barrier fails — the soaked map\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "Simple Domain — the second sign",
+      "description": "The operation in Simple Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the soaked map",
-      "description": "When \"Alarm in the dark — the soaked map\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "Simple Domain — before the bell",
+      "description": "The operation in Simple Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the soaked map\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the soaked map\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the soaked map\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C06": {
     "variant1": {
-      "title": "Perimeter crisis — the salt corridor",
-      "description": "The crisis of \"Perimeter crisis — the salt corridor\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "The Urban Incident night",
+      "description": "The operation in The Urban Incident night reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the salt corridor",
-      "description": "In \"The barrier fails — the salt corridor\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "The Urban Incident night — the second sign",
+      "description": "The operation in The Urban Incident night reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the salt corridor",
-      "description": "When \"Alarm in the dark — the salt corridor\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "The Urban Incident night — before the bell",
+      "description": "The operation in The Urban Incident night reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the salt corridor\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the salt corridor\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the salt corridor\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C08": {
     "variant1": {
-      "title": "Perimeter crisis — the moonless yard",
-      "description": "The crisis of \"Perimeter crisis — the moonless yard\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "The colony begins",
+      "description": "The operation in The colony begins reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the moonless yard",
-      "description": "In \"The barrier fails — the moonless yard\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "The colony begins — the second sign",
+      "description": "The operation in The colony begins reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the moonless yard",
-      "description": "When \"Alarm in the dark — the moonless yard\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "The colony begins — before the bell",
+      "description": "The operation in The colony begins reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the moonless yard\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the moonless yard\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the moonless yard\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T10": {
@@ -568,29 +568,29 @@
   },
   "T04": {
     "variant1": {
-      "title": "Training in ruins — the third-floor window",
-      "description": "The training in \"Training in ruins — the third-floor window\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
+      "title": "Body against the barrier",
+      "description": "The operation in Body against the barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The lesson that bleeds — the third-floor window",
-      "description": "In \"The lesson that bleeds — the third-floor window\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
+      "title": "Body against the barrier — the second sign",
+      "description": "The operation in Body against the barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Last repetition — the third-floor window",
-      "description": "When \"Last repetition — the third-floor window\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
+      "title": "Body against the barrier — before the bell",
+      "description": "The operation in Body against the barrier reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Push the limit until your body gives",
-      "outcome": "You face \"Training in ruins — the third-floor window\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Study the pattern and correct the movement",
-      "outcome": "You take \"Training in ruins — the third-floor window\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Stop, record the error, and return with a plan",
-      "outcome": "You stop \"Training in ruins — the third-floor window\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H06": {
@@ -622,110 +622,110 @@
   },
   "C05": {
     "variant1": {
-      "title": "Perimeter crisis — the empty bridge",
-      "description": "The crisis of \"Perimeter crisis — the empty bridge\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "The binding vow",
+      "description": "The operation in The binding vow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the empty bridge",
-      "description": "In \"The barrier fails — the empty bridge\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "The binding vow — the second sign",
+      "description": "The operation in The binding vow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the empty bridge",
-      "description": "When \"Alarm in the dark — the empty bridge\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "The binding vow — before the bell",
+      "description": "The operation in The binding vow reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the empty bridge\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the empty bridge\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the empty bridge\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "M05": {
     "variant1": {
-      "title": "Mission without witnesses — the cold photograph",
-      "description": "The mission \"Mission without witnesses — the cold photograph\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The black market",
+      "description": "The operation in The black market reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the cold photograph",
-      "description": "In \"The interrupted call — the cold photograph\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The black market — the second sign",
+      "description": "The operation in The black market reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the cold photograph",
-      "description": "When \"Erased trail — the cold photograph\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The black market — before the bell",
+      "description": "The operation in The black market reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the cold photograph\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the cold photograph\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the cold photograph\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T03": {
     "variant1": {
-      "title": "Training in ruins — the altar without an offering",
-      "description": "The training in \"Training in ruins — the altar without an offering\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
+      "title": "The altar without an offering",
+      "description": "The operation in The altar without an offering reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The lesson that bleeds — the altar without an offering",
-      "description": "In \"The lesson that bleeds — the altar without an offering\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
+      "title": "The altar without an offering — the second sign",
+      "description": "The operation in The altar without an offering reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Last repetition — the altar without an offering",
-      "description": "When \"Last repetition — the altar without an offering\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
+      "title": "The altar without an offering — before the bell",
+      "description": "The operation in The altar without an offering reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Push the limit until your body gives",
-      "outcome": "You face \"Training in ruins — the altar without an offering\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Study the pattern and correct the movement",
-      "outcome": "You take \"Training in ruins — the altar without an offering\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Stop, record the error, and return with a plan",
-      "outcome": "You stop \"Training in ruins — the altar without an offering\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "S09": {
     "variant1": {
-      "title": "Talk in the hall — the stopped clock",
-      "description": "The conversation in \"Talk in the hall — the stopped clock\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "Mei Mei’s price",
+      "description": "The operation in Mei Mei’s price reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the stopped clock",
-      "description": "In \"The delayed answer — the stopped clock\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "Mei Mei’s price — the second sign",
+      "description": "The operation in Mei Mei’s price reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the stopped clock",
-      "description": "After \"Silence between two — the stopped clock\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "Mei Mei’s price — before the bell",
+      "description": "The operation in Mei Mei’s price reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the stopped clock\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the stopped clock\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the stopped clock\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H08": {
@@ -757,83 +757,83 @@
   },
   "S08": {
     "variant1": {
-      "title": "Talk in the hall — the narrow staircase",
-      "description": "The conversation in \"Talk in the hall — the narrow staircase\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "Gojo’s order",
+      "description": "The operation in Gojo’s order reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the narrow staircase",
-      "description": "In \"The delayed answer — the narrow staircase\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "Gojo’s order — the second sign",
+      "description": "The operation in Gojo’s order reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the narrow staircase",
-      "description": "After \"Silence between two — the narrow staircase\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "Gojo’s order — before the bell",
+      "description": "The operation in Gojo’s order reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the narrow staircase\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the narrow staircase\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the narrow staircase\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "C04": {
     "variant1": {
-      "title": "Perimeter crisis — the broken bell",
-      "description": "The crisis of \"Perimeter crisis — the broken bell\" breaks routine in seconds. The weakest barrier is inside you, and the civilians will not get another chance."
+      "title": "Incomplete Domain",
+      "description": "The operation in Incomplete Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The barrier fails — the broken bell",
-      "description": "In \"The barrier fails — the broken bell\", the threat changes direction without warning. Finding the source could end everything, but every minute leaves someone exposed."
+      "title": "Incomplete Domain — the second sign",
+      "description": "The operation in Incomplete Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Alarm in the dark — the broken bell",
-      "description": "When \"Alarm in the dark — the broken bell\" reaches its limit, fear stops being a warning. It becomes part of the scene, beside the people still asking for help."
+      "title": "Incomplete Domain — before the bell",
+      "description": "The operation in Incomplete Domain reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Contain the threat before it reaches civilians",
-      "outcome": "You contain \"Perimeter crisis — the broken bell\" before the area is lost. Victory protects the others, but concentrates the danger in your own body."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Trace the source and risk losing time",
-      "outcome": "You trace the source of \"Perimeter crisis — the broken bell\" and find who pulled the strings. The crisis weakens, but does not end where expected."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Save whoever still breathes and abandon the position",
-      "outcome": "You abandon your position in \"Perimeter crisis — the broken bell\" to save the survivors. The choice hurts your reputation, but your hands are not empty."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "S07": {
     "variant1": {
-      "title": "Talk in the hall — the face in the smoke",
-      "description": "The conversation in \"Talk in the hall — the face in the smoke\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "Megumi’s name",
+      "description": "The operation in Megumi’s name reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the face in the smoke",
-      "description": "In \"The delayed answer — the face in the smoke\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "Megumi’s name — the second sign",
+      "description": "The operation in Megumi’s name reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the face in the smoke",
-      "description": "After \"Silence between two — the face in the smoke\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "Megumi’s name — before the bell",
+      "description": "The operation in Megumi’s name reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the face in the smoke\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the face in the smoke\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the face in the smoke\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T09": {
@@ -865,29 +865,29 @@
   },
   "M09": {
     "variant1": {
-      "title": "Mission without witnesses — the interrupted ritual",
-      "description": "The mission \"Mission without witnesses — the interrupted ritual\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The Shibuya witness",
+      "description": "The operation in The Shibuya witness reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the interrupted ritual",
-      "description": "In \"The interrupted call — the interrupted ritual\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The Shibuya witness — the second sign",
+      "description": "The operation in The Shibuya witness reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the interrupted ritual",
-      "description": "When \"Erased trail — the interrupted ritual\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The Shibuya witness — before the bell",
+      "description": "The operation in The Shibuya witness reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the interrupted ritual\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the interrupted ritual\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the interrupted ritual\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H07": {
@@ -919,29 +919,29 @@
   },
   "M08": {
     "variant1": {
-      "title": "Mission without witnesses — the old debt",
-      "description": "The mission \"Mission without witnesses — the old debt\" begins without witnesses. The safest trail also looks the most dangerous, as if someone wanted to lead you there."
+      "title": "The room of mirrors",
+      "description": "The operation in The room of mirrors reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The interrupted call — the old debt",
-      "description": "In \"The interrupted call — the old debt\", the signs do not match. A second presence is on site, and it arranged the scene to be found."
+      "title": "The room of mirrors — the second sign",
+      "description": "The operation in The room of mirrors reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Erased trail — the old debt",
-      "description": "When \"Erased trail — the old debt\" demands a decision, the creature already knows your routes. Distance may be cowardice or the only way to choose the ground."
+      "title": "The room of mirrors — before the bell",
+      "description": "The operation in The room of mirrors reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Enter through the main route and draw the threat out",
-      "outcome": "You enter \"Mission without witnesses — the old debt\" from the front and force the threat to react. The advance is quick, but it knows your style now."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Follow the secondary signal without revealing yourself",
-      "outcome": "You follow the smaller clue in \"Mission without witnesses — the old debt\" and find what was hidden. The mission changes targets before it ends."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Retreat, set a trap, and wait for the creature",
-      "outcome": "You retreat from \"Mission without witnesses — the old debt\" to prepare the ground. The threat escapes for now, but leaves a trail you can use against it."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "H03": {
@@ -973,29 +973,29 @@
   },
   "S10": {
     "variant1": {
-      "title": "Talk in the hall — the paper child",
-      "description": "The conversation in \"Talk in the hall — the paper child\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "The Kyoto mask",
+      "description": "The operation in The Kyoto mask reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the paper child",
-      "description": "In \"The delayed answer — the paper child\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "The Kyoto mask — the second sign",
+      "description": "The operation in The Kyoto mask reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the paper child",
-      "description": "After \"Silence between two — the paper child\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "The Kyoto mask — before the bell",
+      "description": "The operation in The Kyoto mask reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the paper child\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the paper child\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the paper child\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "T08": {
@@ -1027,56 +1027,56 @@
   },
   "T05": {
     "variant1": {
-      "title": "Training in ruins — the ash road",
-      "description": "The training in \"Training in ruins — the ash road\" begins after the yard is empty. The instructor does not correct your strike; they only wait for the moment you give up."
+      "title": "The vow of silence",
+      "description": "The operation in The vow of silence reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The lesson that bleeds — the ash road",
-      "description": "In \"The lesson that bleeds — the ash road\", every mark on the floor belongs to someone who failed before. The pattern appears only when you repeat the movement slowly."
+      "title": "The vow of silence — the second sign",
+      "description": "The operation in The vow of silence reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Last repetition — the ash road",
-      "description": "When \"Last repetition — the ash road\" ends, your muscles shake and the technique loses stability. Continuing may strengthen control or turn discipline into self-mutilation."
+      "title": "The vow of silence — before the bell",
+      "description": "The operation in The vow of silence reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Push the limit until your body gives",
-      "outcome": "You face \"Training in ruins — the ash road\" without softening the blow. Your body learns, but the pain will follow you into the next mission."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Study the pattern and correct the movement",
-      "outcome": "You take \"Training in ruins — the ash road\" apart step by step. The discovery seems small, yet it changes how your training will be judged."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Stop, record the error, and return with a plan",
-      "outcome": "You stop \"Training in ruins — the ash road\" before collapse. You lose intensity today, but preserve part of yourself for tomorrow."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   },
   "S06": {
     "variant1": {
-      "title": "Talk in the hall — the burned shelter",
-      "description": "The conversation in \"Talk in the hall — the burned shelter\" hides a question no one wants to ask. The person before you smiles, but has already chosen what they will lose."
+      "title": "Todo’s training",
+      "description": "The operation in Todo’s training reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo."
     },
     "variant2": {
-      "title": "The delayed answer — the burned shelter",
-      "description": "In \"The delayed answer — the burned shelter\", an old bond rises to the surface. Trust arrives with a debt that was never spoken aloud."
+      "title": "Todo’s training — the second sign",
+      "description": "The operation in Todo’s training reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. A second sign changes the meaning of the scene."
     },
     "variant3": {
-      "title": "Silence between two — the burned shelter",
-      "description": "After \"Silence between two — the burned shelter\", every word carries weight. Silence protects the relationship for one night, but leaves room for another version of the facts."
+      "title": "Todo’s training — before the bell",
+      "description": "The operation in Todo’s training reveals another layer of the ancient cult’s plan around Kawasaki, Kyoto, and Tokyo. Before the bell, there is still a way out nobody wants to name."
     },
     "choiceA": {
-      "label": "Tell the truth and accept what it breaks",
-      "outcome": "You tell the truth in \"Talk in the hall — the burned shelter\" and accept the silence that follows. The relationship changes without disappearing completely."
+      "label": "Confront the threat and force an opening",
+      "outcome": "You take the risk, force a path through, and leave a mark the cult cannot ignore."
     },
     "choiceB": {
-      "label": "Test their loyalty with an impossible question",
-      "outcome": "You test loyalty in \"Talk in the hall — the burned shelter\" with a question that allows no neutral answer. The result creates an ally or an observer."
+      "label": "Investigate the signs before acting",
+      "outcome": "You slow the conflict, read the residues, and find a link that changes the next step."
     },
-    "enemy": "Curse",
+    "enemy": "Curse user",
     "choiceC": {
-      "label": "Change the subject and save the information for later",
-      "outcome": "You keep the information from \"Talk in the hall — the burned shelter\" and change the course of the conversation. The chance passes, but the secret remains useful."
+      "label": "Negotiate or retreat to protect the living",
+      "outcome": "You preserve people and resources, but give the enemy time to prepare the next scene."
     }
   }
 }

@@ -189,7 +189,7 @@ describe('app integration', () => {
       />,
     )
 
-    expect(screen.getByRole('heading', { name: 'Sobrevivente' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Sacrifício do voto' })).toBeInTheDocument()
     expect(screen.getByText('12')).toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Jogar de novo' }))
     expect(onReplay).toHaveBeenCalledOnce()
@@ -221,9 +221,9 @@ describe('app integration', () => {
     )
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
 
-    await user.click(screen.getByRole('button', { name: /Sobrevivente do Véu/ }))
+    await user.click(screen.getByRole('button', { name: /Herdeiro de Clã Secundário/ }))
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
-    await user.click(screen.getByRole('button', { name: /Escrita de Sangue/ }))
+    await user.click(screen.getByRole('button', { name: /Voto de Sangue/ }))
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
@@ -268,7 +268,7 @@ describe('app integration', () => {
     await user.click(screen.getByRole('button', { name: 'Novo jogo' }))
     await user.type(screen.getByRole('textbox', { name: 'Nome' }), 'Rei')
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
-    await user.click(screen.getByRole('button', { name: /Vaso Marcado/ }))
+    await user.click(screen.getByRole('button', { name: /Portador de Restrição Divina/ }))
     await user.click(screen.getByRole('button', { name: 'Continuar' }))
     await user.click(screen.getByRole('button', { name: 'Voltar' }))
     await user.click(screen.getByRole('button', { name: 'Voltar' }))

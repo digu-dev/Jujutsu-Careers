@@ -1,5 +1,35 @@
 {
   "screenTitle": "Pessoas importantes",
+  "gojo": {
+    "name": "Satoru Gojo",
+    "role": "Instrutor e autoridade",
+    "milestones": "30: curiosidade; 60: confiança; 90: última ordem"
+  },
+  "ijichi": {
+    "name": "Kiyotaka Ijichi",
+    "role": "Coordenador de barreiras",
+    "milestones": "30: logística; 60: cobertura; 90: evacuação"
+  },
+  "megumi": {
+    "name": "Megumi Fushiguro",
+    "role": "Aliado",
+    "milestones": "30: cautela; 60: estratégia; 90: confiança silenciosa"
+  },
+  "nobara": {
+    "name": "Nobara Kugisaki",
+    "role": "Colega",
+    "milestones": "30: provocação; 60: parceria; 90: lealdade"
+  },
+  "todo": {
+    "name": "Aoi Todo",
+    "role": "Rival de Kyoto",
+    "milestones": "30: teste; 60: respeito; 90: apoio em batalha"
+  },
+  "utahime": {
+    "name": "Utahime Iori",
+    "role": "Instrutora de Kyoto",
+    "milestones": "30: supervisão; 60: confiança; 90: comando conjunto"
+  },
   "nightCurse": {
     "name": "Maldição da noite"
   },
